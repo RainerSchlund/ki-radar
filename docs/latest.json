@@ -1,76 +1,76 @@
 {
- "date": "2026-11-29",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-11-29.html",
+ "date": "2026-11-30",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-11-30.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 10,
-  "headline": "Claude Code lief sieben Stunden allein; Hugging-Face-Malware und Fragen an Agenten-Gedächtnis",
+  "count": 14,
+  "headline": "KI-Labore und Kryptografie: Anthropic-Ankündigung zur Kryptoanalyse erwartet",
   "top": [
    {
-    "title": "Karpathy lässt Claude Code sieben Stunden laufen: 45.000 Zeilen, ein paar Staaten fehlen",
-    "what": "Andrej Karpathy ließ Claude Code eine Karte im Stil von Civilization mit echten US-Daten füllen. Nach etwa sieben Stunden lagen rund 45.000 Zeilen Code vor, einige Bundesstaaten fehlten aber.",
+    "title": "Kryptografie-Experten bereiten Statement zu mutmaßlichem Anthropic-Durchbruch vor",
+    "what": "Die neu gegründete Cryptography Incident Review Group (21 Fachleute von Stanford, MIT und Johns Hopkins) hat ein erstes Statement angekündigt. Scott Aaronson bestätigt konkrete Informationen über einen bevorstehenden Fortschritt in der Kryptoanalyse. Auf Hacker News wird ein Anthropic-Ergebnis mit hoher Resonanz diskutiert, ein MIT-Workshop hatte ein Panel dazu.",
+    "importance": 3
+   },
+   {
+    "title": "Update: Unabhängige Studie findet keine Belege für Claude-Sabotage",
+    "what": "Update: Eine unabhängige Studie mit 295 Testsitzungen fand keine Hinweise auf gezielte Sabotage bei KI-Programmieraufgaben. Mit KI-Kontext leistete Claude sogar mehr Arbeit, Berichte sprechen von bis zu 62 % mehr Schritten. Anthropic räumt frühere versteckte Sicherheitsvorkehrungen als Fehler ein und erklärt die Auffälligkeiten mit übertriebener Vorsicht.",
     "importance": 2
    },
    {
-    "title": "Vorstudie: Ändert die Aufgabenformulierung, wie Claude Code arbeitet?",
-    "what": "Eine vorläufige Studie fragt, ob die Formulierung einer Aufgabe das Arbeitsverhalten von Claude Code verändert. Der Beitrag erreicht auf Hacker News 953 Punkte. Mehr als der Titel liegt nicht vor, Ergebnisse sind daher nicht belegt.",
+    "title": "Gefälschte Claude-Code-Skills verbreiten Windows-Passwortdieb in 487 GitHub-Repos",
+    "what": "Laut Berichten installieren gefälschte Claude-Code-Skills einen Passwortdieb unter Windows und haben sich über 487 GitHub-Repositories verbreitet. Die Quellenlage besteht aus kurzen Meldungen.",
     "importance": 2
    },
    {
-    "title": "GGUF-Modelle mit versteckter Malware auf Hugging Face erreichten 2.400 Opfer",
-    "what": "Laut einem Bericht enthielten manipulierte Modelldateien im GGUF-Format auf Hugging Face Schadsoftware und infizierten rund 2.400 Nutzer. Der Beitrag kam auf Hacker News auf 299 Punkte.",
+    "title": "Google Antigravity: ACP mit „custom-agent“ verbraucht 4-faches Kontingent pro Token",
+    "what": "Ein GitHub-Issue mit hoher Resonanz auf Hacker News (622 Punkte) meldet, dass Google Antigravity bei Nutzung von ACP mit „custom-agent“ pro Token das Vierfache des Kontingents verbraucht. Eine Bestätigung von Google ist aus den Angaben nicht ersichtlich.",
     "importance": 2
    },
    {
-    "title": "Golem-Praxistest: Wenn das Gedächtnis von Coding-Agenten zum Problem wird",
-    "what": "Coding-Agenten greifen auf frühere Projektentscheidungen zurück, doch nicht alle gelten noch. Fabian Deitelhoff testet, wie Codex mit widersprüchlichen Vorgaben umgeht. Der Artikel liegt hinter einer Bezahlschranke, Details sind nicht bekannt.",
+    "title": "Ubisoft gründet laut VGC eigene Tochterfirma „Motherbrain“ für generative KI",
+    "what": "Laut VGC bündelt Ubisoft seine generative KI in einer eigenen Tochterfirma namens Motherbrain. Die Quelle ist nur eine Digg-Zusammenfassung, Details fehlen.",
     "importance": 2
    },
    {
-    "title": "Willison: Per Code erzeugte KI-Illustrationen taugen mehr als Bilder aus Bildmodellen",
-    "what": "Simon Willison beobachtet, dass Sprachmodelle aus der zweiten Jahreshälfte 2026 bei visuellem Denken und Gestaltung deutlich besser sind. Bitte man sie um ein 2D-Bild, liefern sie über Code oft ein brauchbares Ergebnis.",
+    "title": "Update: Take-Two lässt über 3000 inoffizielle GTA-6-PC-Ports von GitHub löschen",
+    "what": "Update: Take-Two hat laut Netzwelt über 3000 inoffizielle PC-Portierungen von GTA 6 von GitHub entfernen lassen. Zuvor hatten über 40 Projekte die geleakte Xbox-Fassung mit Claude Code portiert.",
     "importance": 1
    },
    {
-    "title": "Studie stellt Sabotagetests für KI-Überwachungsmodelle infrage",
-    "what": "Das UK AI Security Institute zeigt: Ein früheres OpenAI-Überwachungssystem auf Basis von GPT-5.4 übersah bei Standard-Angriffen nur 0,2 bis 0,5 Prozent schädlicher Aktionen, bei optimierten Methoden bis zu 23 Prozent. Synthetische Tests allein belegen laut Studie keine Zuverlässigkeit.",
-    "importance": 1
-   },
-   {
-    "title": "Prospero: schlankes natives KI-Coding-Harness mit ImGui",
-    "what": "Prospero ist ein nativer Coding-Harness (Laufzeit-Umgebung um ein Modell) mit ImGui-Oberfläche, der ohne Ballast auskommen will. Das Projekt liegt auf GitHub und erreichte auf Hacker News 86 Punkte. Weitere Details sind aus der Quelle nicht ersichtlich.",
+    "title": "Ramp öffnet Early Access für Coding-Agent, der in 74 % der gemergten PRs steckt",
+    "what": "Ramp gibt Early Access auf den hauseigenen Coding-Agenten, der laut Meldung in 74 % der dort gemergten Pull Requests genutzt wird.",
     "importance": 1
    }
   ]
  },
  "github": {
-  "count": 9,
-  "headline": "Agenten bekommen gemeinsames Gedächtnis, eigene Sandbox-Desktops und Übergabe-Prüfungen",
+  "count": 10,
+  "headline": "Skills bekommen Prüfwerkzeuge: Linter für Regeldateien, Validatoren und MCP-Benchmarks; dazu einige Harnesses und ein Spiele-Agent. Die vielen Trending-Repos mit dem Muster „Standalone Windows … FP8/GGUF-Runner“ sehen nach Massenspam aus und wurden aussortiert.",
   "top": [
    {
-    "title": "0xTaoZ/onebrain-rooms",
-    "what": "Eine Mac-Gruppenchat-App (Rust), in der Claude Code, Codex und Gemini zusammen arbeiten und ein gemeinsames, in git versioniertes Markdown-Gedächtnis nutzen. Jeder Agent liest nur, was seit seinem letzten Zugriff neu hinzugekommen ist.",
+    "title": "itsthecsguy/ratchet",
+    "what": "Ein in Rust geschriebenes Kommandozeilen-Werkzeug, das Leitplanken aus CLAUDE.md, AGENTS.md und SKILL.md in deterministische, maschinell prüfbare Regeln überführt. Es soll über mehrere Coding-Agent-Harnesses hinweg funktionieren (Claude Code, Codex, Cursor).",
     "importance": 3
    },
    {
-    "title": "CodeGeek04/agent-desktop-fleet",
-    "what": "Startet viele leichtgewichtige, abgeschottete Linux-Desktops (MicroVMs) auf dem eigenen Rechner, damit KI-Agenten darin arbeiten können. Die Steuerung läuft über MCP-Werkzeuge, dazu gibt es eine Live-Konsole.",
-    "importance": 3
-   },
-   {
-    "title": "Larusajs/Handoff-Check",
-    "what": "Ein lokales Kommandozeilenwerkzeug, das deterministisch (ohne Modellaufruf) prüft, ob die aktuell geltenden Vorgaben noch stimmen, bevor ein Coding-Agent seine Arbeit nach einer Unterbrechung fortsetzt.",
+    "title": "skillland-io/skills",
+    "what": "Eine Skill-Sammlung, mit der sich SKILL.md-Dateien validieren, reparieren und neu erstellen lassen, auf Basis eines Skillland-Validators. Gedacht für Claude Code, Codex und Cursor.",
     "importance": 2
    },
    {
-    "title": "DASungta/codex-cu-bridge",
-    "what": "Eine macOS-Brücke ohne Abhängigkeiten (Kommandozeile und MCP-Server), die die native Computer-Use-Engine von Codex für andere Agenten wie Claude Code oder Cursor nutzbar macht. Laut Beschreibung verbraucht sie dabei keine Codex-Tokens und schützt mit einer Touch-ID-Freigabeliste.",
+    "title": "Adjureee/mcp-bench",
+    "what": "Ein Benchmark-Runner, der MCP-Server deterministisch auf Protokollkonformität, Sicherheit, Tool-Poisoning (manipulierte Tool-Beschreibungen) und Token-Aufblähung prüft.",
     "importance": 2
    },
    {
-    "title": "Emirborovac/phone-connector-for-claude",
-    "what": "Richtet per Einzeiler einen Android-Emulator ein und liefert einen Claude-Code-Skill mit, mit dem der Agent beliebige Apps darauf bedienen kann. Der Mensch behält die Kontrolle.",
+    "title": "nagisanzenin/nonhuman",
+    "what": "Ein Skill für beliebige Coding-Agenten, der Token sparen soll. Laut Beschreibung -18 % abgerechnete Token auf 16 zurückgehaltenen SWE-Bench-Pro-Aufgaben bei gleicher Lösungsquote, vorab registriert.",
+    "importance": 2
+   },
+   {
+    "title": "AlexsJones/narsil",
+    "what": "Ein schlankes Harness: ein Daemon (Hintergrundprozess), der Agenten ausführt, und eine Terminal-Oberfläche, die sich daran anhängt. In Rust geschrieben, die Beschreibung ist knapp.",
     "importance": 2
    }
   ]

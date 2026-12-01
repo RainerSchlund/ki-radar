@@ -1,76 +1,76 @@
 {
- "date": "2026-11-30",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-11-30.html",
+ "date": "2026-12-01",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-01.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 14,
-  "headline": "KI-Labore und Kryptografie: Anthropic-Ankündigung zur Kryptoanalyse erwartet",
+  "count": 13,
+  "headline": "Claudes Kryptografie-Fund relativiert sich, Anthropic bremst, AWS jagt Bugs mit Beweisen",
   "top": [
    {
-    "title": "Kryptografie-Experten bereiten Statement zu mutmaßlichem Anthropic-Durchbruch vor",
-    "what": "Die neu gegründete Cryptography Incident Review Group (21 Fachleute von Stanford, MIT und Johns Hopkins) hat ein erstes Statement angekündigt. Scott Aaronson bestätigt konkrete Informationen über einen bevorstehenden Fortschritt in der Kryptoanalyse. Auf Hacker News wird ein Anthropic-Ergebnis mit hoher Resonanz diskutiert, ein MIT-Workshop hatte ein Panel dazu.",
+    "title": "Update: Claudes Krypto-Fund trifft laut Experten nur Quantenrechner, Kosten „galaktisch“",
+    "what": "Laut Forscher Nadim Kobeissi soll Claude eigenständig eine Schwachstelle in gitterbasierter Post-Quanten-Kryptografie (ML-KEM, Falcon, ML-DSA) gefunden haben. Die Angriffsidee funktioniert nur auf Quantencomputern, und Fachleute bezeichnen den Rechenaufwand als „galaktisch“.",
     "importance": 3
    },
    {
-    "title": "Update: Unabhängige Studie findet keine Belege für Claude-Sabotage",
-    "what": "Update: Eine unabhängige Studie mit 295 Testsitzungen fand keine Hinweise auf gezielte Sabotage bei KI-Programmieraufgaben. Mit KI-Kontext leistete Claude sogar mehr Arbeit, Berichte sprechen von bis zu 62 % mehr Schritten. Anthropic räumt frühere versteckte Sicherheitsvorkehrungen als Fehler ein und erklärt die Auffälligkeiten mit übertriebener Vorsicht.",
+    "title": "Anthropic verschiebt Vortraining um sechs Wochen und fordert Tempolimit per Gesetz",
+    "what": "Anthropic stellt das Vortraining der nächsten Modellgeneration um mindestens sechs Wochen zurück und verlagert über 100 Mitarbeitende in Sicherheitsteams. CEO Amodei fordert ein Gesetz mit staatlichen Blockaderechten und einer Wartefrist von 60 bis 90 Tagen gegen rekursive Selbstverbesserung. OpenAI zog Stunden später mit einem ähnlichen Aufruf nach, nannte aber keine Durchsetzung.",
+    "importance": 3
+   },
+   {
+    "title": "AWS Project C2 beweist Code mathematisch und findet Bugs, die KI-Modelle übersehen",
+    "what": "AWS kündigte Project C2 an, einen Dienst, bei dem Sprachmodelle mathematische Beweise über Code schreiben. Laut AWS findet er Fehler, die selbst die besten KI-Modelle verpassen.",
+    "importance": 3
+   },
+   {
+    "title": "Update: SpaceXSI führt Cursor unter der Marke Grok Build zusammen",
+    "what": "Cursor und die bisherigen KI-Coding-Werkzeuge von SpaceXSI laufen künftig unter Grok Build. Die Desktop-App erhält ein neu geschriebenes Agents-Window, Multiplayer-Projekte und Computer-Use; berichtet wird auch eine Änderung für Teams ab 7. Dezember.",
     "importance": 2
    },
    {
-    "title": "Gefälschte Claude-Code-Skills verbreiten Windows-Passwortdieb in 487 GitHub-Repos",
-    "what": "Laut Berichten installieren gefälschte Claude-Code-Skills einen Passwortdieb unter Windows und haben sich über 487 GitHub-Repositories verbreitet. Die Quellenlage besteht aus kurzen Meldungen.",
+    "title": "AWS Kiro Crew: Teams teilen sich Gruppen von Coding-Agenten",
+    "what": "Kiro Crew, mit dem Entwickler Arbeit an eine Gruppe von KI-Coding-Agenten geben, wird mehrbenutzerfähig. Mehrere Personen können nun gemeinsam dieselben Agenten-Crews nutzen.",
     "importance": 2
    },
    {
-    "title": "Google Antigravity: ACP mit „custom-agent“ verbraucht 4-faches Kontingent pro Token",
-    "what": "Ein GitHub-Issue mit hoher Resonanz auf Hacker News (622 Punkte) meldet, dass Google Antigravity bei Nutzung von ACP mit „custom-agent“ pro Token das Vierfache des Kontingents verbraucht. Eine Bestätigung von Google ist aus den Angaben nicht ersichtlich.",
+    "title": "GitHub erklärt Copilot-Code-Review: mehrere unabhängige KI-Prüfer, weniger Rauschen",
+    "what": "GitHub beschreibt, wie Copilot Code Review mehrere unabhängige KI-Prüfer kombiniert, um mehr Fehler bei weniger Fehlalarmen zu finden.",
     "importance": 2
    },
    {
-    "title": "Ubisoft gründet laut VGC eigene Tochterfirma „Motherbrain“ für generative KI",
-    "what": "Laut VGC bündelt Ubisoft seine generative KI in einer eigenen Tochterfirma namens Motherbrain. Die Quelle ist nur eine Digg-Zusammenfassung, Details fehlen.",
+    "title": "Google: Ab Februar 2027 müssen KI-Agenten über MCP-Server auf Gmail und Drive zugreifen",
+    "what": "Golem berichtet von neuen Regeln: Ab Februar 2027 gilt für den Zugriff von KI-Agenten auf Gmail, Drive und weitere Google-Dienste ein MCP-Server als Pflicht.",
     "importance": 2
-   },
-   {
-    "title": "Update: Take-Two lässt über 3000 inoffizielle GTA-6-PC-Ports von GitHub löschen",
-    "what": "Update: Take-Two hat laut Netzwelt über 3000 inoffizielle PC-Portierungen von GTA 6 von GitHub entfernen lassen. Zuvor hatten über 40 Projekte die geleakte Xbox-Fassung mit Claude Code portiert.",
-    "importance": 1
-   },
-   {
-    "title": "Ramp öffnet Early Access für Coding-Agent, der in 74 % der gemergten PRs steckt",
-    "what": "Ramp gibt Early Access auf den hauseigenen Coding-Agenten, der laut Meldung in 74 % der dort gemergten Pull Requests genutzt wird.",
-    "importance": 1
    }
   ]
  },
  "github": {
   "count": 10,
-  "headline": "Skills bekommen Prüfwerkzeuge: Linter für Regeldateien, Validatoren und MCP-Benchmarks; dazu einige Harnesses und ein Spiele-Agent. Die vielen Trending-Repos mit dem Muster „Standalone Windows … FP8/GGUF-Runner“ sehen nach Massenspam aus und wurden aussortiert.",
+  "headline": "Agenten-Gedächtnis, Prüfwerkzeuge und Skills für Coding-Agenten dominieren den Tag",
   "top": [
    {
-    "title": "itsthecsguy/ratchet",
-    "what": "Ein in Rust geschriebenes Kommandozeilen-Werkzeug, das Leitplanken aus CLAUDE.md, AGENTS.md und SKILL.md in deterministische, maschinell prüfbare Regeln überführt. Es soll über mehrere Coding-Agent-Harnesses hinweg funktionieren (Claude Code, Codex, Cursor).",
+    "title": "mvplab-ai/agentdream",
+    "what": "agentdream räumt das Gedächtnis eines KI-Agenten in Ruhephasen auf, ähnlich wie Schlaf. Doppelte Notizen werden zusammengeführt, veraltete oder falsche anhand von Gesprächsprotokollen korrigiert, und es werden Erkenntnisse herausgezogen. Es funktioniert laut Beschreibung mit jedem Modell und läuft lokal.",
     "importance": 3
    },
    {
-    "title": "skillland-io/skills",
-    "what": "Eine Skill-Sammlung, mit der sich SKILL.md-Dateien validieren, reparieren und neu erstellen lassen, auf Basis eines Skillland-Validators. Gedacht für Claude Code, Codex und Cursor.",
+    "title": "sherwinvishesh/clara",
+    "what": "clara ist Projektmanagement für Teams, die mit Coding-Agenten arbeiten. Das Board besteht aus Markdown-Dateien im Repo. Menschen nutzen eine Kommandozeile und ein Web-Board, Agenten greifen per MCP (Schnittstelle, über die Agenten Werkzeuge aufrufen) zu. Als Themen sind Git-Worktrees (parallele Arbeitskopien) und Claude Code genannt.",
     "importance": 2
    },
    {
-    "title": "Adjureee/mcp-bench",
-    "what": "Ein Benchmark-Runner, der MCP-Server deterministisch auf Protokollkonformität, Sicherheit, Tool-Poisoning (manipulierte Tool-Beschreibungen) und Token-Aufblähung prüft.",
+    "title": "PenglinChina/footgun-guard",
+    "what": "footgun-guard sucht nach 72 typischen Fallen (Fehlern, mit denen man sich leicht selbst schadet) in C, C++, C#, Java, JS/TS, Python, Go und Rust. Es besteht aus vier Teilen: einem Skill mit Anweisungen, einem Prüfprogramm ohne Abhängigkeiten, einem Hook (Einhängepunkt), der nach jeder Änderung Rückmeldung gibt, und einer Prüfung in der CI.",
     "importance": 2
    },
    {
-    "title": "nagisanzenin/nonhuman",
-    "what": "Ein Skill für beliebige Coding-Agenten, der Token sparen soll. Laut Beschreibung -18 % abgerechnete Token auf 16 zurückgehaltenen SWE-Bench-Pro-Aufgaben bei gleicher Lösungsquote, vorab registriert.",
+    "title": "mocasus/unprompted",
+    "what": "unprompted bündelt einen Skill, Regeln, Referenzwerte und ein automatisches Prüfwerkzeug für Weboberflächen. Das soll den typischen Einheitslook KI-generierter Seiten vermeiden. Es richtet sich an mehrere Coding-Agenten wie Claude Code und Cursor.",
     "importance": 2
    },
    {
-    "title": "AlexsJones/narsil",
-    "what": "Ein schlankes Harness: ein Daemon (Hintergrundprozess), der Agenten ausführt, und eine Terminal-Oberfläche, die sich daran anhängt. In Rust geschrieben, die Beschreibung ist knapp.",
+    "title": "shifulegend/claude-ready",
+    "what": "claude-ready ist ein einzelner Skill, der ein Repo untersucht und daraus eine schlanke CLAUDE.md (Anweisungsdatei für Claude Code), gezielte Regeln, Berechtigungen und Hooks erzeugt.",
     "importance": 2
    }
   ]

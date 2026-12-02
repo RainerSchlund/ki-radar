@@ -1,76 +1,76 @@
 {
- "date": "2026-12-01",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-01.html",
+ "date": "2026-12-02",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-02.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 13,
-  "headline": "Claudes Kryptografie-Fund relativiert sich, Anthropic bremst, AWS jagt Bugs mit Beweisen",
+  "count": 11,
+  "headline": "Amazon bringt mit Ergo ein offenes 1,1-Billionen-Modell, AWS setzt auf Agenten-Absicherung, Steam-Absage wirkt nach",
   "top": [
    {
-    "title": "Update: Claudes Krypto-Fund trifft laut Experten nur Quantenrechner, Kosten „galaktisch“",
-    "what": "Laut Forscher Nadim Kobeissi soll Claude eigenständig eine Schwachstelle in gitterbasierter Post-Quanten-Kryptografie (ML-KEM, Falcon, ML-DSA) gefunden haben. Die Angriffsidee funktioniert nur auf Quantencomputern, und Fachleute bezeichnen den Rechenaufwand als „galaktisch“.",
+    "title": "AWS veröffentlicht Ergo: offenes 1,1-Billionen-Parameter-Modell als US-Antwort auf Kimi",
+    "what": "Amazon hat auf der re:Invent mit Ergo sein erstes selbst entwickeltes Open-Weights-Modell vorgestellt (1,1 Billionen Parameter). Auf Coding-Benchmarks erreicht es laut Decoder 74,2 % (DeepSWE) und 31,5 % (FrontierSWE v2) und liegt damit teils vorn unter US-Open-Weight-Modellen, aber knapp hinter chinesischen Spitzenmodellen.",
     "importance": 3
    },
    {
-    "title": "Anthropic verschiebt Vortraining um sechs Wochen und fordert Tempolimit per Gesetz",
-    "what": "Anthropic stellt das Vortraining der nächsten Modellgeneration um mindestens sechs Wochen zurück und verlagert über 100 Mitarbeitende in Sicherheitsteams. CEO Amodei fordert ein Gesetz mit staatlichen Blockaderechten und einer Wartefrist von 60 bis 90 Tagen gegen rekursive Selbstverbesserung. OpenAI zog Stunden später mit einem ähnlichen Aufruf nach, nannte aber keine Durchsetzung.",
-    "importance": 3
-   },
-   {
-    "title": "AWS Project C2 beweist Code mathematisch und findet Bugs, die KI-Modelle übersehen",
-    "what": "AWS kündigte Project C2 an, einen Dienst, bei dem Sprachmodelle mathematische Beweise über Code schreiben. Laut AWS findet er Fehler, die selbst die besten KI-Modelle verpassen.",
-    "importance": 3
-   },
-   {
-    "title": "Update: SpaceXSI führt Cursor unter der Marke Grok Build zusammen",
-    "what": "Cursor und die bisherigen KI-Coding-Werkzeuge von SpaceXSI laufen künftig unter Grok Build. Die Desktop-App erhält ein neu geschriebenes Agents-Window, Multiplayer-Projekte und Computer-Use; berichtet wird auch eine Änderung für Teams ab 7. Dezember.",
+    "title": "AWS Greenlight beweist per automatisiertem Schlussfolgern, was KI-Agenten nicht tun können",
+    "what": "AWS hat mit Greenlight einen Dienst gestartet, der mit Methoden des automatisierten Schlussfolgerns (mathematischer Beweis statt Stichproben) nachweisen soll, was Agenten tun und was nicht. Die Berichte stützen sich auf The New Stack und GeekWire.",
     "importance": 2
    },
    {
-    "title": "AWS Kiro Crew: Teams teilen sich Gruppen von Coding-Agenten",
-    "what": "Kiro Crew, mit dem Entwickler Arbeit an eine Gruppe von KI-Coding-Agenten geben, wird mehrbenutzerfähig. Mehrere Personen können nun gemeinsam dieselben Agenten-Crews nutzen.",
+    "title": "Steam Next Fest: Branche reagiert auf Valves Absage mit scharfer Kritik",
+    "what": "Valve hat das Next Fest im Februar 2027 abgesagt, um Prüf- und Aufnahmeprozesse nach einem starken Anstieg an Einreichungen zu verbessern. Laut GamesIndustry.biz kritisieren Entwickler, dass kleine Studios für das Problem büßen, und Rock Paper Shotgun merkt an, dass Valve KI nicht erwähnt. Im November erschienen laut einer Meldung 5.253 Spiele, 53 % mit KI-Hinweis.",
     "importance": 2
    },
    {
-    "title": "GitHub erklärt Copilot-Code-Review: mehrere unabhängige KI-Prüfer, weniger Rauschen",
-    "what": "GitHub beschreibt, wie Copilot Code Review mehrere unabhängige KI-Prüfer kombiniert, um mehr Fehler bei weniger Fehlalarmen zu finden.",
+    "title": "Codex Cloud bedient jetzt Browser und Desktop und testet Apps selbst",
+    "what": "OpenAIs Coding-Agent Codex kann in Codex Cloud nun einen Browser und einen Desktop steuern. Damit kann er gebaute Web-Apps selbstständig ausprobieren und testen.",
     "importance": 2
    },
    {
-    "title": "Google: Ab Februar 2027 müssen KI-Agenten über MCP-Server auf Gmail und Drive zugreifen",
-    "what": "Golem berichtet von neuen Regeln: Ab Februar 2027 gilt für den Zugriff von KI-Agenten auf Gmail, Drive und weitere Google-Dienste ein MCP-Server als Pflicht.",
+    "title": "AWS stellt Strands Factory als Open-Source-Referenz für autonome Engineering-Arbeit vor",
+    "what": "Das Strands-Team von AWS hat Strands Factory veröffentlicht, eine Referenzarchitektur für eine Software-Fabrik auf Basis des Strands Harness. Agenten sollen Issues sortieren, Bugs reproduzieren, Fixes schreiben und Pull Requests prüfen.",
     "importance": 2
+   },
+   {
+    "title": "Hugging Face trainiert offene Modelle direkt im Coding-Agenten, den sie nutzen werden",
+    "what": "Hugging Face hat ein reproduzierbares Rezept und offene LoRA-Adapter veröffentlicht. Ein eingefrorenes Basismodell wird per Reinforcement Learning innerhalb des Coding-Agenten trainiert, in dem es später laufen soll.",
+    "importance": 2
+   },
+   {
+    "title": "Google lockert Antigravity-Bedingungen nach Entwicklerprotest gegen Drittagenten-Sperre",
+    "what": "Google hat die Nutzungsbedingungen von Antigravity überarbeitet, nachdem Entwickler Einschränkungen für die Steuerung durch Drittanbieter-Agenten kritisiert hatten. Theo betont, Google sperre nicht wegen T3 Code, die Änderung solle dies klarstellen.",
+    "importance": 1
    }
   ]
  },
  "github": {
-  "count": 10,
-  "headline": "Agenten-Gedächtnis, Prüfwerkzeuge und Skills für Coding-Agenten dominieren den Tag",
+  "count": 13,
+  "headline": "Agenten-Gedächtnis und Skills für Coding-Agenten dominieren, dazu erste Brücken zwischen Antigravity, Codex und Mobilgeräten",
   "top": [
    {
-    "title": "mvplab-ai/agentdream",
-    "what": "agentdream räumt das Gedächtnis eines KI-Agenten in Ruhephasen auf, ähnlich wie Schlaf. Doppelte Notizen werden zusammengeführt, veraltete oder falsche anhand von Gesprächsprotokollen korrigiert, und es werden Erkenntnisse herausgezogen. Es funktioniert laut Beschreibung mit jedem Modell und läuft lokal.",
-    "importance": 3
-   },
-   {
-    "title": "sherwinvishesh/clara",
-    "what": "clara ist Projektmanagement für Teams, die mit Coding-Agenten arbeiten. Das Board besteht aus Markdown-Dateien im Repo. Menschen nutzen eine Kommandozeile und ein Web-Board, Agenten greifen per MCP (Schnittstelle, über die Agenten Werkzeuge aufrufen) zu. Als Themen sind Git-Worktrees (parallele Arbeitskopien) und Claude Code genannt.",
+    "title": "JZzzzStudio/CosmicPhantom",
+    "what": "Lokale Gedächtnis-Engine für KI-Agenten auf Basis von SQLite (JavaScript). Laut Beschreibung ist sie lokal-first, wiedergabefähig (replayable) und nachprüfbar (auditable).",
     "importance": 2
    },
    {
-    "title": "PenglinChina/footgun-guard",
-    "what": "footgun-guard sucht nach 72 typischen Fallen (Fehlern, mit denen man sich leicht selbst schadet) in C, C++, C#, Java, JS/TS, Python, Go und Rust. Es besteht aus vier Teilen: einem Skill mit Anweisungen, einem Prüfprogramm ohne Abhängigkeiten, einem Hook (Einhängepunkt), der nach jeder Änderung Rückmeldung gibt, und einer Prüfung in der CI.",
+    "title": "EnesKeremAYDIN/SeniorMode",
+    "what": "Sammlung von Skills mit praktischem Engineering-Wissen für Coding-Agenten, laut Topics für Claude Code, Codex und Gemini CLI nutzbar und lokal-first.",
     "importance": 2
    },
    {
-    "title": "mocasus/unprompted",
-    "what": "unprompted bündelt einen Skill, Regeln, Referenzwerte und ein automatisches Prüfwerkzeug für Weboberflächen. Das soll den typischen Einheitslook KI-generierter Seiten vermeiden. Es richtet sich an mehrere Coding-Agenten wie Claude Code und Cursor.",
+    "title": "egoist/oi",
+    "what": "Ein neuer Coding-Agent namens oi, geschrieben in Zig, von egoist. Die Beschreibung nennt sonst nichts; Funktionsumfang unklar.",
     "importance": 2
    },
    {
-    "title": "shifulegend/claude-ready",
-    "what": "claude-ready ist ein einzelner Skill, der ein Repo untersucht und daraus eine schlanke CLAUDE.md (Anweisungsdatei für Claude Code), gezielte Regeln, Berechtigungen und Hooks erzeugt.",
+    "title": "cosmosomo/WebAI2PC",
+    "what": "Selbst gehosteter entfernter MCP-Server, der Gemini Web, Gemini Tasks und ChatGPT mit dem eigenen Rechner (Windows, macOS, Linux) verbindet: Dateien, Shell, Python, Office. Zugriff über Streamable HTTP mit OAuth 2.1.",
+    "importance": 2
+   },
+   {
+    "title": "tobi/dgx-station-autoresearch",
+    "what": "Von tobi (Autor-Name aus der Repo-Adresse) angelegte Inferenz-Engine in Rust mit CUDA-Code für NVIDIA DGX Station GB300, laut Beschreibung per „Autoresearch“ (automatisierte, agentengetriebene Optimierung) entstanden.",
     "importance": 2
    }
   ]

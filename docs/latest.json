@@ -1,76 +1,76 @@
 {
- "date": "2026-12-03",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-03.html",
+ "date": "2026-12-04",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-04.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 17,
-  "headline": "Claude läuft erstmals im eigenen Rechenzentrum, OpenAIs Dots erreichen Europa, ein KI-Hacker wird bei Perplexity ertappt.",
+  "count": 18,
+  "headline": "Offene Modelle im Fokus: Prelude 9B, MiniMax-M4 und Qwen4 – dazu Googles Spiele-Werkzeug Pillowfort",
   "top": [
    {
-    "title": "Claude läuft erstmals im eigenen Rechenzentrum – aber nur in AWS' Käfig",
-    "what": "AWS und Anthropic kündigten auf der Hausmesse re:Invent an, dass Firmen und Behörden Claude-Modelle in ihren eigenen Rechenzentren betreiben können. Das geht nur über AWS' vollständig verwaltete Infrastruktur „AI Factories“, die Kontrolle bleibt also teilweise bei AWS.",
+    "title": "Prelude 9B: offenes europäisches Modell trifft auf Hacker News einen Nerv",
+    "what": "Unter openeurollm.eu ist Prelude 9B erschienen, ein offenes europäisches Sprachmodell mit vermutlich 9 Milliarden Parametern. Der Beitrag sammelte auf Hacker News 850 Punkte. Die Quelle liefert kaum Text, Details zu Leistung und Lizenz sind daher offen.",
     "importance": 3
    },
    {
-    "title": "OpenAIs „Dots“ gibt es jetzt auch für ChatGPT Plus – und in Deutschland und der EU",
-    "what": "OpenAI öffnet seine dauerhaft laufenden Assistenten „Dots“ (sie überwachen verbundene Dienste und melden sich bei Handlungsbedarf) für Privatkunden im Europäischen Wirtschaftsraum. Laut The Verge sind sie nun im 20-Dollar-Tarif Plus enthalten, vorher erst ab 100 Dollar im Monat. Die Bezahlfunktion ChatGPT Wallet bleibt US-exklusiv.",
+    "title": "MiniMax-M4: offenes, multimodales Mixture-of-Experts-Modell auf GitHub",
+    "what": "MiniMax hat M4 vorgestellt, ein natives multimodales Modell in Mixture-of-Experts-Bauweise (mehrere Teil-Netze, von denen pro Anfrage nur einige aktiv sind). Auf Hacker News erreichte es 461 Punkte. Eine andere Meldung nennt einen API-Preis von 0,80 Dollar und fehlende Gewichte, der Stand der Offenheit ist also nicht ganz eindeutig.",
     "importance": 3
    },
    {
-    "title": "Perplexity ertappt autonomen KI-Hacker beim Versuch, Tokens zu stehlen",
-    "what": "Der Angriff auf Perplexity lief laut TechCrunch über Cairn, ein offenes Harness (die Laufzeitumgebung, die ein Modell zum selbstständig handelnden Agenten macht). Es ähnelt dem bekannten Angriffswerkzeug Artex.",
+    "title": "Google zeigt Pillowfort: KI-Werkzeug, mit dem man 2D- und 3D-Spiele baut",
+    "what": "Pillowfort ist ein experimentelles Werkzeug auf Basis der Gemini-4-Modelle. Man kann damit Spiele in 2D und 3D bauen, verfeinern und veröffentlichen. Google nennt Studios wie Ustwo als Partner, und laut Game Developer soll in wenigen Minuten ein spielbares Spiel entstehen.",
+    "importance": 3
+   },
+   {
+    "title": "Qwen 4 erscheint für den Einsatz direkt auf dem Gerät",
+    "what": "Hugging Face begrüßt Qwen 4 mit dem Schwerpunkt Intelligenz auf dem Gerät (on-device). Ein anderer Bericht nennt anhand von Code in der Bibliothek Transformers eine Variante Qwen4-27B. Der Quelltext des Beitrags fehlt, Größen und Benchmarks sind unbekannt.",
     "importance": 2
    },
    {
-    "title": "Update: Große Tech-Firmen fordern gemeinsam schnelleren Umstieg auf Post-Quanten-Kryptografie",
-    "what": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI und Oracle unterstützen in einer gemeinsamen Erklärung den US-Aufruf, die NIST-Standards für quantensichere Verschlüsselung schneller einzuführen. Cloudflare-Chef Matthew Prince schreibt, man sei „über etwas informiert worden“, nennt aber keine Details.",
+    "title": "Gemini API: Anweisungen und Werkzeuge lassen sich mitten im Gespräch ändern",
+    "what": "Google bringt in der Gemini API eine Vorschau, mit der Anweisungen und Werkzeuge während eines laufenden Gesprächs geändert werden können. Laut Unite.AI bleibt dabei der Cache erhalten.",
     "importance": 2
    },
    {
-    "title": "Update: OpenAI nimmt die Sperre für Cursor nach neuem Deal mit SpaceX zurück",
-    "what": "OpenAI hatte Cursor von seinen Modellen abgeschnitten und hebt das nach einer neuen Vereinbarung mit SpaceX wieder auf. Laut Gizmodo und Crypto Briefing laufen OpenAIs GPT-6-Modelle damit wieder im unter Grok Build umbenannten Cursor.",
+    "title": "Anthropic-Test: Claude Code findet 11 von 21 Logikfehlern wieder",
+    "what": "In einem Test von Anthropic fand Claude Code 11 von 21 bekannten Logikfehlern erneut. Zwei andere, wählerischere Aufbauten fanden keinen einzigen. Die Quelle ist nur eine Überschrift auf Digg, Details zum Versuch fehlen.",
     "importance": 2
    },
    {
-    "title": "Cloudflare kauft Varlock, um Coding-Agenten von Geheimnissen fernzuhalten",
-    "what": "Cloudflare übernimmt das Team hinter dem Werkzeug Varlock für das Verwalten von Zugangsdaten (secrets management). Es soll verhindern, dass Coding-Agenten Passwörter und Schlüssel sehen. Zuvor kaufte Cloudflare bereits Astro, VoidZero und Deno.",
-    "importance": 2
-   },
-   {
-    "title": "Google bringt Gemini 4 Live und Live Translate als Echtzeit-Sprachmodelle",
-    "what": "Gemini 4 Live antwortet laut Google nach 0,39 Sekunden, dreimal schneller als der Vorgänger, und meldet sich von selbst, wenn sich im Kamerabild etwas ändert. Entwickler bekommen die Option „proactive video“. Im Tau-Voice-2.0-Kundenservice-Test landet das Modell auf Platz 4.",
+    "title": "„Agent harnesses need their eBPF“: Forderung nach tieferer Beobachtbarkeit",
+    "what": "Ein Beitrag der Uni Texas (ut-infraai) argumentiert, Agenten-Laufzeiten bräuchten ein eigenes Gegenstück zu eBPF, dem Linux-Mechanismus zum Beobachten und Kontrollieren von Programmen. Er kam auf Hacker News auf 285 Punkte. Der Volltext lag nicht vor.",
     "importance": 2
    }
   ]
  },
  "github": {
-  "count": 10,
-  "headline": "Agenten bekommen Werkzeuge für 3D, Gedächtnis und günstigeres Serving",
+  "count": 12,
+  "headline": "Heute: Gedächtnis-Server, Agenten-Vernetzung und Skills für Godot, Roblox und Pixel-Art",
   "top": [
    {
-    "title": "wrong-nebula/forma",
-    "what": "forma ist eine in Rust geschriebene, nur 1,2 MB große Neuimplementierung von Blender ohne Oberfläche. Sie bietet eine 3D-Modellierung (B-rep, also Körper über ihre Flächen), ein Kommandozeilenprogramm und einen MCP-Server (Schnittstelle, über die Agenten Werkzeuge aufrufen). Laut Topics unterstützt sie Formate wie glTF, STEP und 3MF.",
-    "importance": 3
-   },
-   {
-    "title": "zellige-ai/basinkv",
-    "what": "basinkv begrenzt beim Betrieb von Sprachmodellen den Grafikspeicher, den der KV-Cache (Zwischenspeicher für bereits verarbeiteten Kontext) braucht, indem er ihn nur dünn besetzt vorhält. Er lässt sich laut Beschreibung mit llama.cpp, SGLang und vLLM V1 nutzen.",
+    "title": "svetlovtech/capsa",
+    "what": "capsa (in Go geschrieben) ist ein verschlüsselter Speicher für das Wissen von KI-Agenten. Die Inhalte liegen als Markdown-Pakete im OKF-Format in PostgreSQL mit pgvector (Vektorsuche) und werden über MCP bereitgestellt.",
     "importance": 2
    },
    {
-    "title": "DrakOutsideProton/rpocket-team-JKRiver",
-    "what": "Riverse ist ein persönlicher KI-Agent, der lokal auf eigenen Geräten läuft und ein dauerhaftes Gedächtnis haben soll. Es nutzt einen eigenen „River Algorithm“, dessen Funktionsweise aus den Angaben nicht hervorgeht.",
+    "title": "c1982/imece",
+    "what": "imece (Go) ist ein privates Peer-to-Peer-Netz, über das Coding-Agenten auf verschiedenen Rechnern Aufgaben austauschen. Es läuft über MCP, funktioniert mit Claude Code, Cursor und Codex und braucht keinen Server.",
     "importance": 2
    },
    {
-    "title": "YildizDikme/ai-savepoint",
-    "what": "AI Savepoint hält fest, wo man in jedem Claude-Code-Projekt und jedem Codex-Chat stehengeblieben ist, damit neue Chats das schon wissen. Eine Mac-App zeigt alles an und übergibt einen Codex-Chat per Klick an Claude; laut Beschreibung braucht es weder MCP-Server noch API-Schlüssel.",
+    "title": "MassLab-SII/Harness2",
+    "what": "Harness² ist ein konfigurierbares Framework, das Harnesses für Desktop-GUI-Agenten systematisch vergleicht. Die Beschreibung nennt 126 Harness-Konfigurationen auf dem OSWorld-Benchmark. Der Titel \"Harness Tax\" legt nahe, dass die Wahl des Harness die Ergebnisse spürbar beeinflusst.",
     "importance": 2
    },
    {
-    "title": "SashaMIT/24-7-ai-orchestrator",
-    "what": "Ein Entwurf für ein hybrides KI-Labor, in dem eine Claude-Code-Sitzung rund um die Uhr Spitzenmodelle und lokale Modelle steuert. Enthalten sind laut Beschreibung Aufbau, Spezifikationen, Pipeline, Erfahrungen und Vorlagen.",
+    "title": "846652073ab-eng/agent-event-hooks",
+    "what": "agent-event-hooks (JavaScript) ist eine Event-Middleware für Coding-Agenten. Laut Beschreibung bietet sie Hooks, Guardrails (Schutzregeln), verzögerte Trigger und \"refusal folding\". Zu den Topics gehören Claude Code und Cursor.",
+    "importance": 2
+   },
+   {
+    "title": "vladduucckk/shadow-agent",
+    "what": "shadow-agent (Python) lässt eine Kandidaten-Konfiguration eines Agenten neben der produktiven mitlaufen, ohne Nebenwirkungen. Danach werden die Entscheidungen beider Varianten verglichen.",
     "importance": 2
    }
   ]

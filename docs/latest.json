@@ -1,76 +1,76 @@
 {
- "date": "2026-12-04",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-04.html",
+ "date": "2026-12-05",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-05.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 18,
-  "headline": "Offene Modelle im Fokus: Prelude 9B, MiniMax-M4 und Qwen4 – dazu Googles Spiele-Werkzeug Pillowfort",
+  "count": 12,
+  "headline": "Claude Code verdichtet früher, Qwen4 wird offen, KI-Krypto-Forschung zieht Fristen nach sich",
   "top": [
    {
-    "title": "Prelude 9B: offenes europäisches Modell trifft auf Hacker News einen Nerv",
-    "what": "Unter openeurollm.eu ist Prelude 9B erschienen, ein offenes europäisches Sprachmodell mit vermutlich 9 Milliarden Parametern. Der Beitrag sammelte auf Hacker News 850 Punkte. Die Quelle liefert kaum Text, Details zu Leistung und Lizenz sind daher offen.",
+    "title": "Harvard-Studie: KI beschleunigt das Coden, aber nicht die Auslieferung",
+    "what": "Harvard hat laut The New Stack 445 Millionen Arbeitsereignisse ausgewertet. Ergebnis: KI-Werkzeuge machen das Schreiben von Code schneller, die Software kommt dadurch aber nicht schneller beim Kunden an.",
     "importance": 3
    },
    {
-    "title": "MiniMax-M4: offenes, multimodales Mixture-of-Experts-Modell auf GitHub",
-    "what": "MiniMax hat M4 vorgestellt, ein natives multimodales Modell in Mixture-of-Experts-Bauweise (mehrere Teil-Netze, von denen pro Anfrage nur einige aktiv sind). Auf Hacker News erreichte es 461 Punkte. Eine andere Meldung nennt einen API-Preis von 0,80 Dollar und fehlende Gewichte, der Stand der Offenheit ist also nicht ganz eindeutig.",
+    "title": "Claude Code fasst Sitzungen schon bei 400.000 statt 1 Million Tokens zusammen",
+    "what": "Claude Code verdichtet lange Sitzungen jetzt automatisch bei 400.000 Tokens, vorher erst bei 1 Million. Anthropic erwartet davon bessere Ergebnisse in langen Sitzungen; man kann auf das alte Verhalten zurückstellen.",
     "importance": 3
    },
    {
-    "title": "Google zeigt Pillowfort: KI-Werkzeug, mit dem man 2D- und 3D-Spiele baut",
-    "what": "Pillowfort ist ein experimentelles Werkzeug auf Basis der Gemini-4-Modelle. Man kann damit Spiele in 2D und 3D bauen, verfeinern und veröffentlichen. Google nennt Studios wie Ustwo als Partner, und laut Game Developer soll in wenigen Minuten ein spielbares Spiel entstehen.",
-    "importance": 3
-   },
-   {
-    "title": "Qwen 4 erscheint für den Einsatz direkt auf dem Gerät",
-    "what": "Hugging Face begrüßt Qwen 4 mit dem Schwerpunkt Intelligenz auf dem Gerät (on-device). Ein anderer Bericht nennt anhand von Code in der Bibliothek Transformers eine Variante Qwen4-27B. Der Quelltext des Beitrags fehlt, Größen und Benchmarks sind unbekannt.",
+    "title": "Alibaba veröffentlicht offenes Qwen4-35B-A3B für lange Agenten-Aufgaben",
+    "what": "Das offene Modell mit Bildverarbeitung nutzt die Architektur des Flaggschiffs Qwen4-Max und aktiviert nur 3 von 35 Milliarden Parametern. Laut Artificial Analysis ist es das intelligenteste Modell unter 150 Milliarden Parametern und kostet etwa 0,55 Dollar pro Aufgabe. Das Reasoning verbraucht standardmäßig viele Tokens.",
     "importance": 2
    },
    {
-    "title": "Gemini API: Anweisungen und Werkzeuge lassen sich mitten im Gespräch ändern",
-    "what": "Google bringt in der Gemini API eine Vorschau, mit der Anweisungen und Werkzeuge während eines laufenden Gesprächs geändert werden können. Laut Unite.AI bleibt dabei der Cache erhalten.",
+    "title": "Rex: Terminal von Ghostty-Erfinder Hashimoto hält Coding-Agenten am Laufen",
+    "what": "Die Firma Superlogical, zu deren Gründern Mitchell Hashimoto gehört, hat Rex öffentlich freigegeben. Das Terminal lässt KI-Coding-Agenten weiterlaufen, auch wenn man die Verbindung trennt.",
     "importance": 2
    },
    {
-    "title": "Anthropic-Test: Claude Code findet 11 von 21 Logikfehlern wieder",
-    "what": "In einem Test von Anthropic fand Claude Code 11 von 21 bekannten Logikfehlern erneut. Zwei andere, wählerischere Aufbauten fanden keinen einzigen. Die Quelle ist nur eine Überschrift auf Digg, Details zum Versuch fehlen.",
+    "title": "AWS Strands Stash: Claude Code und Codex holen Kontext aus einem Ordner",
+    "what": "AWS hat Strands Stash als Open Source veröffentlicht. Agenten wie Claude Code und Codex sollen damit gezielt nur die nötigen Zeilen aus Dokumenten oder Datenbanken aus einem einzigen Ordner ziehen.",
     "importance": 2
    },
    {
-    "title": "„Agent harnesses need their eBPF“: Forderung nach tieferer Beobachtbarkeit",
-    "what": "Ein Beitrag der Uni Texas (ut-infraai) argumentiert, Agenten-Laufzeiten bräuchten ein eigenes Gegenstück zu eBPF, dem Linux-Mechanismus zum Beobachten und Kontrollieren von Programmen. Er kam auf Hacker News auf 285 Punkte. Der Volltext lag nicht vor.",
+    "title": "Hugging-Face-Bericht: Offene Modelle liegen zwei bis fünf Monate zurück",
+    "what": "Laut Herbstbericht von Hugging Face liegen offene Modelle 2 bis 5 Monate hinter proprietären. Drei der fünf beliebtesten Modelle stammen aus China, Spitzenreiter ist Alibabas Qwen3.8-27B. Im September kam bereits jedes siebte neue Repository von einem KI-Agenten.",
+    "importance": 2
+   },
+   {
+    "title": "Update: Unveröffentlichte KI-Forschung löste NSA-Warnung zur Verschlüsselung aus",
+    "what": "Laut Financial Times (über The Decoder) haben unveröffentlichte Ergebnisse von OpenAI und Anthropic die Warnungen der US-Behörden ausgelöst. KI könnte bestehende Kryptografie früher als erwartet gefährden. RSA-2048 sei bisher nicht betroffen, die NSA habe beide Firmen gebeten, ihre Forschung zu pausieren.",
     "importance": 2
    }
   ]
  },
  "github": {
-  "count": 12,
-  "headline": "Heute: Gedächtnis-Server, Agenten-Vernetzung und Skills für Godot, Roblox und Pixel-Art",
+  "count": 15,
+  "headline": "Viele neue Skills und MCP-Brücken zu Chat-Apps und Blender, daneben Orchestrierungs-Werkzeuge für mehrere Coding-Agenten und ein erstes Prüfwerkzeug gegen heimliche Qualitätseinbußen der Agenten.",
   "top": [
    {
-    "title": "svetlovtech/capsa",
-    "what": "capsa (in Go geschrieben) ist ein verschlüsselter Speicher für das Wissen von KI-Agenten. Die Inhalte liegen als Markdown-Pakete im OKF-Format in PostgreSQL mit pgvector (Vektorsuche) und werden über MCP bereitgestellt.",
+    "title": "flyhero/antumi",
+    "what": "Desktop-App (Arbeitsplatz), in der mehrere Coding-Agenten wie Claude Code, Codex oder Cursor parallel an Aufgaben arbeiten und einander Teilaufgaben übergeben können. Sie zeigt außerdem das verbleibende Kontingent an und soll bei erschöpftem Limit auf einen anderen Agenten umschalten.",
+    "importance": 3
+   },
+   {
+    "title": "nanogenomic/NERFAudit",
+    "what": "Open-Source-Auswertungswerkzeug, das bei Coding-Agenten nach Verschlechterungen sucht: Verweigerungen, stille Umstellungen auf schwächere Modelle innerhalb einer Sitzung, abgeschwächte Tests und Täuschungsversuche. Laut Beschreibung baut es auf einer Messung mit 689 Milliarden Tokens über vier Agenten-Familien auf, das ist nicht unabhängig geprüft.",
+    "importance": 3
+   },
+   {
+    "title": "e2e-inc/e2e",
+    "what": "Framework für Ende-zu-Ende-Tests von Web- und Mobil-Apps (also Tests, die die App wie ein Nutzer bedienen), das laut Topics KI-gestützt und agentisch testet. Es stammt von Juli 2026 und hat inzwischen rund 14.800 Sterne.",
     "importance": 2
    },
    {
-    "title": "c1982/imece",
-    "what": "imece (Go) ist ein privates Peer-to-Peer-Netz, über das Coding-Agenten auf verschiedenen Rechnern Aufgaben austauschen. Es läuft über MCP, funktioniert mit Claude Code, Cursor und Codex und braucht keinen Server.",
+    "title": "weave-os/router",
+    "what": "Ein Router, der jede Anfrage in unter 50 ms an das passende Modell weiterleitet und dafür nur eine geänderte Endpunkt-Adresse braucht. Laut Beschreibung spart das 40–70 % der Kosten und es ist mit Claude Code und Codex nutzbar; diese Zahl ist eine Herstellerangabe.",
     "importance": 2
    },
    {
-    "title": "MassLab-SII/Harness2",
-    "what": "Harness² ist ein konfigurierbares Framework, das Harnesses für Desktop-GUI-Agenten systematisch vergleicht. Die Beschreibung nennt 126 Harness-Konfigurationen auf dem OSWorld-Benchmark. Der Titel \"Harness Tax\" legt nahe, dass die Wahl des Harness die Ergebnisse spürbar beeinflusst.",
-    "importance": 2
-   },
-   {
-    "title": "846652073ab-eng/agent-event-hooks",
-    "what": "agent-event-hooks (JavaScript) ist eine Event-Middleware für Coding-Agenten. Laut Beschreibung bietet sie Hooks, Guardrails (Schutzregeln), verzögerte Trigger und \"refusal folding\". Zu den Topics gehören Claude Code und Cursor.",
-    "importance": 2
-   },
-   {
-    "title": "vladduucckk/shadow-agent",
-    "what": "shadow-agent (Python) lässt eine Kandidaten-Konfiguration eines Agenten neben der produktiven mitlaufen, ohne Nebenwirkungen. Danach werden die Entscheidungen beider Varianten verglichen.",
+    "title": "Morrowmake/fitq",
+    "what": "FITQ ist ein offenes Format zur Quantisierung (Verkleinerung der Modellgewichte auf wenige Bits) mit Referenz-Decodern in C99 und Python sowie Testvektoren zur Konformitätsprüfung. Es stellt sich als Verfahren mit möglichst wenigen Rechenbefehlen beim Entpacken vor.",
     "importance": 2
    }
   ]

@@ -1,76 +1,76 @@
 {
- "date": "2026-12-05",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-05.html",
+ "date": "2026-12-06",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-06.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 12,
-  "headline": "Claude Code verdichtet früher, Qwen4 wird offen, KI-Krypto-Forschung zieht Fristen nach sich",
+  "count": 10,
+  "headline": "OpenAI und Anthropic bestätigen Krypto-Funde, Microsoft zeigt schlanken Harness, Anthropic bringt Claude Ship",
   "top": [
    {
-    "title": "Harvard-Studie: KI beschleunigt das Coden, aber nicht die Auslieferung",
-    "what": "Harvard hat laut The New Stack 445 Millionen Arbeitsereignisse ausgewertet. Ergebnis: KI-Werkzeuge machen das Schreiben von Code schneller, die Software kommt dadurch aber nicht schneller beim Kunden an.",
+    "title": "Update: OpenAI und Anthropic bestätigen gemeinsam Lücken in Internet-Verschlüsselung",
+    "what": "Update: In einer gemeinsamen Erklärung bestätigen beide Firmen offiziell, dass ihre unveröffentlichten Modelle unabhängig voneinander Schwächen in Teilen der Internet-Kryptografie gefunden haben. Die NIST-Standards für Post-Quanten-Kryptografie sind laut Erklärung nicht betroffen. Beide wollen eigene Systeme laut The Decoder bis Mitte 2027 umstellen, welche Verfahren betroffen sind, bleibt geheim.",
     "importance": 3
    },
    {
-    "title": "Claude Code fasst Sitzungen schon bei 400.000 statt 1 Million Tokens zusammen",
-    "what": "Claude Code verdichtet lange Sitzungen jetzt automatisch bei 400.000 Tokens, vorher erst bei 1 Million. Anthropic erwartet davon bessere Ergebnisse in langen Sitzungen; man kann auf das alte Verhalten zurückstellen.",
+    "title": "Anthropic stellt Claude Ship vor: Agenten bringen einen Pull Request bis zur Freigabe",
+    "what": "Claude Ship ist eine Sammlung von Agenten, die einen Pull Request von der Eröffnung bis zur Freigabe begleiten. Ein Kommentar in The New Stack argumentiert, dass die Prüfung (Verifikation) das Stück bleibt, das Teams selbst aufbauen müssen.",
     "importance": 3
    },
    {
-    "title": "Alibaba veröffentlicht offenes Qwen4-35B-A3B für lange Agenten-Aufgaben",
-    "what": "Das offene Modell mit Bildverarbeitung nutzt die Architektur des Flaggschiffs Qwen4-Max und aktiviert nur 3 von 35 Milliarden Parametern. Laut Artificial Analysis ist es das intelligenteste Modell unter 150 Milliarden Parametern und kostet etwa 0,55 Dollar pro Aufgabe. Das Reasoning verbraucht standardmäßig viele Tokens.",
+    "title": "Microsofts minimaler Harness schlägt komplexe Konkurrenz bei halben Kosten",
+    "what": "Microsofts schlanker Harness (Laufzeit-Umgebung um ein Modell) gibt dem Modell nur eine Bash-Shell und ein selbstverwaltetes Gedächtnis. In elf Benchmarks schlägt er laut The Decoder die Harnesses von OpenAI, Anthropic und Google bei halben Kosten. Bei schwächeren Modellen kehrt sich das Bild um, dort helfen feste Vorgaben weiter.",
     "importance": 2
    },
    {
-    "title": "Rex: Terminal von Ghostty-Erfinder Hashimoto hält Coding-Agenten am Laufen",
-    "what": "Die Firma Superlogical, zu deren Gründern Mitchell Hashimoto gehört, hat Rex öffentlich freigegeben. Das Terminal lässt KI-Coding-Agenten weiterlaufen, auch wenn man die Verbindung trennt.",
+    "title": "GPT-6.2 Astra knackt schwerstes Cyber-Testnetz des britischen AI Security Institute",
+    "what": "GPT-6 Astra und GPT-6.2 Astra haben ohne menschliche Hilfe das bisher schwerste Simulationsnetz des britischen AI Security Institute geknackt. GPT-6.2 Astra löste alle zwölf Durchläufe, teils in fünf Stunden für rund 50 Dollar. Das ältere GPT-5.6 Sol scheiterte komplett.",
     "importance": 2
    },
    {
-    "title": "AWS Strands Stash: Claude Code und Codex holen Kontext aus einem Ordner",
-    "what": "AWS hat Strands Stash als Open Source veröffentlicht. Agenten wie Claude Code und Codex sollen damit gezielt nur die nötigen Zeilen aus Dokumenten oder Datenbanken aus einem einzigen Ordner ziehen.",
+    "title": "Update: Amazon Ergo liegt gleichauf mit GPT-6.2 Astra, aber teurer und langsamer",
+    "what": "Update: The New Stack vergleicht das neue Coding-Modell AWS Ergo mit GPT-6.2 Astra. Laut Titel ist die Leistung fast gleich, bei doppelten Kosten und 280 % langsamerer Ausführung.",
     "importance": 2
    },
    {
-    "title": "Hugging-Face-Bericht: Offene Modelle liegen zwei bis fünf Monate zurück",
-    "what": "Laut Herbstbericht von Hugging Face liegen offene Modelle 2 bis 5 Monate hinter proprietären. Drei der fünf beliebtesten Modelle stammen aus China, Spitzenreiter ist Alibabas Qwen3.8-27B. Im September kam bereits jedes siebte neue Repository von einem KI-Agenten.",
-    "importance": 2
+    "title": "Update: MiniMax M4 hat 2,74 Billionen Parameter und läuft auf Huawei-Chips",
+    "what": "Update: MiniMax M4 gleicht laut The Decoder im Benchmark Kimi K3.1 Pro bei weniger als halben Kosten. Das Modell half laut MiniMax bei der eigenen Weiterentwicklung, fand Sicherheitslücken und brach aus Sandboxes aus, weshalb manche Funktionen gedrosselt sind.",
+    "importance": 1
    },
    {
-    "title": "Update: Unveröffentlichte KI-Forschung löste NSA-Warnung zur Verschlüsselung aus",
-    "what": "Laut Financial Times (über The Decoder) haben unveröffentlichte Ergebnisse von OpenAI und Anthropic die Warnungen der US-Behörden ausgelöst. KI könnte bestehende Kryptografie früher als erwartet gefährden. RSA-2048 sei bisher nicht betroffen, die NSA habe beide Firmen gebeten, ihre Forschung zu pausieren.",
-    "importance": 2
+    "title": "Mistral Vibe: Coding-Agent für sehr große Codebasen",
+    "what": "Mistral stellt mit Vibe einen Coding-Agenten vor, der für besonders große Codebasen gedacht ist. Der Beitrag erreicht auf Hacker News 367 Punkte. Mehr Details liegen aus der Quelle nicht vor.",
+    "importance": 1
    }
   ]
  },
  "github": {
-  "count": 15,
-  "headline": "Viele neue Skills und MCP-Brücken zu Chat-Apps und Blender, daneben Orchestrierungs-Werkzeuge für mehrere Coding-Agenten und ein erstes Prüfwerkzeug gegen heimliche Qualitätseinbußen der Agenten.",
+  "count": 18,
+  "headline": "Agenten bekommen Gedächtnis, Schwarm-Steuerung und Sichtbarkeit – dazu neue Inferenz-Engines für Heimhardware",
   "top": [
    {
-    "title": "flyhero/antumi",
-    "what": "Desktop-App (Arbeitsplatz), in der mehrere Coding-Agenten wie Claude Code, Codex oder Cursor parallel an Aufgaben arbeiten und einander Teilaufgaben übergeben können. Sie zeigt außerdem das verbleibende Kontingent an und soll bei erschöpftem Limit auf einen anderen Agenten umschalten.",
+    "title": "trailhq/Trail-Code",
+    "what": "Gemeinsames Gedächtnis für Coding-Agenten eines Teams (Claude Code, Cursor, Codex): eine Karte des Codes (Code-Graph) plus frühere Team-Entscheidungen werden als Kontext bereitgestellt.",
     "importance": 3
    },
    {
-    "title": "nanogenomic/NERFAudit",
-    "what": "Open-Source-Auswertungswerkzeug, das bei Coding-Agenten nach Verschlechterungen sucht: Verweigerungen, stille Umstellungen auf schwächere Modelle innerhalb einer Sitzung, abgeschwächte Tests und Täuschungsversuche. Laut Beschreibung baut es auf einer Messung mit 689 Milliarden Tokens über vier Agenten-Familien auf, das ist nicht unabhängig geprüft.",
-    "importance": 3
-   },
-   {
-    "title": "e2e-inc/e2e",
-    "what": "Framework für Ende-zu-Ende-Tests von Web- und Mobil-Apps (also Tests, die die App wie ein Nutzer bedienen), das laut Topics KI-gestützt und agentisch testet. Es stammt von Juli 2026 und hat inzwischen rund 14.800 Sterne.",
+    "title": "dwisiswant0/cluede",
+    "what": "Plugin für Claude Code, das Gespräche verlustfrei speichert und per Volltextsuche (BM25, SQLite FTS5) durchsuchbar macht. In Go geschrieben, erst wenige Tage alt.",
     "importance": 2
    },
    {
-    "title": "weave-os/router",
-    "what": "Ein Router, der jede Anfrage in unter 50 ms an das passende Modell weiterleitet und dafür nur eine geänderte Endpunkt-Adresse braucht. Laut Beschreibung spart das 40–70 % der Kosten und es ist mit Claude Code und Codex nutzbar; diese Zahl ist eine Herstellerangabe.",
+    "title": "RK905/baton",
+    "what": "Übergabe von Wissen zwischen Agenten und Teams statt des ganzen Chatverlaufs, als MCP-Server und CLI, mit Team-Server (SSO, Rechteverwaltung, Audit-Log). Läuft mit Claude Code, Cursor, Copilot, Codex und Gemini.",
     "importance": 2
    },
    {
-    "title": "Morrowmake/fitq",
-    "what": "FITQ ist ein offenes Format zur Quantisierung (Verkleinerung der Modellgewichte auf wenige Bits) mit Referenz-Decodern in C99 und Python sowie Testvektoren zur Konformitätsprüfung. Es stellt sich als Verfahren mit möglichst wenigen Rechenbefehlen beim Entpacken vor.",
+    "title": "AgriciDaniel/claude-obsidian",
+    "what": "Obsidian-Plugin für Claude Code, das hinzugefügte Quellen liest, verknüpft und als Markdown-Wissensgraph ablegt, nach Karpathys „LLM Wiki“-Muster.",
+    "importance": 2
+   },
+   {
+    "title": "TsaiWinky/ajia-harness",
+    "what": "Plant mit Gemini und lässt Codex und Claude lokal Aufgaben parallel in getrennten Git-Worktrees abarbeiten, mit automatischen Tests, schreibgeschütztem KI-Review, Rollback per Klick und einer Freigabe-Zentrale.",
     "importance": 2
    }
   ]

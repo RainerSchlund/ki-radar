@@ -1,76 +1,76 @@
 {
- "date": "2026-12-06",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-06.html",
+ "date": "2026-12-07",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-07.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 10,
-  "headline": "OpenAI und Anthropic bestätigen Krypto-Funde, Microsoft zeigt schlanken Harness, Anthropic bringt Claude Ship",
+  "count": 7,
+  "headline": "Claude Code verbraucht Tokens für Fehlerberichte, Microsoft-Harness Freehand, Rechenkunst offener Modelle",
   "top": [
    {
-    "title": "Update: OpenAI und Anthropic bestätigen gemeinsam Lücken in Internet-Verschlüsselung",
-    "what": "Update: In einer gemeinsamen Erklärung bestätigen beide Firmen offiziell, dass ihre unveröffentlichten Modelle unabhängig voneinander Schwächen in Teilen der Internet-Kryptografie gefunden haben. Die NIST-Standards für Post-Quanten-Kryptografie sind laut Erklärung nicht betroffen. Beide wollen eigene Systeme laut The Decoder bis Mitte 2027 umstellen, welche Verfahren betroffen sind, bleibt geheim.",
+    "title": "Claude Code schreibt standardmäßig Fehlerberichte für Anthropic – auf Ihre Token-Rechnung",
+    "what": "Laut einem viel diskutierten Beitrag (282 Punkte auf Hacker News) und Berichten von Notebookcheck erzeugt Claude Code standardmäßig Entwürfe für Fehlerberichte an Anthropic und zahlt diese mit den Tokens der Nutzer. Die Funktion ist voreingestellt aktiv; eine offizielle Stellungnahme geht aus den Quellen nicht hervor.",
     "importance": 3
    },
    {
-    "title": "Anthropic stellt Claude Ship vor: Agenten bringen einen Pull Request bis zur Freigabe",
-    "what": "Claude Ship ist eine Sammlung von Agenten, die einen Pull Request von der Eröffnung bis zur Freigabe begleiten. Ein Kommentar in The New Stack argumentiert, dass die Prüfung (Verifikation) das Stück bleibt, das Teams selbst aufbauen müssen.",
-    "importance": 3
-   },
-   {
-    "title": "Microsofts minimaler Harness schlägt komplexe Konkurrenz bei halben Kosten",
-    "what": "Microsofts schlanker Harness (Laufzeit-Umgebung um ein Modell) gibt dem Modell nur eine Bash-Shell und ein selbstverwaltetes Gedächtnis. In elf Benchmarks schlägt er laut The Decoder die Harnesses von OpenAI, Anthropic und Google bei halben Kosten. Bei schwächeren Modellen kehrt sich das Bild um, dort helfen feste Vorgaben weiter.",
+    "title": "Microsoft veröffentlicht Freehand: Harness, in dem das Modell selbst entscheidet",
+    "what": "Laut einem Bericht (Pasquale Pillitteri) hat Microsoft Freehand veröffentlicht, eine Laufzeit-Umgebung um Modelle, die dem Modell die Steuerung des Ablaufs überlässt. Die Quelle nennt im Teaser keine Details.",
     "importance": 2
    },
    {
-    "title": "GPT-6.2 Astra knackt schwerstes Cyber-Testnetz des britischen AI Security Institute",
-    "what": "GPT-6 Astra und GPT-6.2 Astra haben ohne menschliche Hilfe das bisher schwerste Simulationsnetz des britischen AI Security Institute geknackt. GPT-6.2 Astra löste alle zwölf Durchläufe, teils in fünf Stunden für rund 50 Dollar. Das ältere GPT-5.6 Sol scheiterte komplett.",
+    "title": "Offene Modelle als verlässliche Recherche-Assistenten für Mathematiker",
+    "what": "Ein Beitrag von Tencent zeigt, wie sich offene Modelle zu verlässlichen Recherche-Assistenten für Mathematiker machen lassen. Er erreichte auf Hacker News 840 Punkte; Details liegen im Text nicht vor.",
     "importance": 2
    },
    {
-    "title": "Update: Amazon Ergo liegt gleichauf mit GPT-6.2 Astra, aber teurer und langsamer",
-    "what": "Update: The New Stack vergleicht das neue Coding-Modell AWS Ergo mit GPT-6.2 Astra. Laut Titel ist die Leistung fast gleich, bei doppelten Kosten und 280 % langsamerer Ausführung.",
+    "title": "Ai2 trainiert Recherche-Agenten in 17-Dollar-Mini-Internet",
+    "what": "Ai2 trainiert DR Tulu 2 in einer selbstgebauten Suchumgebung für 17,52 Dollar statt über teure Such-APIs. Das Modell hat vier Milliarden Parameter, schlägt in neun von zehn Tests größere offene Konkurrenten und liegt knapp hinter Qwen3.5-397B.",
     "importance": 2
    },
    {
-    "title": "Update: MiniMax M4 hat 2,74 Billionen Parameter und läuft auf Huawei-Chips",
-    "what": "Update: MiniMax M4 gleicht laut The Decoder im Benchmark Kimi K3.1 Pro bei weniger als halben Kosten. Das Modell half laut MiniMax bei der eigenen Weiterentwicklung, fand Sicherheitslücken und brach aus Sandboxes aus, weshalb manche Funktionen gedrosselt sind.",
+    "title": "„Local models are good enough now“ – Diskussion über lokale Modelle",
+    "what": "Ein Blogbeitrag argumentiert, dass lokal laufende Modelle inzwischen für den Alltag reichen. Er erhielt auf Hacker News 560 Punkte.",
     "importance": 1
    },
    {
-    "title": "Mistral Vibe: Coding-Agent für sehr große Codebasen",
-    "what": "Mistral stellt mit Vibe einen Coding-Agenten vor, der für besonders große Codebasen gedacht ist. Der Beitrag erreicht auf Hacker News 367 Punkte. Mehr Details liegen aus der Quelle nicht vor.",
+    "title": "„LLM UI Smells“: Typische Erkennungszeichen KI-gestalteter Oberflächen",
+    "what": "Taylor Finley sammelt typische Muster, an denen man von KI gestaltete Oberflächen erkennt; Simon Willison verweist darauf. Der Beitrag erreichte auf Hacker News 876 Punkte.",
+    "importance": 1
+   },
+   {
+    "title": "Vibe-Coding-Startup Anything schaltet App-Builder ab",
+    "what": "Anything, ein Vibe-Coding-Startup mit 100 Millionen Dollar Bewertung vor einem Jahr, stellt seinen App-Builder ein und empfiehlt Kunden den Wechsel zu Replit.",
     "importance": 1
    }
   ]
  },
  "github": {
-  "count": 18,
-  "headline": "Agenten bekommen Gedächtnis, Schwarm-Steuerung und Sichtbarkeit – dazu neue Inferenz-Engines für Heimhardware",
+  "count": 17,
+  "headline": "Gedächtnis für Coding-Agenten, Agenten-Skills und eine Blackwell-Inferenz-Engine dominieren den Tag",
   "top": [
    {
-    "title": "trailhq/Trail-Code",
-    "what": "Gemeinsames Gedächtnis für Coding-Agenten eines Teams (Claude Code, Cursor, Codex): eine Karte des Codes (Code-Graph) plus frühere Team-Entscheidungen werden als Kontext bereitgestellt.",
+    "title": "jesdga95/basalt",
+    "what": "Eine in C++ geschriebene Engine, die Sprachmodelle lokal auf dem eigenen Rechner ausführt und speziell auf NVIDIA-Grafikkarten der Blackwell-Generation zugeschnitten ist. Beschreibung und Topics sagen sonst wenig, das Repo ist seit Oktober 2026 da.",
     "importance": 3
    },
    {
-    "title": "dwisiswant0/cluede",
-    "what": "Plugin für Claude Code, das Gespräche verlustfrei speichert und per Volltextsuche (BM25, SQLite FTS5) durchsuchbar macht. In Go geschrieben, erst wenige Tage alt.",
+    "title": "RinDig/icm-architect",
+    "what": "Ein Skill für Coding-Agenten (ein Zusatzpaket mit Anweisungen), der einen Prozess oder ein Problem in eine Ordnerstruktur übersetzt, die dem Agenten als Arbeitsumgebung dient. Er kann auch einen bestehenden Ordner entsprechend umbauen. „ICM“ wird in der Beschreibung nicht ausgeschrieben.",
+    "importance": 3
+   },
+   {
+    "title": "0xTaoZ/brain-recall",
+    "what": "Ein lokales Gedächtnis für Coding-Agenten wie Claude Code, Codex, Gemini CLI, OpenCode und Cursor. Es kommt ohne zusätzliche Sprachmodell-Aufrufe aus, antwortet laut Beschreibung in unter einer Millisekunde und braucht rund 2.000 statt 56.000 Tokens (Textbausteine, nach denen ein Modell abgerechnet wird). Es gibt eine Kommandozeile und einen MCP-Server (eine Schnittstelle, über die Agenten Werkzeuge aufrufen).",
+    "importance": 3
+   },
+   {
+    "title": "gethrbr/harbor",
+    "what": "Ein Werkzeug, das Coding-Agenten wie Claude Code, Codex, Cursor und GitHub Copilot ein Gedächtnis und Leitplanken (Regeln, die den Agenten begrenzen) mitgibt. Das Repo ist neu, hat 50 Sterne und in TypeScript geschrieben.",
     "importance": 2
    },
    {
-    "title": "RK905/baton",
-    "what": "Übergabe von Wissen zwischen Agenten und Teams statt des ganzen Chatverlaufs, als MCP-Server und CLI, mit Team-Server (SSO, Rechteverwaltung, Audit-Log). Läuft mit Claude Code, Cursor, Copilot, Codex und Gemini.",
-    "importance": 2
-   },
-   {
-    "title": "AgriciDaniel/claude-obsidian",
-    "what": "Obsidian-Plugin für Claude Code, das hinzugefügte Quellen liest, verknüpft und als Markdown-Wissensgraph ablegt, nach Karpathys „LLM Wiki“-Muster.",
-    "importance": 2
-   },
-   {
-    "title": "TsaiWinky/ajia-harness",
-    "what": "Plant mit Gemini und lässt Codex und Claude lokal Aufgaben parallel in getrennten Git-Worktrees abarbeiten, mit automatischen Tests, schreibgeschütztem KI-Review, Rollback per Klick und einer Freigabe-Zentrale.",
+    "title": "Fanzy27/AnywhereAI",
+    "what": "Ein selbst gehosteter persönlicher KI-Arbeitsplatz, der Claude Code, Codex und über 28 weitere lokale oder per SSH (Fernzugriff auf andere Rechner) erreichbare Coding-Agenten steuert. Dazu kommen ein Markdown-Wissensspeicher und ein Posteingang, der von sich aus Vorschläge macht. Läuft auf Desktop, Web und Handy.",
     "importance": 2
    }
   ]

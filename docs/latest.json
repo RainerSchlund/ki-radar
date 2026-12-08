@@ -1,76 +1,76 @@
 {
- "date": "2026-12-07",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-07.html",
+ "date": "2026-12-08",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-08.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 7,
-  "headline": "Claude Code verbraucht Tokens für Fehlerberichte, Microsoft-Harness Freehand, Rechenkunst offener Modelle",
+  "count": 18,
+  "headline": "Heute: Copilot Fusion führt den Coding-Agent-Index, mehrere Konzerne einigen sich auf Austauschstandards für Agenten, und Google verdoppelt Gemini-Preise für Coder. Daneben zeigen Anthropics Sozialforscher-Studie und Metas Forschungs-Benchmark, dass die Agenten-Hoffnungen noch auf Belege warten.",
   "top": [
    {
-    "title": "Claude Code schreibt standardmäßig Fehlerberichte für Anthropic – auf Ihre Token-Rechnung",
-    "what": "Laut einem viel diskutierten Beitrag (282 Punkte auf Hacker News) und Berichten von Notebookcheck erzeugt Claude Code standardmäßig Entwürfe für Fehlerberichte an Anthropic und zahlt diese mit den Tokens der Nutzer. Die Funktion ist voreingestellt aktiv; eine offizielle Stellungnahme geht aus den Quellen nicht hervor.",
+    "title": "Copilot Fusion landet auf Platz 1 des Coding-Agent-Index – bei einem Drittel der Kosten",
+    "what": "GitHub stellt Copilot Fusion vor: Es wählt bei jedem Schritt einer Coding-Aufgabe Modell, Arbeitsablauf und Denkaufwand neu. Damit belegt es Platz 1 im Coding Agent Index von Artificial Analysis. Laut GitHub kostet das nur etwa ein Drittel der Konkurrenz.",
     "importance": 3
    },
    {
-    "title": "Microsoft veröffentlicht Freehand: Harness, in dem das Modell selbst entscheidet",
-    "what": "Laut einem Bericht (Pasquale Pillitteri) hat Microsoft Freehand veröffentlicht, eine Laufzeit-Umgebung um Modelle, die dem Modell die Steuerung des Ablaufs überlässt. Die Quelle nennt im Teaser keine Details.",
+    "title": "OpenAI, Nvidia, Microsoft und Notion einigen sich auf „Interoperable Context“",
+    "what": "Die Firmen verpflichten sich, bestehende und neue Standards für „Interoperable Context“ zu übernehmen. Damit sollen Skills, Plugins und Anweisungen zwischen verschiedenen KI-Agenten austauschbar werden. The Register spottet, es sei eine weitere Standardgruppe gegen zu viele Standards.",
+    "importance": 3
+   },
+   {
+    "title": "Google verdoppelt laut The Register die API-Preise für Gemini-Coding-Modelle",
+    "what": "The Register berichtet, Google habe die API-Preise seiner Gemini-Modelle fürs Programmieren verdoppelt. Der Text liegt nur als Überschrift vor, Details zu Modellen und Stichtag fehlen.",
+    "importance": 3
+   },
+   {
+    "title": "Anthropic-Studie: Claude Code erhöht Projektstarts um 14 %, aber nicht die Zahl der Papers",
+    "what": "Eine sechsmonatige Zufallsstudie mit rund 400 Sozialwissenschaftlern gab einer Gruppe freien Zugang zu Claude Code. Sie startete etwa 14 % mehr Projekte, bei den fertigen Papers zeigte sich kein klarer Zuwachs.",
     "importance": 2
    },
    {
-    "title": "Offene Modelle als verlässliche Recherche-Assistenten für Mathematiker",
-    "what": "Ein Beitrag von Tencent zeigt, wie sich offene Modelle zu verlässlichen Recherche-Assistenten für Mathematiker machen lassen. Er erreichte auf Hacker News 840 Punkte; Details liegen im Text nicht vor.",
+    "title": "Metas „Mini-Frontier-Lab“: Bester Coding-Agent erreicht das Ziel nur in 3,4 % der Läufe",
+    "what": "Meta hat einen Benchmark vorgestellt, in dem Agenten die Arbeit eines kleinen KI-Forschungslabors nachleisten sollen. Der beste getestete Agent (laut Berichten Fable 5.2) erreicht das Ziel nur in 3,4 % der Läufe.",
     "importance": 2
    },
    {
-    "title": "Ai2 trainiert Recherche-Agenten in 17-Dollar-Mini-Internet",
-    "what": "Ai2 trainiert DR Tulu 2 in einer selbstgebauten Suchumgebung für 17,52 Dollar statt über teure Such-APIs. Das Modell hat vier Milliarden Parameter, schlägt in neun von zehn Tests größere offene Konkurrenten und liegt knapp hinter Qwen3.5-397B.",
+    "title": "Cognition startet Devin Red Teaming: Agenten-Schwärme als Penetrationstester",
+    "what": "Cognition bietet mit Devin Red Teaming einen verwalteten Penetrationstest-Dienst an. Er schickt Schwärme autonomer Coding-Agenten los, um Software anzugreifen und Schwachstellen zu finden.",
     "importance": 2
    },
    {
-    "title": "„Local models are good enough now“ – Diskussion über lokale Modelle",
-    "what": "Ein Blogbeitrag argumentiert, dass lokal laufende Modelle inzwischen für den Alltag reichen. Er erhielt auf Hacker News 560 Punkte.",
-    "importance": 1
-   },
-   {
-    "title": "„LLM UI Smells“: Typische Erkennungszeichen KI-gestalteter Oberflächen",
-    "what": "Taylor Finley sammelt typische Muster, an denen man von KI gestaltete Oberflächen erkennt; Simon Willison verweist darauf. Der Beitrag erreichte auf Hacker News 876 Punkte.",
-    "importance": 1
-   },
-   {
-    "title": "Vibe-Coding-Startup Anything schaltet App-Builder ab",
-    "what": "Anything, ein Vibe-Coding-Startup mit 100 Millionen Dollar Bewertung vor einem Jahr, stellt seinen App-Builder ein und empfiehlt Kunden den Wechsel zu Replit.",
-    "importance": 1
+    "title": "AWS startet Amplify als Komplettplattform neu: Postgres, Auth und Agenten-Deploys",
+    "what": "Amplify bündelt Hosting, verwaltetes PostgreSQL, Anmeldung und eine PostgREST-kompatible Daten-API zu festen Monatspreisen. Es bietet eigene Datenbanken je Branch, lokale Backends und Rückkehr zu einem der letzten 50 Deployments. Praktiker kritisieren, dass der Dienst am Limit pausiert.",
+    "importance": 2
    }
   ]
  },
  "github": {
-  "count": 17,
-  "headline": "Gedächtnis für Coding-Agenten, Agenten-Skills und eine Blackwell-Inferenz-Engine dominieren den Tag",
+  "count": 20,
+  "headline": "Blender-Agenten, Skills und Gedächtnis-Werkzeuge dominieren den Tag",
   "top": [
    {
-    "title": "jesdga95/basalt",
-    "what": "Eine in C++ geschriebene Engine, die Sprachmodelle lokal auf dem eigenen Rechner ausführt und speziell auf NVIDIA-Grafikkarten der Blackwell-Generation zugeschnitten ist. Beschreibung und Topics sagen sonst wenig, das Repo ist seit Oktober 2026 da.",
+    "title": "wrong-nebula/sculta",
+    "what": "Eine in Rust neu geschriebene, nur 1,2 MB große Variante von Blender ohne Oberfläche (headless), gebaut für KI-Agenten. Enthält 3D-Modellierungskern, Kommandozeile und MCP-Server (Schnittstelle, über die Agenten Werkzeuge aufrufen).",
     "importance": 3
    },
    {
-    "title": "RinDig/icm-architect",
-    "what": "Ein Skill für Coding-Agenten (ein Zusatzpaket mit Anweisungen), der einen Prozess oder ein Problem in eine Ordnerstruktur übersetzt, die dem Agenten als Arbeitsumgebung dient. Er kann auch einen bestehenden Ordner entsprechend umbauen. „ICM“ wird in der Beschreibung nicht ausgeschrieben.",
+    "title": "tt-a1i/archify",
+    "what": "Ein Agent-Skill für Claude Code, Codex, Cursor und weitere, der aus einer Idee, einem Plan oder einer Codebasis interaktive Diagramme erzeugt (10 Diagrammtypen, Architektur-Diagnose, PR-Walkthroughs).",
     "importance": 3
    },
    {
-    "title": "0xTaoZ/brain-recall",
-    "what": "Ein lokales Gedächtnis für Coding-Agenten wie Claude Code, Codex, Gemini CLI, OpenCode und Cursor. Es kommt ohne zusätzliche Sprachmodell-Aufrufe aus, antwortet laut Beschreibung in unter einer Millisekunde und braucht rund 2.000 statt 56.000 Tokens (Textbausteine, nach denen ein Modell abgerechnet wird). Es gibt eine Kommandozeile und einen MCP-Server (eine Schnittstelle, über die Agenten Werkzeuge aufrufen).",
+    "title": "NVlabs/nanolize",
+    "what": "Ein NVIDIA-Labs-Werkzeug, das ein Repository auf eine „Nano“-Version mit halbem Codeumfang verkleinert und dabei ausgewählte Verhaltensweisen erhalten soll. Topics nennen Coding-Agents und Token-Effizienz.",
     "importance": 3
    },
    {
-    "title": "gethrbr/harbor",
-    "what": "Ein Werkzeug, das Coding-Agenten wie Claude Code, Codex, Cursor und GitHub Copilot ein Gedächtnis und Leitplanken (Regeln, die den Agenten begrenzen) mitgibt. Das Repo ist neu, hat 50 Sterne und in TypeScript geschrieben.",
+    "title": "agentcapsule/agent-capsule",
+    "what": "Capsule: ein Skill, der sich aus Sitzungen eines beliebigen Harness (Laufzeit-Umgebung um ein Modell) extrahieren und in einem anderen Harness fortsetzen lässt.",
     "importance": 2
    },
    {
-    "title": "Fanzy27/AnywhereAI",
-    "what": "Ein selbst gehosteter persönlicher KI-Arbeitsplatz, der Claude Code, Codex und über 28 weitere lokale oder per SSH (Fernzugriff auf andere Rechner) erreichbare Coding-Agenten steuert. Dazu kommen ein Markdown-Wissensspeicher und ein Posteingang, der von sich aus Vorschläge macht. Läuft auf Desktop, Web und Handy.",
+    "title": "sarvarbekabdupattoyev/dictator-win",
+    "what": "Open-Source-Variante des Hermes-Agenten für Windows: steuert Apps, Dateien und Chrome, läuft isoliert in Docker, nimmt Aufgaben per Telegram entgegen und zeigt ein „Deep Memory“ als interaktiven Graphen.",
     "importance": 2
    }
   ]

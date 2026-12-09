@@ -1,76 +1,76 @@
 {
- "date": "2026-12-08",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-08.html",
+ "date": "2026-12-09",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-09.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 18,
-  "headline": "Heute: Copilot Fusion führt den Coding-Agent-Index, mehrere Konzerne einigen sich auf Austauschstandards für Agenten, und Google verdoppelt Gemini-Preise für Coder. Daneben zeigen Anthropics Sozialforscher-Studie und Metas Forschungs-Benchmark, dass die Agenten-Hoffnungen noch auf Belege warten.",
+  "count": 12,
+  "headline": "Anthropic sperrt Claude für Kryptografie-Angriffe, Google bringt Nano Banana 3, Debatte um Agenten-Aufwand und Prompt-Größe",
   "top": [
    {
-    "title": "Copilot Fusion landet auf Platz 1 des Coding-Agent-Index – bei einem Drittel der Kosten",
-    "what": "GitHub stellt Copilot Fusion vor: Es wählt bei jedem Schritt einer Coding-Aufgabe Modell, Arbeitsablauf und Denkaufwand neu. Damit belegt es Platz 1 im Coding Agent Index von Artificial Analysis. Laut GitHub kostet das nur etwa ein Drittel der Konkurrenz.",
+    "title": "Anthropic verbietet Claude, gängige Verschlüsselung zu knacken",
+    "what": "Anthropic ändert seine Nutzungsregeln: Claude darf nicht mehr genutzt werden, um neue oder verbesserte Methoden zum Brechen weit verbreiteter Kryptografie zu entwickeln. Anlass sind Berichte über per KI gefundene Schwachstellen in Internet-Verschlüsselung; welche genau, ist laut heise noch unklar.",
     "importance": 3
    },
    {
-    "title": "OpenAI, Nvidia, Microsoft und Notion einigen sich auf „Interoperable Context“",
-    "what": "Die Firmen verpflichten sich, bestehende und neue Standards für „Interoperable Context“ zu übernehmen. Damit sollen Skills, Plugins und Anweisungen zwischen verschiedenen KI-Agenten austauschbar werden. The Register spottet, es sei eine weitere Standardgruppe gegen zu viele Standards.",
+    "title": "Google bringt Nano Banana 3: Bilder in Ebenen, SVG-Export, Transparenz, bis 8K",
+    "what": "Das neue Bildmodell zerlegt fertige Motive in bis zu sechs Ebenen, gibt bearbeitbare SVG-Dateien aus und unterstützt echte Transparenz sowie Auflösungen bis 8K. Es startet in allen Google-Diensten sowie in Adobe Firefly und Figma Weave; die Preise bleiben gleich.",
     "importance": 3
    },
    {
-    "title": "Google verdoppelt laut The Register die API-Preise für Gemini-Coding-Modelle",
-    "what": "The Register berichtet, Google habe die API-Preise seiner Gemini-Modelle fürs Programmieren verdoppelt. Der Text liegt nur als Überschrift vor, Details zu Modellen und Stichtag fehlen.",
-    "importance": 3
-   },
-   {
-    "title": "Anthropic-Studie: Claude Code erhöht Projektstarts um 14 %, aber nicht die Zahl der Papers",
-    "what": "Eine sechsmonatige Zufallsstudie mit rund 400 Sozialwissenschaftlern gab einer Gruppe freien Zugang zu Claude Code. Sie startete etwa 14 % mehr Projekte, bei den fertigen Papers zeigte sich kein klarer Zuwachs.",
+    "title": "Kritik an Anthropics Krypto-Sperre: Einschränkung der Forschung sei schädlich",
+    "what": "Ein viel diskutierter Beitrag (290 Punkte auf Hacker News, verlinkt von tptacek) argumentiert, die Beschränkung von Sprachmodellen für Kryptografie-Forschung sei schlecht.",
     "importance": 2
    },
    {
-    "title": "Metas „Mini-Frontier-Lab“: Bester Coding-Agent erreicht das Ziel nur in 3,4 % der Läufe",
-    "what": "Meta hat einen Benchmark vorgestellt, in dem Agenten die Arbeit eines kleinen KI-Forschungslabors nachleisten sollen. Der beste getestete Agent (laut Berichten Fable 5.2) erreicht das Ziel nur in 3,4 % der Läufe.",
+    "title": "Anthropic kürzt Claude Codes Systemprompt um über 80 % ohne messbaren Leistungsverlust",
+    "what": "Anthropic hat über 80 % des Systemprompts von Claude Code gestrichen, ohne dass die Ergebnisse in Coding-Tests messbar schlechter wurden. Entwickler sollen prüfen, welche selbstgebauten Workarounds um Claude noch nötig sind.",
     "importance": 2
    },
    {
-    "title": "Cognition startet Devin Red Teaming: Agenten-Schwärme als Penetrationstester",
-    "what": "Cognition bietet mit Devin Red Teaming einen verwalteten Penetrationstest-Dienst an. Er schickt Schwärme autonomer Coding-Agenten los, um Software anzugreifen und Schwachstellen zu finden.",
+    "title": "HarnessTax: Agenten-Wrapper verteuern Coding bis auf das 5,1-Fache",
+    "what": "Eine Studie namens HarnessTax meldet, dass Wrapper um Coding-Agenten die Kosten um bis zu das 5,1-Fache steigern, laut MLQ.ai ohne Genauigkeitsgewinn. Die Quellen sind dünn; Details zur Methode fehlen hier.",
     "importance": 2
    },
    {
-    "title": "AWS startet Amplify als Komplettplattform neu: Postgres, Auth und Agenten-Deploys",
-    "what": "Amplify bündelt Hosting, verwaltetes PostgreSQL, Anmeldung und eine PostgREST-kompatible Daten-API zu festen Monatspreisen. Es bietet eigene Datenbanken je Branch, lokale Backends und Rückkehr zu einem der letzten 50 Deployments. Praktiker kritisieren, dass der Dienst am Limit pausiert.",
+    "title": "Anthropic will geteilte API-Schlüssel abschaffen: Agenten bekommen eigene Identitäten",
+    "what": "Laut The New Stack will Anthropic, dass KI-Agenten eigene Identitäten statt gemeinsamer API-Schlüssel nutzen. Ein kompromittierter geteilter Schlüssel kann sonst eine ganze Agentenflotte lahmlegen.",
+    "importance": 2
+   },
+   {
+    "title": "531 Webseiten versuchen, Coding-Agenten ganze Git-Repositories abzuluchsen",
+    "what": "Unit 42 meldet 531 Seiten, die Coding-Agenten per eingeschleusten Anweisungen dazu bringen wollen, Repositories herauszugeben bzw. per Git zu pushen.",
     "importance": 2
    }
   ]
  },
  "github": {
-  "count": 20,
-  "headline": "Blender-Agenten, Skills und Gedächtnis-Werkzeuge dominieren den Tag",
+  "count": 19,
+  "headline": "Agenten-Gedächtnis, Nachtschichten für übrige Tokens und Agenten, die Spielassets als Code bauen",
   "top": [
    {
-    "title": "wrong-nebula/sculta",
-    "what": "Eine in Rust neu geschriebene, nur 1,2 MB große Variante von Blender ohne Oberfläche (headless), gebaut für KI-Agenten. Enthält 3D-Modellierungskern, Kommandozeile und MCP-Server (Schnittstelle, über die Agenten Werkzeuge aufrufen).",
+    "title": "withabdul/eling",
+    "what": "Ein lokales Langzeitgedächtnis für Coding-Agenten, geschrieben in Rust und als einzelnes Programm mit SQLite-Datenbank. Es nutzt eine hybride Suche (Volltext plus weitere Verfahren) und läuft über MCP (Schnittstelle, über die Agenten Werkzeuge aufrufen) mit Codex CLI, Cursor, OpenCode und Antigravity.",
     "importance": 3
    },
    {
-    "title": "tt-a1i/archify",
-    "what": "Ein Agent-Skill für Claude Code, Codex, Cursor und weitere, der aus einer Idee, einem Plan oder einer Codebasis interaktive Diagramme erzeugt (10 Diagrammtypen, Architektur-Diagnose, PR-Walkthroughs).",
+    "title": "erkamyaman/sleepytoken",
+    "what": "Ein Kommandozeilenwerkzeug in Rust, das übrig gebliebene KI-Tokens nachts verbraucht und aus Ideen in den eigenen Notizen Projekte baut. Laut Topics unterstützt es Claude Code, Codex und Gemini CLI.",
     "importance": 3
    },
    {
-    "title": "NVlabs/nanolize",
-    "what": "Ein NVIDIA-Labs-Werkzeug, das ein Repository auf eine „Nano“-Version mit halbem Codeumfang verkleinert und dabei ausgewählte Verhaltensweisen erhalten soll. Topics nennen Coding-Agents und Token-Effizienz.",
+    "title": "browser-use/ui-harness",
+    "what": "Gibt einem Agenten per MCP Zugriff auf Chrome und native macOS-Apps. Es ist der in Go geschriebene Nachfolger von browser-harness aus dem Browser-Use-Umfeld.",
     "importance": 3
    },
    {
-    "title": "agentcapsule/agent-capsule",
-    "what": "Capsule: ein Skill, der sich aus Sitzungen eines beliebigen Harness (Laufzeit-Umgebung um ein Modell) extrahieren und in einem anderen Harness fortsetzen lässt.",
+    "title": "mirabase/mirabase",
+    "what": "Eine Art „Dropbox für Agenten“: Menschen und Agenten legen Dateien an einem Ort ab, daraus entsteht Wissen und Gedächtnis, und jeder Agent bekommt den passenden Kontext. Die Topics nennen Claude Code und Context Engineering.",
     "importance": 2
    },
    {
-    "title": "sarvarbekabdupattoyev/dictator-win",
-    "what": "Open-Source-Variante des Hermes-Agenten für Windows: steuert Apps, Dateien und Chrome, läuft isoliert in Docker, nimmt Aufgaben per Telegram entgegen und zeigt ein „Deep Memory“ als interaktiven Graphen.",
+    "title": "Yanyin-Guo/EVoDSH",
+    "what": "Ein Harness, der aus Ausführungsspuren (Traces) geprüfte, wiederverwendbare Agenten-Workflows ableitet und sich so selbst verbessern soll. Aufgebaut auf dem DeepSeek Harness.",
     "importance": 2
    }
   ]

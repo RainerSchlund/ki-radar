@@ -1,76 +1,76 @@
 {
- "date": "2026-12-09",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-09.html",
+ "date": "2026-12-10",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-10.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 12,
-  "headline": "Anthropic sperrt Claude für Kryptografie-Angriffe, Google bringt Nano Banana 3, Debatte um Agenten-Aufwand und Prompt-Größe",
+  "count": 15,
+  "headline": "Gemini 4 in fremden Coding-Agenten, Kimi K3.1 Pro auf Augenhöhe mit Mythos 5, US-Entwurf gegen offene Modelle",
   "top": [
    {
-    "title": "Anthropic verbietet Claude, gängige Verschlüsselung zu knacken",
-    "what": "Anthropic ändert seine Nutzungsregeln: Claude darf nicht mehr genutzt werden, um neue oder verbesserte Methoden zum Brechen weit verbreiteter Kryptografie zu entwickeln. Anlass sind Berichte über per KI gefundene Schwachstellen in Internet-Verschlüsselung; welche genau, ist laut heise noch unklar.",
+    "title": "AISI: Kimi K3.1 Pro schneidet in Cyber-Tests ähnlich ab wie Claude Mythos 5",
+    "what": "Das britische AI Security Institute meldet, dass Kimi K3.1 Pro auf seinen neuen Cyber-Testnetzen (nachgebaute Netzwerke, in die das Modell einbrechen soll) vergleichbar abschneidet wie Claude Mythos 5. Der Beitrag erreicht auf Hacker News 389 Punkte.",
     "importance": 3
    },
    {
-    "title": "Google bringt Nano Banana 3: Bilder in Ebenen, SVG-Export, Transparenz, bis 8K",
-    "what": "Das neue Bildmodell zerlegt fertige Motive in bis zu sechs Ebenen, gibt bearbeitbare SVG-Dateien aus und unterstützt echte Transparenz sowie Auflösungen bis 8K. Es startet in allen Google-Diensten sowie in Adobe Firefly und Figma Weave; die Preise bleiben gleich.",
+    "title": "Google: AI-Ultra-Abo gilt für Gemini 4 jetzt auch in fremden Coding-Agenten",
+    "what": "Wer das Abo Google AI Ultra hat, kann Gemini 4 direkt in teilnehmenden Coding-Agenten nutzen. Genannt werden Amp Code, fx von Vercel, Hermes Agent, omp, OpenClaw, OpenCode und Pi.",
     "importance": 3
    },
    {
-    "title": "Kritik an Anthropics Krypto-Sperre: Einschränkung der Forschung sei schädlich",
-    "what": "Ein viel diskutierter Beitrag (290 Punkte auf Hacker News, verlinkt von tptacek) argumentiert, die Beschränkung von Sprachmodellen für Kryptografie-Forschung sei schlecht.",
+    "title": "US-Gesetzentwurf könnte die Veröffentlichung offener Modellgewichte einschränken",
+    "what": "Ein Gesetzentwurf aus dem US-Repräsentantenhaus (PDF auf der Seite der Abgeordneten Sara Jacobs) könnte die Veröffentlichung von KI-Modellen mit offenen Gewichten beschränken. Auf Hacker News gibt es 108 Punkte. Den genauen Umfang der Regeln nennt die Vorschau nicht.",
+    "importance": 3
+   },
+   {
+    "title": "Theta: Basismodell, das direkt auf den Gewichten von Netzen trainiert wurde",
+    "what": "Weight Space Labs veröffentlicht Theta, laut Berichten trainiert auf den Gewichten von 50.000 neuronalen Netzen. Der Beitrag erreicht auf Hacker News 522 Punkte.",
     "importance": 2
    },
    {
-    "title": "Anthropic kürzt Claude Codes Systemprompt um über 80 % ohne messbaren Leistungsverlust",
-    "what": "Anthropic hat über 80 % des Systemprompts von Claude Code gestrichen, ohne dass die Ergebnisse in Coding-Tests messbar schlechter wurden. Entwickler sollen prüfen, welche selbstgebauten Workarounds um Claude noch nötig sind.",
+    "title": "Unity 6.7 LTS erscheint mit Echtzeit-Beleuchtung, Textur-KI-Kompression und Unity CLI",
+    "what": "Unity 6.7 LTS bringt globale Beleuchtung in Echtzeit ohne Vorberechnung (Surface Cache GI), Neural Texture Compression, den Project Auditor und eine Kommandozeile (Unity CLI). Der Auditor zeigt außerdem mögliche Probleme beim Umstieg auf Unity 7.",
     "importance": 2
    },
    {
-    "title": "HarnessTax: Agenten-Wrapper verteuern Coding bis auf das 5,1-Fache",
-    "what": "Eine Studie namens HarnessTax meldet, dass Wrapper um Coding-Agenten die Kosten um bis zu das 5,1-Fache steigern, laut MLQ.ai ohne Genauigkeitsgewinn. Die Quellen sind dünn; Details zur Methode fehlen hier.",
+    "title": "Google schaltet Gemini-Agent frei, nutzt auch Claude und bald OpenAI-Modelle",
+    "what": "Der Gemini-Agent für Unternehmen startet weltweit, läuft mehrstufig in der Cloud und wählt das passende Modell selbst, darunter Claude von Anthropic. OpenAI-Modelle sollen folgen. Dazu kommen „Minis“, spezialisierte KI-Teamkollegen.",
     "importance": 2
    },
    {
-    "title": "Anthropic will geteilte API-Schlüssel abschaffen: Agenten bekommen eigene Identitäten",
-    "what": "Laut The New Stack will Anthropic, dass KI-Agenten eigene Identitäten statt gemeinsamer API-Schlüssel nutzen. Ein kompromittierter geteilter Schlüssel kann sonst eine ganze Agentenflotte lahmlegen.",
-    "importance": 2
-   },
-   {
-    "title": "531 Webseiten versuchen, Coding-Agenten ganze Git-Repositories abzuluchsen",
-    "what": "Unit 42 meldet 531 Seiten, die Coding-Agenten per eingeschleusten Anweisungen dazu bringen wollen, Repositories herauszugeben bzw. per Git zu pushen.",
+    "title": "JetBrains Kite: Coding-Agent, der in Slack arbeitet",
+    "what": "JetBrains stellt Kite vor, einen Coding-Agenten in Slack, und öffnet den frühen Zugang. Er soll Air zur Zentrale für Agenten-Entwicklung in Teams machen.",
     "importance": 2
    }
   ]
  },
  "github": {
-  "count": 19,
-  "headline": "Agenten-Gedächtnis, Nachtschichten für übrige Tokens und Agenten, die Spielassets als Code bauen",
+  "count": 12,
+  "headline": "Agent-Gedächtnis Hindsight explodiert, dazu viele Orchestrierungs-Oberflächen und neue lokale Inferenz-Engines",
   "top": [
    {
-    "title": "withabdul/eling",
-    "what": "Ein lokales Langzeitgedächtnis für Coding-Agenten, geschrieben in Rust und als einzelnes Programm mit SQLite-Datenbank. Es nutzt eine hybride Suche (Volltext plus weitere Verfahren) und läuft über MCP (Schnittstelle, über die Agenten Werkzeuge aufrufen) mit Codex CLI, Cursor, OpenCode und Antigravity.",
+    "title": "hindsightai/hindsight",
+    "what": "Hindsight ist ein Langzeit-Gedächtnis für Agenten, das laut Beschreibung aus Erfahrungen lernt. Das Repo hat über 68.000 Sterne und gewann heute rund 1.570 dazu.",
     "importance": 3
    },
    {
-    "title": "erkamyaman/sleepytoken",
-    "what": "Ein Kommandozeilenwerkzeug in Rust, das übrig gebliebene KI-Tokens nachts verbraucht und aus Ideen in den eigenen Notizen Projekte baut. Laut Topics unterstützt es Claude Code, Codex und Gemini CLI.",
-    "importance": 3
-   },
-   {
-    "title": "browser-use/ui-harness",
-    "what": "Gibt einem Agenten per MCP Zugriff auf Chrome und native macOS-Apps. Es ist der in Go geschriebene Nachfolger von browser-harness aus dem Browser-Use-Umfeld.",
-    "importance": 3
-   },
-   {
-    "title": "mirabase/mirabase",
-    "what": "Eine Art „Dropbox für Agenten“: Menschen und Agenten legen Dateien an einem Ort ab, daraus entsteht Wissen und Gedächtnis, und jeder Agent bekommt den passenden Kontext. Die Topics nennen Claude Code und Context Engineering.",
+    "title": "ddalcu/mote",
+    "what": "mote ist eine kleine Inferenz-Engine in Zig und Metal samt Terminal-Coding-Agent für ein Qwen-Modell mit 35 Mrd. Parametern auf Apple Silicon. Modell und Agent sind in einem Projekt zusammengebaut.",
     "importance": 2
    },
    {
-    "title": "Yanyin-Guo/EVoDSH",
-    "what": "Ein Harness, der aus Ausführungsspuren (Traces) geprüfte, wiederverwendbare Agenten-Workflows ableitet und sich so selbst verbessern soll. Aufgebaut auf dem DeepSeek Harness.",
+    "title": "PcificLtd/perence",
+    "what": "perence ist eine von Grund auf in Rust und CUDA geschriebene Inferenz-Engine für NVIDIA Blackwell. Ziel sind laut Beschreibung geringe Latenz bis zum ersten Token, hoher Durchsatz und effiziente Speichernutzung.",
+    "importance": 2
+   },
+   {
+    "title": "adam0307a/agentmux",
+    "what": "agentmux ist ein Rust-MCP-Server mit CLI und Terminal-Oberfläche. Ein teures Modell wie Claude Desktop oder Codex fungiert als Manager und gibt einfache bis mittlere Aufgaben an günstigere Agenten wie OpenCode, Kilo oder Gemini CLI ab.",
+    "importance": 2
+   },
+   {
+    "title": "BytePioneer-AI/codex-host",
+    "what": "codex-host ist eine grafische Oberfläche für mehrere Coding-Agenten. Aufgaben lassen sich zwischen verschiedenen Harnesses wie Claude Code und Codex weiterreichen, es gibt Gruppenchats mit mehreren Agenten und Zusammenarbeit über Rechnergrenzen hinweg.",
     "importance": 2
    }
   ]

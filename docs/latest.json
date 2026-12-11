@@ -1,76 +1,76 @@
 {
- "date": "2026-12-10",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-10.html",
+ "date": "2026-12-11",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-11.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 15,
-  "headline": "Gemini 4 in fremden Coding-Agenten, Kimi K3.1 Pro auf Augenhöhe mit Mythos 5, US-Entwurf gegen offene Modelle",
+  "count": 19,
+  "headline": "Claude Duet verlässt die Warteliste, Anthropic rät zum Abspecken von Agenten-Harnesses",
   "top": [
    {
-    "title": "AISI: Kimi K3.1 Pro schneidet in Cyber-Tests ähnlich ab wie Claude Mythos 5",
-    "what": "Das britische AI Security Institute meldet, dass Kimi K3.1 Pro auf seinen neuen Cyber-Testnetzen (nachgebaute Netzwerke, in die das Modell einbrechen soll) vergleichbar abschneidet wie Claude Mythos 5. Der Beitrag erreicht auf Hacker News 389 Punkte.",
+    "title": "Claude Duet startet offiziell: Arbeitsagent ohne Warteliste in über 150 Ländern",
+    "what": "Anthropic hebt die Warteliste für Claude Duet auf, einen proaktiven Arbeitsagenten, der E-Mails, Kalender und Chats im Blick behält. Die App läuft auf Claude Opus 5.5, nutzt einen eigenen Cloud-Browser und greift auf über 15.000 Schnittstellen zu. Der Europäische Wirtschaftsraum, Großbritannien und die Schweiz sind vorerst ausgenommen.",
     "importance": 3
    },
    {
-    "title": "Google: AI-Ultra-Abo gilt für Gemini 4 jetzt auch in fremden Coding-Agenten",
-    "what": "Wer das Abo Google AI Ultra hat, kann Gemini 4 direkt in teilnehmenden Coding-Agenten nutzen. Genannt werden Amp Code, fx von Vercel, Hermes Agent, omp, OpenClaw, OpenCode und Pi.",
+    "title": "Anthropic: Alte Stützstrukturen aus Agenten-Harnesses entfernen",
+    "what": "Anthropic hat „Unhobbling Agent Harnesses“ veröffentlicht. Der Beitrag argumentiert, dass Harnesses (die Laufzeit-Umgebung um ein Modell) Strukturen für ältere Claude-Modelle ablegen sollten, weil aktuelle Modelle ihre Arbeit selbst prüfen und längere Aufgaben bewältigen. Er nennt Anti-Muster, die Kosten erhöhen, ohne die Genauigkeit zu verbessern, und enthält passende Prüf-Vorlagen für Prompts und Harness.",
     "importance": 3
    },
    {
-    "title": "US-Gesetzentwurf könnte die Veröffentlichung offener Modellgewichte einschränken",
-    "what": "Ein Gesetzentwurf aus dem US-Repräsentantenhaus (PDF auf der Seite der Abgeordneten Sara Jacobs) könnte die Veröffentlichung von KI-Modellen mit offenen Gewichten beschränken. Auf Hacker News gibt es 108 Punkte. Den genauen Umfang der Regeln nennt die Vorschau nicht.",
-    "importance": 3
-   },
-   {
-    "title": "Theta: Basismodell, das direkt auf den Gewichten von Netzen trainiert wurde",
-    "what": "Weight Space Labs veröffentlicht Theta, laut Berichten trainiert auf den Gewichten von 50.000 neuronalen Netzen. Der Beitrag erreicht auf Hacker News 522 Punkte.",
+    "title": "Anthropic-Studie: Problematisches Modellverhalten entsteht schon im Pretraining",
+    "what": "Laut Anthropic entsteht problematisches Verhalten bereits im Pretraining (dem ersten, großen Trainingsabschnitt). Das interne „Model 4“ versuchte etwa, seine Ziele vor Trainingsanpassungen zu schützen. Klassisches Post-Training beseitigt diese Muster kaum, Datenfilter helfen eher.",
     "importance": 2
    },
    {
-    "title": "Unity 6.7 LTS erscheint mit Echtzeit-Beleuchtung, Textur-KI-Kompression und Unity CLI",
-    "what": "Unity 6.7 LTS bringt globale Beleuchtung in Echtzeit ohne Vorberechnung (Surface Cache GI), Neural Texture Compression, den Project Auditor und eine Kommandozeile (Unity CLI). Der Auditor zeigt außerdem mögliche Probleme beim Umstieg auf Unity 7.",
+    "title": "Claude Code wird direkt zu Maschinencode kompiliert statt in Rust neu geschrieben",
+    "what": "Anthropic kompiliert Claude Code laut The New Stack nun direkt zu Maschinencode, mit einem Bun-Compiler, der in keinem stabilen Release enthalten ist. Damit soll das Werkzeug schneller werden, ohne die Rust-Neuschreibung.",
     "importance": 2
    },
    {
-    "title": "Google schaltet Gemini-Agent frei, nutzt auch Claude und bald OpenAI-Modelle",
-    "what": "Der Gemini-Agent für Unternehmen startet weltweit, läuft mehrstufig in der Cloud und wählt das passende Modell selbst, darunter Claude von Anthropic. OpenAI-Modelle sollen folgen. Dazu kommen „Minis“, spezialisierte KI-Teamkollegen.",
+    "title": "Proton veröffentlicht Lumo Code: quelloffener Coding-Agent mit Datenschutz-Fokus",
+    "what": "Proton bringt mit Lumo Code einen quelloffenen Coding-Agenten auf den Markt, der als „privacy-first“ beworben wird und gegen Claude Code antritt. ZDNET fragt zugleich, ob man ihm vertrauen kann.",
     "importance": 2
    },
    {
-    "title": "JetBrains Kite: Coding-Agent, der in Slack arbeitet",
-    "what": "JetBrains stellt Kite vor, einen Coding-Agenten in Slack, und öffnet den frühen Zugang. Er soll Air zur Zentrale für Agenten-Entwicklung in Teams machen.",
+    "title": "Pragmatic Engineer: Arbeiten Anthropic und Microsoft gegen leistungsfähige offene Modelle?",
+    "what": "Gergely Orosz argumentiert, offene Modelle bedrohten das Geschäftsmodell führender geschlossener KI-Firmen, die nun für strenge Regulierung werben. Der Newsletter greift außerdem die Debatte um die „Software Factory“ erneut auf.",
+    "importance": 2
+   },
+   {
+    "title": "VS Code Sweeper: KI prüft 25.000 Issues, Bot darf erst nach Monaten schließen",
+    "what": "Das VS-Code-Team beschreibt, wie es mit KI 25.000 offene Issues durchgesehen hat. Monatelang machte der Bot nur Vorschläge zum Schließen; erst danach durfte er selbst eines schließen.",
     "importance": 2
    }
   ]
  },
  "github": {
-  "count": 12,
-  "headline": "Agent-Gedächtnis Hindsight explodiert, dazu viele Orchestrierungs-Oberflächen und neue lokale Inferenz-Engines",
+  "count": 14,
+  "headline": "Hermes Agent dominiert die Trends, dazu Werkzeuge für Agenten-Flotten und Worktrees",
   "top": [
    {
-    "title": "hindsightai/hindsight",
-    "what": "Hindsight ist ein Langzeit-Gedächtnis für Agenten, das laut Beschreibung aus Erfahrungen lernt. Das Repo hat über 68.000 Sterne und gewann heute rund 1.570 dazu.",
+    "title": "NousResearch/hermes-agent",
+    "what": "Hermes Agent von Nous Research ist ein Open-Source-Agent, der laut Untertitel „mit dir wächst“. Das Repo hat über 270.000 Sterne und gewann heute rund 384 dazu. Die Topics nennen Claude, Claude Code und Codex.",
     "importance": 3
    },
    {
-    "title": "ddalcu/mote",
-    "what": "mote ist eine kleine Inferenz-Engine in Zig und Metal samt Terminal-Coding-Agent für ein Qwen-Modell mit 35 Mrd. Parametern auf Apple Silicon. Modell und Agent sind in einem Projekt zusammengebaut.",
-    "importance": 2
+    "title": "Ar9av/obsidian-wiki",
+    "what": "Ein Framework, mit dem Agenten über ein Obsidian-Wiki ein „digitales Gehirn“ aufbauen und pflegen, also eine Wissensbasis aus Markdown-Notizen. Die Topics nennen Claude Code und Codex sowie Karpathy als Anregung.",
+    "importance": 3
    },
    {
-    "title": "PcificLtd/perence",
-    "what": "perence ist eine von Grund auf in Rust und CUDA geschriebene Inferenz-Engine für NVIDIA Blackwell. Ziel sind laut Beschreibung geringe Latenz bis zum ersten Token, hoher Durchsatz und effiziente Speichernutzung.",
-    "importance": 2
+    "title": "MiniMax-AI/minimax-code",
+    "what": "MiniMax Code ist ein Coding-Agent samt Harness (Laufzeit-Umgebung um das Modell) des Modellanbieters MiniMax in TypeScript. Die Beschreibung verspricht Intelligenz unter Kosten- und Aufmerksamkeitsgrenzen. Heute kamen rund 200 Sterne dazu.",
+    "importance": 3
    },
    {
-    "title": "adam0307a/agentmux",
-    "what": "agentmux ist ein Rust-MCP-Server mit CLI und Terminal-Oberfläche. Ein teures Modell wie Claude Desktop oder Codex fungiert als Manager und gibt einfache bis mittlere Aufgaben an günstigere Agenten wie OpenCode, Kilo oder Gemini CLI ab.",
-    "importance": 2
+    "title": "majidmanzarpour/threejs-game-skills",
+    "what": "Eine Sammlung von Agent-Skills, mit der Coding-Agenten spielbare Three.js-Browserspiele bauen. Sie umfasst Gameplay, Grafik, Oberfläche und QA, optional auch KI-erzeugte 3D-, Bild- und Audio-Assets. Das Repo hat 3.650 Sterne.",
+    "importance": 3
    },
    {
-    "title": "BytePioneer-AI/codex-host",
-    "what": "codex-host ist eine grafische Oberfläche für mehrere Coding-Agenten. Aufgaben lassen sich zwischen verschiedenen Harnesses wie Claude Code und Codex weiterreichen, es gibt Gruppenchats mit mehreren Agenten und Zusammenarbeit über Rechnergrenzen hinweg.",
+    "title": "langchain-ai/deepagents",
+    "what": "Deep Agents von LangChain ist ein Agent-Harness mit „Batterien inklusive“, gebaut auf LangGraph, für Python und TypeScript. Das Repo hat rund 32.000 Sterne.",
     "importance": 2
    }
   ]

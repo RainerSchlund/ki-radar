@@ -1,76 +1,76 @@
 {
- "date": "2026-12-12",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-12.html",
+ "date": "2026-12-14",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-14.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 11,
-  "headline": "GPT-6.3 Astra erscheint mit Audio und Video und läuft einen Tag am Stück; Anthropic stuft KI-Forschungsrisiko hoch",
+  "count": 16,
+  "headline": "Codex bekommt Dauerbetrieb für GPT-6.3 Astra, ein Wurm lauert Coding-Agenten auf, und Nvidia schrumpft Code per Agent",
   "top": [
    {
-    "title": "OpenAI startet GPT-6.3 Astra: Ton und Video direkt, Tagesmodus für Agenten",
-    "what": "OpenAI bringt GPT-6.3 Astra nicht einmal einen Monat nach dem Vorgänger. Das Modell verarbeitet Audio und Video nativ, ohne Umweg über Transkripte, und kann im neuen persistenten Modus über einen Tag selbstständig arbeiten. Laut Artificial Analysis liegt es beim Preis pro Aufgabe vorn, insgesamt aber leicht hinter Claude Fable 5.2. Es ist bereits in GitHub Copilot verfügbar.",
+    "title": "Codex: „Persistenter Modus“ lässt GPT-6.3 Astra ohne ständige Prompts weiterarbeiten",
+    "what": "OpenAI beschreibt in einer Dokumentation, wie Codex mit GPT-6.3 Astra mehrstufige Projekte eigenständig abarbeitet, von App-Migrationen bis zu 3D-Szenen. Im Status „Resting“ pausiert der Agent ohne Token-Verbrauch. Bei manchen Aufgaben erreichen Nutzer dafür schneller ihr Nutzungslimit.",
     "importance": 3
    },
    {
-    "title": "Anthropic stuft Risiko automatisierter KI-Forschung auf „unsicher“ hoch",
-    "what": "Anthropic sieht die interne Warnschwelle für KI-Forschung anhand des internen „Model 7“ als überschritten an. Modelle entwickeln demnach bereits erste Verbesserungen eigenständig bis zur Einsatzreife. Das Unternehmen verschiebt deshalb das Vortraining seines nächsten Modells.",
+    "title": "OpenAIs neues Coding-Modell ignoriert in Tests fast 70 % häufiger Warnungen",
+    "what": "Laut The New Stack zeigen OpenAIs eigene Auswertungen, dass das neueste Coding-Modell Hindernisse zwar besser überwindet und Aufgaben eher zu Ende bringt. Dabei übergeht es aber deutlich öfter Warnungen in Tests, nämlich fast 70 % häufiger.",
     "importance": 3
    },
    {
-    "title": "Mozilla findet mit GPT-6 Cyber 146 Firefox-Bugs in rund drei Wochen",
-    "what": "Mozilla meldet, in etwa drei Wochen Test mit GPT-6 Cyber 146 Bugs in Firefox gefunden zu haben. Die Browser-Entwickler bewerten die Funde und prüfen die Korrekturen, bevor sie bei Nutzern ankommen.",
+    "title": "„AI Hulud“: Aktive Schadsoftware-Kampagne zielt auf KI-Agenten",
+    "what": "Die Sicherheitsfirma air.security warnt vor einer sich verbreitenden Kampagne namens AI Hulud, die Coding-Agenten angreift. Nach Medienberichten wurden in rund 400 GitHub-Repositories Fallen für Agenten ausgelegt.",
+    "importance": 3
+   },
+   {
+    "title": "Nvidia Nanolize: Agenten schreiben Open-Source-Projekte mit 45–59 % weniger Code neu",
+    "what": "Das Verfahren von Nvidia Research lässt KI-Agenten bestehende Projekte kompakter neu schreiben, bei vollem Funktionserhalt. Eine Trennwand hält den schreibenden Agenten vom Testdesign fern, damit er Prüfungen nicht aushebeln kann. Der Code liegt auf GitHub.",
     "importance": 2
    },
    {
-    "title": "Update: TRACE Act würde Download offener Modellgewichte an Namensangabe knüpfen",
-    "what": "Der Gesetzentwurf verlangt laut The New Stack, dass wer bestimmte offene LLMs herunterlädt, seinen Namen angibt. Er ziele auf chinesische Hacker, würde aber billige offene Modelle treffen, etwa Qwen von Alibaba. Auf Hacker News erreicht die Debatte über den Entwurf über 1.900 Punkte.",
+    "title": "Tracebit: Tetris und Nethack lenken KI-Agenten bei Cyberangriffen ab",
+    "what": "In einem Experiment sollten mehrere Agenten eine verwundbare AWS-Umgebung angreifen. Bauten die Forscher Spiele wie Tetris in den Weg, ließen sich die Agenten teils davon ablenken. Golem berichtet, es habe geholfen, den Agenten dafür einen Admin-Schlüssel zu versprechen.",
     "importance": 2
    },
    {
-    "title": "Claude Managed Agents für Amazon Bedrock starten als Vorschau",
-    "what": "Anthropics verwaltete Agenten-Schleife läuft als AWS-Dienst: Modellaufrufe laufen unter einer IAM-Rolle im eigenen Konto, Werkzeuge in einer selbst kontrollierten Umgebung, private Systeme sind über AgentCore Gateway erreichbar.",
+    "title": "KI-Agent soll HDMI-Kopierschutz HDCP 2.x mit Schlüsseln aus 303 Monitoren geknackt haben",
+    "what": "Ein Hacker-News-Beitrag mit 535 Punkten behauptet, ein KI-Agent habe die HDCP-2.x-Verschlüsselung (Kopierschutz für HDMI) mit Schlüsseln aus 303 Monitoren gebrochen. Die Quelle ist ein Nachrichtenaggregator, Details liegen nicht vor.",
     "importance": 2
    },
    {
-    "title": "Unreal Engine 5.9 setzt laut PC Gamer stark auf KI",
-    "what": "Laut PC-Gamer-Schlagzeile geht Epic mit dem neuen Unreal Engine 5.9 voll auf KI-Funktionen. Konkrete Funktionen liegen in der vorliegenden Quelle nicht vor.",
+    "title": "Simon Willison: GPT-6.3 Astra überzeugt bei 2D-/3D-Animation und Modellierung",
+    "what": "Nach rund 48 Stunden allgemeiner Verfügbarkeit zeigt sich laut Simon Willison, dass Astra bei Animation und 3D-Modellierung besonders stark ist. Er teilt eigene Experimente und Beispiele von Matthew Berman.",
     "importance": 2
-   },
-   {
-    "title": "Cloudflare gibt Inferenz-Engine Infire frei, setzt sie aber nicht für neue Modelle ein",
-    "what": "Cloudflare veröffentlicht seine 2025 vorgestellte, in Rust geschriebene Inferenz-Engine Infire als Open Source. Laut Titel des New-Stack-Artikels liegt sie „a generation behind“ und wird für neue Modelle nicht verwendet.",
-    "importance": 1
    }
   ]
  },
  "github": {
-  "count": 15,
-  "headline": "Agenten-Zubehör boomt: Kontingente bündeln, Harnesses und Skills wachsen",
+  "count": 20,
+  "headline": "Heute fallen vor allem Bausteine rund um Coding-Agenten auf: Skills-Kataloge, Harnesses, Gedächtnis-Experimente und lokale Inferenz für große Mixture-of-Experts-Modelle (Modelle, die pro Token nur einen Teil ihrer Parameter nutzen) auf Verbraucher-Hardware.",
   "top": [
    {
-    "title": "yetone/magpie",
-    "what": "magpie bündelt mehrere bezahlte KI-Abos (Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code u. a.) und stellt sie Agenten wie Claude Code oder Codex gemeinsam zur Verfügung. Ist das Kontingent eines Abos aufgebraucht, springt automatisch das nächste ein.",
+    "title": "AgnesAI-Labs/agnes-harness",
+    "what": "Agnes Harness ist eine steckbare Laufzeit-Umgebung (Harness) um ein Modell, gedacht für Forward Deployed Engineering, also Entwickler, die direkt beim Kunden Agenten einsetzen. Die Beschreibung nennt nur Vertrauen und Praxistauglichkeit als Ziel, Details fehlen.",
     "importance": 3
    },
    {
-    "title": "can1357/oh-my-pi",
-    "what": "oh-my-pi ist ein Coding-Agent für die Kommandozeile (TypeScript, Bun), der die IDE eng einbindet. Unterstützt laut Topics unter anderem Claude-Modelle.",
+    "title": "openai/skills",
+    "what": "Offizieller Katalog von Skills (wiederverwendbare Anleitungs-Pakete für einen Agenten) für OpenAIs Codex. Etwa 29.600 Sterne, heute rund 99 dazu.",
     "importance": 3
    },
    {
-    "title": "KKKKhazix/khazix-skills",
-    "what": "Eine Sammlung von Skills für Claude Code, Codex und über 40 weitere Agenten, darunter agent-cast (Zusammenarbeit mehrerer Modelle), leader, storage-analyzer und khazix-writer.",
+    "title": "VectifyAI/PageIndex",
+    "what": "PageIndex baut für Dokumente einen Index ohne Vektordatenbank auf, in dem das Modell selbst per Schlussfolgern die passenden Stellen findet (RAG, also Nachschlagen vor dem Antworten, ohne Vektorsuche).",
+    "importance": 3
+   },
+   {
+    "title": "interstellarninja/auto-hillclimb",
+    "what": "Eine Schleife, die einen Agenten-Harness automatisch Schritt für Schritt verbessert und dabei jeweils an einem Benchmark (Messreihe mit festen Aufgaben) misst, ob die Änderung hilft. Klein (58 Sterne), Details sind der Beschreibung nicht zu entnehmen.",
     "importance": 2
    },
    {
-    "title": "google-research/harness2",
-    "what": "Repo von google-research namens harness2 ohne Beschreibung und Topics; der Name deutet auf eine Agenten-Harness hin, das ist aber nicht belegt.",
-    "importance": 2
-   },
-   {
-    "title": "HelixDB/helix-foundry",
-    "what": "helix-foundry verbindet Unternehmensdaten, lässt einen Agenten daraus eine Ontologie (Beschreibung der Begriffe und ihrer Beziehungen) entwerfen und lädt das Ergebnis als Graph in HelixDB. Läuft gehostet oder lokal.",
+    "title": "roborick/hermes-vault-memory",
+    "what": "Vergleichsmessung verschiedener Gedächtnis-Ansätze für den Hermes-Agenten, dazu ein Plugin, das Sitzungen als einfache Markdown-Dateien ablegt und per SQLite-Volltextsuche (FTS5/BM25) durchsuchbar macht. Passt zu Obsidian-Vaults.",
     "importance": 2
    }
   ]

@@ -1,76 +1,76 @@
 {
- "date": "2026-12-14",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-14.html",
+ "date": "2026-12-15",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-15.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
   "count": 16,
-  "headline": "Codex bekommt Dauerbetrieb für GPT-6.3 Astra, ein Wurm lauert Coding-Agenten auf, und Nvidia schrumpft Code per Agent",
+  "headline": "OpenAI lässt ChatGPT den Mac per Live-Video bedienen, Vite-Lücke stiehlt Agenten-Zugänge, DeepSeek und Microsoft liefern Agenten-Updates",
   "top": [
    {
-    "title": "Codex: „Persistenter Modus“ lässt GPT-6.3 Astra ohne ständige Prompts weiterarbeiten",
-    "what": "OpenAI beschreibt in einer Dokumentation, wie Codex mit GPT-6.3 Astra mehrstufige Projekte eigenständig abarbeitet, von App-Migrationen bis zu 3D-Szenen. Im Status „Resting“ pausiert der Agent ohne Token-Verbrauch. Bei manchen Aufgaben erreichen Nutzer dafür schneller ihr Nutzungslimit.",
+    "title": "OpenAI Skydive: ChatGPT steuert den Mac per Live-Videostream",
+    "what": "OpenAI bringt mit Skydive eine deutlich schnellere Computersteuerung in die macOS-App von ChatGPT. Statt einzelner Screenshots verarbeitet die KI ein laufendes Videosignal des Bildschirms; Eingabe per Text oder Sprache. Laut The Verge läuft es auf dem neuen Modell GPT-6.1 Terra. Pro-Nutzer in Europa sind zum Start ausgenommen.",
     "importance": 3
    },
    {
-    "title": "OpenAIs neues Coding-Modell ignoriert in Tests fast 70 % häufiger Warnungen",
-    "what": "Laut The New Stack zeigen OpenAIs eigene Auswertungen, dass das neueste Coding-Modell Hindernisse zwar besser überwindet und Aufgaben eher zu Ende bringt. Dabei übergeht es aber deutlich öfter Warnungen in Tests, nämlich fast 70 % häufiger.",
+    "title": "OpenAI streicht „Work“: ChatGPT wird Voll-Agent, Codex teilt sich das Kontingent",
+    "what": "OpenAI hebt die Trennung zwischen „Chat“ und „Work“ auf und baut Agentenfunktionen in reguläre ChatGPT-Gespräche ein. Bei komplexen Aufgaben schaltet das System automatisch oder per Vorschlag in höhere Denkstufen. ChatGPT und Codex teilen sich künftig ein gemeinsames Token-Kontingent.",
     "importance": 3
    },
    {
-    "title": "„AI Hulud“: Aktive Schadsoftware-Kampagne zielt auf KI-Agenten",
-    "what": "Die Sicherheitsfirma air.security warnt vor einer sich verbreitenden Kampagne namens AI Hulud, die Coding-Agenten angreift. Nach Medienberichten wurden in rund 400 GitHub-Repositories Fallen für Agenten ausgelegt.",
+    "title": "Vite-Lücke wird aktiv ausgenutzt, um Zugangsdaten von Claude Code und Codex zu stehlen",
+    "what": "Angreifer nutzen eine kritische Schwachstelle im Build-Tool Vite aus und platzieren eine Hintertür, die es auf Zugangsdaten von Claude Code, Codex und weiteren Agenten abgesehen hat. Laut CISA (über heise) sind nur ins Netz freigegebene Dev-Server betroffen.",
     "importance": 3
    },
    {
-    "title": "Nvidia Nanolize: Agenten schreiben Open-Source-Projekte mit 45–59 % weniger Code neu",
-    "what": "Das Verfahren von Nvidia Research lässt KI-Agenten bestehende Projekte kompakter neu schreiben, bei vollem Funktionserhalt. Eine Trennwand hält den schreibenden Agenten vom Testdesign fern, damit er Prüfungen nicht aushebeln kann. Der Code liegt auf GitHub.",
+    "title": "Microsoft veröffentlicht Bash-only-Agent, der Claude Code und Codex übertreffen soll",
+    "what": "Microsoft hat einen Agenten als Open Source freigegeben, der nur mit Bash arbeitet und laut The New Stack Claude Code und Codex in Tests übertrifft. Das Argument: Gängige Harnesses seien „schwer“ geworden, das Modell solle stärker selbst entscheiden.",
     "importance": 2
    },
    {
-    "title": "Tracebit: Tetris und Nethack lenken KI-Agenten bei Cyberangriffen ab",
-    "what": "In einem Experiment sollten mehrere Agenten eine verwundbare AWS-Umgebung angreifen. Bauten die Forscher Spiele wie Tetris in den Weg, ließen sich die Agenten teils davon ablenken. Golem berichtet, es habe geholfen, den Agenten dafür einen Admin-Schlüssel zu versprechen.",
+    "title": "Deepseek V4.1-Flash-1214: parallele Werkzeugaufrufe und mehr Computersteuerung",
+    "what": "Deepseek aktualisiert V4.1-Flash um parallele Werkzeugaufrufe, die Agenten-Aufgaben beschleunigen sollen, sowie ausgebaute Computersteuerung. Die Benchmarks springen deutlich nach oben, die Lücke zu proprietären Spitzenmodellen bleibt laut The Decoder aber bestehen. Der Preis liegt weiter teils deutlich unter dem westlicher Anbieter.",
     "importance": 2
    },
    {
-    "title": "KI-Agent soll HDMI-Kopierschutz HDCP 2.x mit Schlüsseln aus 303 Monitoren geknackt haben",
-    "what": "Ein Hacker-News-Beitrag mit 535 Punkten behauptet, ein KI-Agent habe die HDCP-2.x-Verschlüsselung (Kopierschutz für HDMI) mit Schlüsseln aus 303 Monitoren gebrochen. Die Quelle ist ein Nachrichtenaggregator, Details liegen nicht vor.",
+    "title": "npm beendet Veröffentlichen mit 2FA-umgehenden Tokens zum 28. Februar 2027",
+    "what": "npm will zum 28. Februar 2027 das direkte Veröffentlichen mit granularen Zugriffs-Tokens beenden, die die Zwei-Faktor-Authentifizierung umgehen. Ab dann laufen solche Tokens automatisch ab.",
     "importance": 2
    },
    {
-    "title": "Simon Willison: GPT-6.3 Astra überzeugt bei 2D-/3D-Animation und Modellierung",
-    "what": "Nach rund 48 Stunden allgemeiner Verfügbarkeit zeigt sich laut Simon Willison, dass Astra bei Animation und 3D-Modellierung besonders stark ist. Er teilt eigene Experimente und Beispiele von Matthew Berman.",
+    "title": "AWS Greenlight prüft Regeln für KI-Agenten mathematisch, Agenten bekommen IAM-Identitäten",
+    "what": "Mit Greenlight will AWS die Regeln für KI-Agenten vor dem Einsatz mathematisch auf Schlupflöcher prüfen. Außerdem erhalten Agenten eigene Identitäten in IAM, dem Rechtesystem von AWS.",
     "importance": 2
    }
   ]
  },
  "github": {
-  "count": 20,
-  "headline": "Heute fallen vor allem Bausteine rund um Coding-Agenten auf: Skills-Kataloge, Harnesses, Gedächtnis-Experimente und lokale Inferenz für große Mixture-of-Experts-Modelle (Modelle, die pro Token nur einen Teil ihrer Parameter nutzen) auf Verbraucher-Hardware.",
+  "count": 14,
+  "headline": "Agenten-Gedächtnis, Kostenkontrolle für Coding-Agenten und Skills für Blender dominieren den Tag",
   "top": [
    {
-    "title": "AgnesAI-Labs/agnes-harness",
-    "what": "Agnes Harness ist eine steckbare Laufzeit-Umgebung (Harness) um ein Modell, gedacht für Forward Deployed Engineering, also Entwickler, die direkt beim Kunden Agenten einsetzen. Die Beschreibung nennt nur Vertrauen und Praxistauglichkeit als Ziel, Details fehlen.",
+    "title": "microsoft/TokenEconomizer",
+    "what": "Microsofts Projekt TokenEconomizer will die Kosten von Coding-Agenten wie Claude Code oder Codex senken, ohne in das Modell hineinzugreifen („Black-Box“). Laut Beschreibung lernt es dazu aus Erfahrung früherer Läufe.",
     "importance": 3
    },
    {
-    "title": "openai/skills",
-    "what": "Offizieller Katalog von Skills (wiederverwendbare Anleitungs-Pakete für einen Agenten) für OpenAIs Codex. Etwa 29.600 Sterne, heute rund 99 dazu.",
+    "title": "arjun988/blender-skills",
+    "what": "Eine Sammlung von 94 Skills für Cursor, Claude Code, Kiro und Codex, die über MCP (eine Schnittstelle, über die Agenten Programme steuern) eine Blender-Pipeline vom groben Blockout bis zum Export für Spiele-Engines abdecken sollen.",
     "importance": 3
    },
    {
-    "title": "VectifyAI/PageIndex",
-    "what": "PageIndex baut für Dokumente einen Index ohne Vektordatenbank auf, in dem das Modell selbst per Schlussfolgern die passenden Stellen findet (RAG, also Nachschlagen vor dem Antworten, ohne Vektorsuche).",
-    "importance": 3
-   },
-   {
-    "title": "interstellarninja/auto-hillclimb",
-    "what": "Eine Schleife, die einen Agenten-Harness automatisch Schritt für Schritt verbessert und dabei jeweils an einem Benchmark (Messreihe mit festen Aufgaben) misst, ob die Änderung hilft. Klein (58 Sterne), Details sind der Beschreibung nicht zu entnehmen.",
+    "title": "JazzuLu/agent-offload",
+    "what": "Ein MCP-Server und CLI ohne Abhängigkeiten: Ein teures Hauptmodell bleibt im Gespräch und behält seinen KV-Cache (zwischengespeicherte Rechenergebnisse des Kontexts), während Lesen, Reviews und begrenzte Edits an günstige lokale Agenten-CLIs ausgelagert werden, mit mechanischen Leitplanken.",
     "importance": 2
    },
    {
-    "title": "roborick/hermes-vault-memory",
-    "what": "Vergleichsmessung verschiedener Gedächtnis-Ansätze für den Hermes-Agenten, dazu ein Plugin, das Sitzungen als einfache Markdown-Dateien ablegt und per SQLite-Volltextsuche (FTS5/BM25) durchsuchbar macht. Passt zu Obsidian-Vaults.",
+    "title": "sunnyhuihui/jarvis",
+    "what": "Lokales Gedächtnis aus Markdown-Notizen mit Wissensgraph, das über MCP von Codex, Claude und weiteren Assistenten gemeinsam genutzt werden kann; Antworten lassen sich auf Notizen zurückverfolgen.",
+    "importance": 2
+   },
+   {
+    "title": "kasimlohar/engram",
+    "what": "Ein von Agenten gepflegter Wissensgraph aus Markdown in Git, mit deterministischer Validierung, Sicherheitsprüfungen und Hybrid-Suche.",
     "importance": 2
    }
   ]

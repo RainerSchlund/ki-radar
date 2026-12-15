@@ -145,6 +145,11 @@
 "first_seen": "2026-11-11",
 "status": "rejected"
 },
+"gh:2954-ly/shale": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "gh:2dust/v2rayn": {
 "date": "2026-12-11",
 "first_seen": "2026-10-04",
@@ -250,6 +255,11 @@
 "first_seen": "2026-10-04",
 "status": "rejected"
 },
+"gh:a7s-ai/a7s-builder": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:aa1143/namiagent": {
 "date": "2026-11-02",
 "first_seen": "2026-11-02",
@@ -273,6 +283,11 @@
 "gh:aardappel/goose": {
 "date": "2026-11-04",
 "first_seen": "2026-11-04",
+"status": "rejected"
+},
+"gh:aaronfeng753/waifu2x-extension-gui": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "gh:aasejacobsen56168/fastdown": {
@@ -655,6 +670,11 @@
 "first_seen": "2026-10-21",
 "status": "reported"
 },
+"gh:aiengineeringinsider/agentic-ai-lab": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:aientech/dossier": {
 "date": "2026-12-10",
 "first_seen": "2026-12-10",
@@ -761,7 +781,7 @@
 "status": "rejected"
 },
 "gh:aldinokemal/go-whatsapp-web-multidevice": {
-"date": "2026-11-16",
+"date": "2026-12-15",
 "first_seen": "2026-10-22",
 "status": "rejected"
 },
@@ -1295,6 +1315,11 @@
 "first_seen": "2026-12-12",
 "status": "rejected"
 },
+"gh:arjun988/blender-skills": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "gh:arjunkheni/autonomous-software-agency": {
 "date": "2026-12-04",
 "first_seen": "2026-12-04",
@@ -1636,7 +1661,7 @@
 "status": "rejected"
 },
 "gh:baidu/unlimited-ocr": {
-"date": "2026-10-24",
+"date": "2026-12-15",
 "first_seen": "2026-10-14",
 "status": "rejected"
 },
@@ -1860,6 +1885,16 @@
 "first_seen": "2026-11-02",
 "status": "rejected"
 },
+"gh:billyhub86/datadog-agent": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"gh:bimproxy/bimproxy-mcp": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:bincequ/roboharness": {
 "date": "2026-10-10",
 "first_seen": "2026-10-10",
@@ -2036,7 +2071,7 @@
 "status": "reported"
 },
 "gh:bookorbit/bookorbit": {
-"date": "2026-12-08",
+"date": "2026-12-15",
 "first_seen": "2026-12-08",
 "status": "rejected"
 },
@@ -2201,7 +2236,7 @@
 "status": "rejected"
 },
 "gh:builtbybel/fluentcleaner": {
-"date": "2026-12-03",
+"date": "2026-12-15",
 "first_seen": "2026-10-16",
 "status": "rejected"
 },
@@ -2218,6 +2253,11 @@
 "gh:burntsushi/ripgrep": {
 "date": "2026-12-09",
 "first_seen": "2026-11-08",
+"status": "rejected"
+},
+"gh:busson/agent_harness_2027": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "gh:bytebase/bytebase": {
@@ -2435,6 +2475,11 @@
 "first_seen": "2026-11-07",
 "status": "rejected"
 },
+"gh:chad-loder/tx-rs": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "gh:chaitin/monkeycode": {
 "date": "2026-11-08",
 "first_seen": "2026-11-08",
@@ -2591,7 +2636,7 @@
 "status": "reported"
 },
 "gh:chthollyphile/folia-major": {
-"date": "2026-10-30",
+"date": "2026-12-15",
 "first_seen": "2026-10-06",
 "status": "rejected"
 },
@@ -2900,6 +2945,11 @@
 "first_seen": "2026-10-05",
 "status": "rejected"
 },
+"gh:corpdock-ai/corpdock": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:cosmosomo/webai2pc": {
 "date": "2026-12-02",
 "first_seen": "2026-12-02",
@@ -3015,10 +3065,20 @@
 "first_seen": "2026-10-20",
 "status": "reported"
 },
+"gh:cube-js/cube": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:cubelink-oss/voltdir": {
 "date": "2026-11-03",
 "first_seen": "2026-11-03",
 "status": "rejected"
+},
+"gh:current/matter": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
 },
 "gh:cursor/plugins": {
 "date": "2026-10-16",
@@ -3711,12 +3771,12 @@
 "status": "rejected"
 },
 "gh:dotnet/roslyn": {
-"date": "2026-12-05",
+"date": "2026-12-15",
 "first_seen": "2026-10-25",
 "status": "rejected"
 },
 "gh:dotnet/runtime": {
-"date": "2026-12-06",
+"date": "2026-12-15",
 "first_seen": "2026-10-04",
 "status": "rejected"
 },
@@ -4620,6 +4680,11 @@
 "first_seen": "2026-11-11",
 "status": "rejected"
 },
+"gh:file-new-project/eartrumpet": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:files-community/files": {
 "date": "2026-12-09",
 "first_seen": "2026-10-12",
@@ -4818,6 +4883,11 @@
 "gh:fqscfqj/y2a-auto": {
 "date": "2026-11-16",
 "first_seen": "2026-11-16",
+"status": "rejected"
+},
+"gh:franciscobsalgueiro/en-croissant": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "gh:francosae/maneki-vfx": {
@@ -5065,6 +5135,11 @@
 "first_seen": "2026-10-25",
 "status": "reported"
 },
+"gh:genymobile/scrcpy": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:geo-tp/esp32-bit-pirate": {
 "date": "2026-10-28",
 "first_seen": "2026-10-15",
@@ -5076,7 +5151,7 @@
 "status": "rejected"
 },
 "gh:georgexie2333/usque-app": {
-"date": "2026-12-08",
+"date": "2026-12-15",
 "first_seen": "2026-12-08",
 "status": "rejected"
 },
@@ -5311,7 +5386,7 @@
 "status": "rejected"
 },
 "gh:go-gitea/gitea": {
-"date": "2026-11-07",
+"date": "2026-12-15",
 "first_seen": "2026-10-07",
 "status": "rejected"
 },
@@ -5496,7 +5571,7 @@
 "status": "rejected"
 },
 "gh:google/or-tools": {
-"date": "2026-10-30",
+"date": "2026-12-15",
 "first_seen": "2026-10-30",
 "status": "rejected"
 },
@@ -5571,7 +5646,7 @@
 "status": "rejected"
 },
 "gh:gotify/server": {
-"date": "2026-12-07",
+"date": "2026-12-15",
 "first_seen": "2026-12-07",
 "status": "rejected"
 },
@@ -6000,6 +6075,11 @@
 "first_seen": "2026-10-24",
 "status": "reported"
 },
+"gh:heuv-technologies/graviola-skills": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:hevnsnt/cvengine": {
 "date": "2026-10-26",
 "first_seen": "2026-10-26",
@@ -6186,7 +6266,7 @@
 "status": "rejected"
 },
 "gh:hrydgard/ppsspp": {
-"date": "2026-12-08",
+"date": "2026-12-15",
 "first_seen": "2026-10-06",
 "status": "rejected"
 },
@@ -6276,7 +6356,7 @@
 "status": "rejected"
 },
 "gh:huskerminion/techo5": {
-"date": "2026-11-16",
+"date": "2026-12-15",
 "first_seen": "2026-11-16",
 "status": "rejected"
 },
@@ -6446,7 +6526,7 @@
 "status": "reported"
 },
 "gh:immich-app/immich": {
-"date": "2026-11-04",
+"date": "2026-12-15",
 "first_seen": "2026-10-11",
 "status": "rejected"
 },
@@ -6539,6 +6619,11 @@
 "date": "2026-12-14",
 "first_seen": "2026-12-14",
 "status": "rejected"
+},
+"gh:intelfy-co/rbx-headless": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
 },
 "gh:intelfy-co/virality-skills": {
 "date": "2026-12-14",
@@ -6745,6 +6830,11 @@
 "first_seen": "2026-10-04",
 "status": "rejected"
 },
+"gh:jakeschincariol/youtube-agent-skill": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:jakobkhansen/silksongandroid": {
 "date": "2026-12-14",
 "first_seen": "2026-12-14",
@@ -6863,6 +6953,11 @@
 "gh:jazzenchen/agent-hud-open": {
 "date": "2026-10-28",
 "first_seen": "2026-10-28",
+"status": "reported"
+},
+"gh:jazzulu/agent-offload": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "reported"
 },
 "gh:jbiaojerry/ebook-treasure-chest": {
@@ -7216,7 +7311,7 @@
 "status": "rejected"
 },
 "gh:justcallmekoko/esp32marauder": {
-"date": "2026-11-10",
+"date": "2026-12-15",
 "first_seen": "2026-10-08",
 "status": "rejected"
 },
@@ -7301,7 +7396,7 @@
 "status": "rejected"
 },
 "gh:k2-fsa/omnivoice": {
-"date": "2026-10-19",
+"date": "2026-12-15",
 "first_seen": "2026-10-19",
 "status": "rejected"
 },
@@ -7398,6 +7493,11 @@
 "gh:karpathy/nanochat": {
 "date": "2026-11-03",
 "first_seen": "2026-11-03",
+"status": "reported"
+},
+"gh:kasimlohar/engram": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "reported"
 },
 "gh:kasonye/browser-pilot": {
@@ -7606,7 +7706,7 @@
 "status": "rejected"
 },
 "gh:koala73/worldmonitor": {
-"date": "2026-12-08",
+"date": "2026-12-15",
 "first_seen": "2026-10-09",
 "status": "rejected"
 },
@@ -7660,6 +7760,11 @@
 "first_seen": "2026-11-10",
 "status": "rejected"
 },
+"gh:koush/scrypted": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:krahets/hello-algo": {
 "date": "2026-11-12",
 "first_seen": "2026-11-12",
@@ -7694,6 +7799,11 @@
 "date": "2026-11-09",
 "first_seen": "2026-11-09",
 "status": "reported"
+},
+"gh:kubeflow/pipelines": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
 },
 "gh:kubeflow/trainer": {
 "date": "2026-12-07",
@@ -8215,6 +8325,11 @@
 "first_seen": "2026-10-28",
 "status": "rejected"
 },
+"gh:liuhongran626/f2ax": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:liujiaqi2024/free-claudeopus-5.5": {
 "date": "2026-11-10",
 "first_seen": "2026-11-10",
@@ -8701,9 +8816,9 @@
 "status": "reported"
 },
 "gh:marker-inc-korea/autorag": {
-"date": "2026-11-08",
+"date": "2026-12-15",
 "first_seen": "2026-11-08",
-"status": "rejected"
+"status": "reported"
 },
 "gh:marketzy/codex-cli-repo-workbench": {
 "date": "2026-11-21",
@@ -9150,6 +9265,11 @@
 "first_seen": "2026-10-04",
 "status": "rejected"
 },
+"gh:microsoft/tokeneconomizer": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "gh:microsoft/trellis.2": {
 "date": "2026-10-11",
 "first_seen": "2026-10-11",
@@ -9235,6 +9355,11 @@
 "first_seen": "2026-10-04",
 "status": "rejected"
 },
+"gh:mikaozhao-dot/hardfence": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "gh:mikefarah/yq": {
 "date": "2026-12-09",
 "first_seen": "2026-11-08",
@@ -9264,6 +9389,11 @@
 "date": "2026-10-30",
 "first_seen": "2026-10-30",
 "status": "reported"
+},
+"gh:millida/launcher": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
 },
 "gh:milvus-io/milvus": {
 "date": "2026-12-10",
@@ -9650,6 +9780,11 @@
 "first_seen": "2026-10-05",
 "status": "rejected"
 },
+"gh:mrjackspade/supermetroiddecomp": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:mrlong0129/yominpost": {
 "date": "2026-10-12",
 "first_seen": "2026-10-12",
@@ -9770,6 +9905,11 @@
 "first_seen": "2026-10-04",
 "status": "rejected"
 },
+"gh:mw00/project-maya": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "gh:mzainulabideendev/universal-ai-prompt-engineer": {
 "date": "2026-11-20",
 "first_seen": "2026-11-20",
@@ -9886,7 +10026,7 @@
 "status": "rejected"
 },
 "gh:nautechsystems/nautilus_trader": {
-"date": "2026-10-23",
+"date": "2026-12-15",
 "first_seen": "2026-10-13",
 "status": "rejected"
 },
@@ -9999,6 +10139,11 @@
 "date": "2026-11-16",
 "first_seen": "2026-11-16",
 "status": "reported"
+},
+"gh:nexmoe/vidbee": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
 },
 "gh:next-token-tv/next-token-skill": {
 "date": "2026-11-19",
@@ -10225,6 +10370,11 @@
 "first_seen": "2026-11-07",
 "status": "rejected"
 },
+"gh:nuoran/gamescrcpy": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:nushell/nushell": {
 "date": "2026-11-07",
 "first_seen": "2026-11-07",
@@ -10338,6 +10488,11 @@
 "gh:nyllon-software/signudoc": {
 "date": "2026-11-28",
 "first_seen": "2026-11-28",
+"status": "rejected"
+},
+"gh:nyosegawa/speech.cpp": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "gh:nyxera0x/blueprint": {
@@ -10569,6 +10724,11 @@
 "date": "2026-10-09",
 "first_seen": "2026-10-09",
 "status": "reported"
+},
+"gh:openai/openai-cookbook": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
 },
 "gh:openai/skills": {
 "date": "2026-12-14",
@@ -11095,6 +11255,11 @@
 "first_seen": "2026-11-03",
 "status": "reported"
 },
+"gh:phantom-con-artist/unparalleled-motion-design": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:phforner0/xendroid-plus": {
 "date": "2026-12-09",
 "first_seen": "2026-12-09",
@@ -11405,6 +11570,11 @@
 "first_seen": "2026-10-25",
 "status": "rejected"
 },
+"gh:prometheus/alertmanager": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:prometheus/client_golang": {
 "date": "2026-10-07",
 "first_seen": "2026-10-07",
@@ -11576,7 +11746,7 @@
 "status": "rejected"
 },
 "gh:quantconnect/lean": {
-"date": "2026-11-14",
+"date": "2026-12-15",
 "first_seen": "2026-10-04",
 "status": "rejected"
 },
@@ -11641,7 +11811,7 @@
 "status": "rejected"
 },
 "gh:radarr/radarr": {
-"date": "2026-11-16",
+"date": "2026-12-15",
 "first_seen": "2026-10-07",
 "status": "rejected"
 },
@@ -11931,7 +12101,7 @@
 "status": "rejected"
 },
 "gh:restic/restic": {
-"date": "2026-12-07",
+"date": "2026-12-15",
 "first_seen": "2026-11-15",
 "status": "rejected"
 },
@@ -12153,6 +12323,11 @@
 "gh:roversx/thinkterm": {
 "date": "2026-10-08",
 "first_seen": "2026-10-08",
+"status": "rejected"
+},
+"gh:rpcs3/rpcs3": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "gh:rtk-ai/rtk": {
@@ -12750,6 +12925,11 @@
 "first_seen": "2026-10-30",
 "status": "reported"
 },
+"gh:shell-media478/steinberg-groove-agent-6": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:sherlock-project/sherlock": {
 "date": "2026-11-07",
 "first_seen": "2026-11-07",
@@ -12891,7 +13071,7 @@
 "status": "rejected"
 },
 "gh:simulot/immich-go": {
-"date": "2026-10-20",
+"date": "2026-12-15",
 "first_seen": "2026-10-20",
 "status": "rejected"
 },
@@ -13200,6 +13380,11 @@
 "first_seen": "2026-10-14",
 "status": "rejected"
 },
+"gh:sqlc-dev/sqlc": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:sqlfluff/sqlfluff": {
 "date": "2026-10-04",
 "first_seen": "2026-10-04",
@@ -13410,8 +13595,13 @@
 "first_seen": "2026-12-04",
 "status": "rejected"
 },
+"gh:sunnyhuihui/jarvis": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "gh:sunshinestream/sunshine": {
-"date": "2026-11-16",
+"date": "2026-12-15",
 "first_seen": "2026-11-16",
 "status": "rejected"
 },
@@ -13680,6 +13870,11 @@
 "first_seen": "2026-10-04",
 "status": "rejected"
 },
+"gh:telegrammessenger/unigram": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:tembo/voxl": {
 "date": "2026-11-06",
 "first_seen": "2026-11-06",
@@ -13914,6 +14109,11 @@
 "date": "2026-10-05",
 "first_seen": "2026-10-05",
 "status": "reported"
+},
+"gh:tinyhumansai/problems-of-life": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
 },
 "gh:tiobeharxi1987/blender-ai-copilot-flow": {
 "date": "2026-11-13",
@@ -14970,6 +15170,11 @@
 "first_seen": "2026-10-28",
 "status": "rejected"
 },
+"gh:walidboulanouar/freefall": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "gh:walletwasabi/walletwasabi": {
 "date": "2026-11-18",
 "first_seen": "2026-11-18",
@@ -15280,6 +15485,11 @@
 "first_seen": "2026-10-25",
 "status": "rejected"
 },
+"gh:workaipvlinh-byte/qwen4-35b-a3b-desktop-ui": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:wousp112/justin-sun-alan-shao-ai-notes": {
 "date": "2026-10-10",
 "first_seen": "2026-10-10",
@@ -15349,6 +15559,11 @@
 "date": "2026-11-29",
 "first_seen": "2026-11-29",
 "status": "reported"
+},
+"gh:x64dbg/x64dbg": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
 },
 "gh:xai-org/x-algorithm": {
 "date": "2026-12-06",
@@ -15750,6 +15965,11 @@
 "first_seen": "2026-10-09",
 "status": "rejected"
 },
+"gh:yyexee/ai-stock-screener": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "gh:yynxxxxx/codex-x": {
 "date": "2026-11-16",
 "first_seen": "2026-11-16",
@@ -15779,6 +15999,11 @@
 "date": "2026-10-23",
 "first_seen": "2026-10-08",
 "status": "rejected"
+},
+"gh:zach0028/oxil": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
 },
 "gh:zacharyinserra/deskhub": {
 "date": "2026-11-23",
@@ -15843,6 +16068,11 @@
 "gh:zed-industries/zed": {
 "date": "2026-11-07",
 "first_seen": "2026-10-18",
+"status": "rejected"
+},
+"gh:zeeekh35k/ai-trading-agent": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "gh:zeldaret/botw": {
@@ -16400,6 +16630,11 @@
 "first_seen": "2026-10-17",
 "status": "rejected"
 },
+"nw:80.lv/articles/blender-studio-opens-up-its-experimental-grease-pencil-workflows": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:80.lv/articles/blender-tool-for-boolean-style-cuts-with-clean-quad-topology": {
 "date": "2026-10-09",
 "first_seen": "2026-10-09",
@@ -16560,6 +16795,11 @@
 "first_seen": "2026-11-13",
 "status": "rejected"
 },
+"nw:80.lv/articles/cintra-welcomes-lady-gaga-as-aurelia-vanderhoff-in-the-witcher-4": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:80.lv/articles/clair-obscur-s-writer-is-planning-to-start-a-narrative-investment-fund": {
 "date": "2026-11-20",
 "first_seen": "2026-11-20",
@@ -16588,6 +16828,11 @@
 "nw:80.lv/articles/complete-3d-hair-grooming-simulation-add-on-for-blender": {
 "date": "2026-11-04",
 "first_seen": "2026-11-04",
+"status": "rejected"
+},
+"nw:80.lv/articles/consistency-beats-the-big-splash-7-years-of-charity-fundraising-in-games": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:80.lv/articles/convince-your-mom-that-you-really-are-her-daughter-in-this-psychological-horror": {
@@ -16828,6 +17073,11 @@
 "nw:80.lv/articles/explore-a-decaying-megastructure-photograph-strange-plants-in-this-free-surreal-game": {
 "date": "2026-11-03",
 "first_seen": "2026-11-03",
+"status": "rejected"
+},
+"nw:80.lv/articles/explore-post-apocalyptic-america-in-this-soulslike-fps-from-half-life-2-s-art-director": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:80.lv/articles/explore-this-tactile-ui-powered-by-real-time-webgl-shader": {
@@ -17108,6 +17358,11 @@
 "nw:80.lv/articles/hidden-design-decisions-behind-believable-open-world-cities": {
 "date": "2026-10-17",
 "first_seen": "2026-10-17",
+"status": "rejected"
+},
+"nw:80.lv/articles/hollow-knight-silksong-tops-250k-steam-players-after-sea-of-sorrow-launches": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:80.lv/articles/horror-game-from-netflix-until-dawn-s-developers-based-on-the-conjuring-is-coming-soon": {
@@ -17465,6 +17720,11 @@
 "first_seen": "2026-10-08",
 "status": "rejected"
 },
+"nw:80.lv/articles/mcdonald-s-japan-turns-its-iconic-fryer-jingle-into-massive-music-collaboration": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:80.lv/articles/merging-space-colonization-solver-with-pyro-simulation-to-create-looping-smoke-bursts": {
 "date": "2026-10-06",
 "first_seen": "2026-10-06",
@@ -17628,6 +17888,11 @@
 "nw:80.lv/articles/pancake-looking-manta-ray-with-satisfying-jiggle-physics-in-blender": {
 "date": "2026-11-03",
 "first_seen": "2026-11-03",
+"status": "rejected"
+},
+"nw:80.lv/articles/path-of-exile-2-tops-680-000-steam-players-after-going-free-to-play": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:80.lv/articles/petition-asking-canada-to-save-bioware-gets-enough-signatures-for-parliament": {
@@ -18340,6 +18605,11 @@
 "first_seen": "2026-10-06",
 "status": "rejected"
 },
+"nw:80.lv/articles/this-weird-god-game-lets-you-play-as-giant-hand": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:80.lv/articles/this-wip-mod-adds-path-tracing-to-fallout-new-vegas": {
 "date": "2026-10-21",
 "first_seen": "2026-10-21",
@@ -18465,6 +18735,11 @@
 "first_seen": "2026-12-01",
 "status": "rejected"
 },
+"nw:80.lv/articles/use-your-camera-to-reveal-hidden-secrets-in-this-visage-like-psychological-horror": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:80.lv/articles/valor-mortis-a-soulslike-arpg-from-ghostrunner-s-creators-is-out": {
 "date": "2026-10-15",
 "first_seen": "2026-10-15",
@@ -18578,6 +18853,11 @@
 "nw:80.lv/articles/zelda-producer-explains-what-led-to-ocarina-of-time-switch-2-remake": {
 "date": "2026-11-04",
 "first_seen": "2026-11-04",
+"status": "rejected"
+},
+"nw:80.lv/articles/zibragds-1-0-tackles-the-handoff-between-houdini-and-unreal-engine": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:80.lv/articles/ziva-vfx-inspired-physics-based-muscle-simulation-tool-for-3ds-max-maya-blender-houdini": {
@@ -19060,6 +19340,11 @@
 "first_seen": "2026-12-05",
 "status": "rejected"
 },
+"nw:arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:arstechnica.com/apple/2026/10/apple-releases-ios-and-macos-27-2-with-new-siri-ai-features-new-music-logo": {
 "date": "2026-10-27",
 "first_seen": "2026-10-27",
@@ -19478,6 +19763,11 @@
 "nw:arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips": {
 "date": "2026-11-17",
 "first_seen": "2026-11-17",
+"status": "rejected"
+},
+"nw:arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing": {
@@ -20065,6 +20355,11 @@
 "first_seen": "2026-11-20",
 "status": "rejected"
 },
+"nw:aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:aws.amazon.com/blogs/machine-learning/from-prototype-to-production-engineering-agents-with-agent-dlc": {
 "date": "2026-11-13",
 "first_seen": "2026-11-13",
@@ -20640,6 +20935,11 @@
 "first_seen": "2026-11-18",
 "status": "rejected"
 },
+"nw:aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:aws.amazon.com/blogs/machine-learning/responsible-ai-for-agentic-ai-a-phased-roadmap-for-platform-and-application-teams": {
 "date": "2026-11-18",
 "first_seen": "2026-11-18",
@@ -21165,6 +21465,16 @@
 "first_seen": "2026-12-14",
 "status": "reported"
 },
+"nw:blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
+"nw:blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:blog.github.com/news-insights/company-news/github-availability-report-november-2026": {
 "date": "2026-12-10",
 "first_seen": "2026-12-10",
@@ -21595,6 +21905,11 @@
 "first_seen": "2026-10-10",
 "status": "rejected"
 },
+"nw:bugsingrass.substack.com/p/some-things-i-noticed-taing": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:burrittcenter.com/insights/ergo-on-a-16gb-laptop": {
 "date": "2026-12-14",
 "first_seen": "2026-12-14",
@@ -21848,6 +22163,11 @@
 "nw:code.visualstudio.com/updates/v1_150": {
 "date": "2026-12-09",
 "first_seen": "2026-12-09",
+"status": "rejected"
+},
+"nw:code.visualstudio.com/updates/v1_151": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:codeberg.org/ziglang/zig/pulls/37793": {
@@ -22635,6 +22955,11 @@
 "first_seen": "2026-12-05",
 "status": "rejected"
 },
+"nw:gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox": {
 "date": "2026-12-02",
 "first_seen": "2026-12-02",
@@ -22793,6 +23118,11 @@
 "nw:gamedeveloper.com/console/new-xbox-codenamed-helix-gets-a-few-new-details": {
 "date": "2026-11-17",
 "first_seen": "2026-11-17",
+"status": "rejected"
+},
+"nw:gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:gamedeveloper.com/console/playstation-5-ships-100-million-consoles": {
@@ -23150,6 +23480,11 @@
 "first_seen": "2026-11-05",
 "status": "rejected"
 },
+"nw:gamesindustry.biz/ai-powered-game-engine-immens-announces-initial-investment-and-shows-first-trailer": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "nw:gamesindustry.biz/amds-fsr-41-upscaling-is-coming-to-xbox-series-xs": {
 "date": "2026-10-22",
 "first_seen": "2026-10-22",
@@ -23355,6 +23690,11 @@
 "first_seen": "2026-11-17",
 "status": "rejected"
 },
+"nw:gamesindustry.biz/coin-master-developer-moon-active-reportedly-cutting-200-jobs-despite-record-revenue-year": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate": {
 "date": "2026-12-03",
 "first_seen": "2026-12-03",
@@ -23450,9 +23790,19 @@
 "first_seen": "2026-10-15",
 "status": "rejected"
 },
+"nw:gamesindustry.biz/esports-team-fnatic-faces-administration-following-declining-revenue-and-increased-borrowing": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:gamesindustry.biz/eu-opens-consultation-on-digital-fairness-act": {
 "date": "2026-11-24",
 "first_seen": "2026-11-24",
+"status": "rejected"
+},
+"nw:gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:gamesindustry.biz/eve-online-maker-fenris-creations-is-adding-a-rendering-technique-to-its-open-source-carbon-engine-that-promises-more-accurate-shading-and-greater-depth": {
@@ -24010,6 +24360,11 @@
 "first_seen": "2026-10-20",
 "status": "rejected"
 },
+"nw:gamesindustry.biz/new-games-showcase-discovery-games-week-to-take-place-in-february-2027": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:gamesindustry.biz/newzoo-gta-6-pre-orders-are-archetypal-console-players-but-overwhelmingly-male-game-will-grow-the-market-rather-than-simply-redistribute-it": {
 "date": "2026-11-18",
 "first_seen": "2026-11-18",
@@ -24038,6 +24393,11 @@
 "nw:gamesindustry.biz/nintendo-h1-operating-profit-rises-491-supported-by-new-titles-including-splatoon-raiders": {
 "date": "2026-11-06",
 "first_seen": "2026-11-06",
+"status": "rejected"
+},
+"nw:gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:gamesindustry.biz/nintendo-veteran-shigeru-miyamoto-to-receive-japans-order-of-culture-award": {
@@ -24685,6 +25045,11 @@
 "first_seen": "2026-12-11",
 "status": "rejected"
 },
+"nw:gamesindustry.biz/what-lessons-should-the-games-industry-take-from-gta-6-year-in-review": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:gamesindustry.biz/what-the-digital-fairness-act-means-for-the-games-industry": {
 "date": "2026-11-12",
 "first_seen": "2026-11-12",
@@ -24763,6 +25128,11 @@
 "nw:gamesindustry.biz/youd-be-nuts-to-take-on-all-of-that-in-the-first-project-and-yet-here-we-are-how-playground-is-finally-making-good-on-an-all-new-fable": {
 "date": "2026-11-26",
 "first_seen": "2026-11-26",
+"status": "rejected"
+},
+"nw:gemini.google/overview/agent": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:generativehistory.substack.com/p/gpt-62-astra-solves-a-historical": {
@@ -25715,6 +26085,11 @@
 "first_seen": "2026-11-11",
 "status": "reported"
 },
+"nw:github.com/gradiated/grad": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "nw:github.com/gulivan/worker755": {
 "date": "2026-11-23",
 "first_seen": "2026-11-23",
@@ -25753,6 +26128,11 @@
 "nw:github.com/largemodgames/spotatui": {
 "date": "2026-10-15",
 "first_seen": "2026-10-15",
+"status": "rejected"
+},
+"nw:github.com/longbridge/gpui-kit/releases/tag/v1.0.0": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:github.com/lsernau/grh-lean": {
@@ -26985,6 +27365,11 @@
 "first_seen": "2026-10-26",
 "status": "rejected"
 },
+"nw:golem.de/news/anzeige-bestseller-dashcam-fuers-auto-mit-4k-hdr-gps-zum-tiefpreis-bei-amazon-2612-216340.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/anzeige-bestseller-fussmassagegeraet-mit-waerme-am-fruehen-black-friday-fuer-85-euro-2611-215309.html": {
 "date": "2026-11-18",
 "first_seen": "2026-11-18",
@@ -27485,6 +27870,11 @@
 "first_seen": "2026-11-15",
 "status": "rejected"
 },
+"nw:golem.de/news/anzeige-galaxy-watch9-mit-snapdragon-chip-zum-neuen-amazon-bestpreis-2612-216344.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/anzeige-gaming-headset-hyperx-cloud-iii-s-reduziert-bei-amazon-2611-215312.html": {
 "date": "2026-11-18",
 "first_seen": "2026-11-18",
@@ -27835,6 +28225,11 @@
 "first_seen": "2026-10-07",
 "status": "rejected"
 },
+"nw:golem.de/news/anzeige-kopfhoerer-mit-live-uebersetzung-fuer-37-99-euro-bei-amazon-2612-216367.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/anzeige-kopfhoerer-soundcore-liberty-5-mit-dolby-audio-reduziert-bei-amazon-2611-215091.html": {
 "date": "2026-11-12",
 "first_seen": "2026-11-12",
@@ -28123,6 +28518,11 @@
 "nw:golem.de/news/anzeige-mit-dem-gigacube-immer-online-bei-vodafone-jetzt-bereits-ab-1-euro-sichern-2612-215980.html": {
 "date": "2026-12-04",
 "first_seen": "2026-12-04",
+"status": "rejected"
+},
+"nw:golem.de/news/anzeige-mit-ethical-hacking-die-eigene-it-auf-schwachstellen-pruefen-2612-216347.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/anzeige-mit-ki-bestehende-software-ohne-programmierung-nachbauen-2612-216253.html": {
@@ -28443,6 +28843,11 @@
 "nw:golem.de/news/anzeige-robuste-taschenlampe-von-shadowhawk-fuer-nur-17-96-euro-bei-amazon-2611-214994.html": {
 "date": "2026-11-10",
 "first_seen": "2026-11-10",
+"status": "rejected"
+},
+"nw:golem.de/news/anzeige-rockbros-fahrrad-multitool-mit-16-funktionen-fuer-unter-neun-euro-bei-amazon-2612-216361.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/anzeige-ryzen-5-mini-pc-mit-24-gbyte-ddr5-ram-fuer-gut-500-euro-mit-exklusivem-rabatt-2611-215326.html": {
@@ -28845,6 +29250,11 @@
 "first_seen": "2026-10-10",
 "status": "rejected"
 },
+"nw:golem.de/news/anzeige-tuerschloss-nuki-smart-lock-go-mit-keypad-reduziert-bei-amazon-2612-216352.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/anzeige-tv-hintergrundbeleuchtung-mit-kamera-zum-tiefpreis-bei-amazon-2611-215253.html": {
 "date": "2026-11-17",
 "first_seen": "2026-11-17",
@@ -28883,6 +29293,11 @@
 "nw:golem.de/news/anzeige-usb4-ssd-mit-bis-zu-3-800-mbyte-s-sandisk-extreme-pro-so-guenstig-wie-seit-september-nicht-2611-214953.html": {
 "date": "2026-11-07",
 "first_seen": "2026-11-07",
+"status": "rejected"
+},
+"nw:golem.de/news/anzeige-verschiedene-beliebte-philips-hue-lampen-bei-amazon-im-angebot-2612-216345.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/anzeige-vertikale-heissluftfritteuse-von-ninja-fuer-unter-80-euro-bei-back-market-2610-214385.html": {
@@ -29070,6 +29485,11 @@
 "first_seen": "2026-10-05",
 "status": "rejected"
 },
+"nw:golem.de/news/aok-statistik-junge-maenner-haben-sich-zum-gta-6-launch-31-prozent-mehr-krank-gemeldet-2612-216339.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/app-entwicklung-mit-react-native-vom-design-zur-app-was-generierter-code-wirklich-taugt-2612-215823.html": {
 "date": "2026-12-02",
 "first_seen": "2026-12-02",
@@ -29235,6 +29655,11 @@
 "first_seen": "2026-11-28",
 "status": "rejected"
 },
+"nw:golem.de/news/aus-firmware-ki-agent-extrahiert-ein-dutzend-hdcp-schluessel-2612-216334.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/aus-fuer-koelner-werk-ford-beendet-autoproduktion-in-deutschland-2612-215856.html": {
 "date": "2026-12-02",
 "first_seen": "2026-12-02",
@@ -29358,6 +29783,11 @@
 "nw:golem.de/news/batteriebetrieben-autonome-gueterwaggons-sollen-lkw-ersetzen-2610-214011.html": {
 "date": "2026-10-13",
 "first_seen": "2026-10-13",
+"status": "rejected"
+},
+"nw:golem.de/news/batterieherstellung-europaeische-zellproduktion-macht-noch-nicht-souveraen-2612-216348.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/batterien-mit-dem-falschen-heimspeicher-kann-es-teuer-werden-2611-215709.html": {
@@ -29855,6 +30285,11 @@
 "first_seen": "2026-11-10",
 "status": "reported"
 },
+"nw:golem.de/news/cyberangriff-identitaeten-von-spielern-von-eve-online-offengelegt-2612-216351.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/cyberangriff-tschechien-nimmt-behoerdensysteme-vom-netz-2612-216319.html": {
 "date": "2026-12-14",
 "first_seen": "2026-12-14",
@@ -30123,6 +30558,11 @@
 "nw:golem.de/news/dunkelflaute-preissprung-bei-strom-erwartet-2612-215965.html": {
 "date": "2026-12-04",
 "first_seen": "2026-12-04",
+"status": "rejected"
+},
+"nw:golem.de/news/duo-gram-app-erzeugt-schwebende-bilder-auf-iphone-duo-2612-216353.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/e-auto-verkaeufe-ruecklaeufig-starke-einbrueche-von-vw-auf-wichtigen-maerkten-2610-213999.html": {
@@ -30420,6 +30860,11 @@
 "first_seen": "2026-10-15",
 "status": "rejected"
 },
+"nw:golem.de/news/europaparlament-countdown-zum-verbrenner-aus-und-made-in-europe-2612-216365.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/eve-energy-rennakku-vom-bmw-zulieferer-soll-in-36-sekunden-voll-sein-2612-216197.html": {
 "date": "2026-12-10",
 "first_seen": "2026-12-10",
@@ -30503,6 +30948,11 @@
 "nw:golem.de/news/fehlzuendungen-fuer-e-autos-mercedes-patentiert-flammendes-auspuffrohr-mit-nebelmaschine-2612-216056.html": {
 "date": "2026-12-07",
 "first_seen": "2026-12-07",
+"status": "rejected"
+},
+"nw:golem.de/news/fenris-creations-datendiebstahl-gefaehrdet-geheimoperationen-in-eve-online-2612-216360.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/fernzugriff-auf-tueren-und-motoren-forscher-demonstrieren-folgenschwere-auto-hacks-2611-214981.html": {
@@ -30625,6 +31075,11 @@
 "first_seen": "2026-11-16",
 "status": "rejected"
 },
+"nw:golem.de/news/fuenf-jahre-energy-sharing-wie-das-stromteilen-in-oesterreich-zum-massenphaenomen-wird-2612-216330.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/fuenf-jahre-windows-11-auf-dem-besten-weg-zum-meistgehassten-windows-2610-213660.html": {
 "date": "2026-10-05",
 "first_seen": "2026-10-05",
@@ -30723,6 +31178,11 @@
 "nw:golem.de/news/gartner-widerspricht-ki-blase-ki-ausbau-ist-womoeglich-noch-zu-klein-2611-215377.html": {
 "date": "2026-11-19",
 "first_seen": "2026-11-19",
+"status": "rejected"
+},
+"nw:golem.de/news/gasversorgung-gasspeicher-bei-45-prozent-engpass-zum-ende-des-winters-moeglich-2612-216358.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/gebrauchte-hardware-ki-workstation-des-armen-mannes-schlaegt-framework-desktop-2611-215421.html": {
@@ -31060,6 +31520,11 @@
 "first_seen": "2026-11-11",
 "status": "rejected"
 },
+"nw:golem.de/news/hohe-speicherpreise-corsair-verschickt-ddr5-ram-statt-rgb-attrappen-2612-216363.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/home-assistant-open-source-trifft-smart-home-2610-214456.html": {
 "date": "2026-10-25",
 "first_seen": "2026-10-25",
@@ -31320,6 +31785,11 @@
 "first_seen": "2026-11-05",
 "status": "rejected"
 },
+"nw:golem.de/news/kde-linux-und-gnome-os-desktop-projekte-werden-zur-ubuntu-konkurrenz-2612-216335.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/kein-entgeltverbot-bundeskartellamt-will-paypal-zahlungen-kostenpflichtig-machen-2611-215151.html": {
 "date": "2026-11-13",
 "first_seen": "2026-11-13",
@@ -31385,6 +31855,11 @@
 "first_seen": "2026-10-05",
 "status": "rejected"
 },
+"nw:golem.de/news/ki-agenten-warum-lob-bei-ki-bessere-ergebnisse-bringen-kann-2612-216354.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/ki-agenten-wie-tokenisierung-das-finanzsystem-gefaehrdet-2611-215282.html": {
 "date": "2026-11-18",
 "first_seen": "2026-11-18",
@@ -31448,6 +31923,11 @@
 "nw:golem.de/news/ki-die-intelligenzexplosion-muss-eingedaemmt-werden-2612-216026.html": {
 "date": "2026-12-05",
 "first_seen": "2026-12-05",
+"status": "rejected"
+},
+"nw:golem.de/news/ki-energie-us-armee-verpachtet-flaechen-fuer-kraftwerke-und-rechenzentren-2612-216342.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/ki-fuer-ermittlungsbehoerden-software-soll-wohnungen-und-haeuser-ueber-innenraumfotos-orten-2610-214067.html": {
@@ -31538,6 +32018,11 @@
 "nw:golem.de/news/ki-taskforce-der-regierung-die-rosarote-vision-einer-deutschen-ki-nation-2611-214804.html": {
 "date": "2026-11-04",
 "first_seen": "2026-11-04",
+"status": "rejected"
+},
+"nw:golem.de/news/ki-und-it-sicherheit-der-wahre-preis-der-juengsten-cyberpanik-2612-216366.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/ki-und-solar-china-plant-neue-exportkontrollen-fuer-schluesseltechnologien-2610-214223.html": {
@@ -31798,6 +32283,11 @@
 "nw:golem.de/news/landgericht-cottbus-ryanair-scheitert-mit-55-euro-gebuehr-am-check-in-schalter-2610-214211.html": {
 "date": "2026-10-18",
 "first_seen": "2026-10-18",
+"status": "rejected"
+},
+"nw:golem.de/news/langsame-genehmigungen-rechenzentrumsbau-in-deutschland-dauert-fast-fuenf-jahre-2612-216357.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/laptops-mit-nvidia-chip-nvidia-rtx-spark-laeuft-unter-linux-sehr-mies-2611-214887.html": {
@@ -32870,6 +33360,11 @@
 "first_seen": "2026-11-10",
 "status": "rejected"
 },
+"nw:golem.de/news/premiere-auf-der-ces-bmw-m3-bringt-bis-zu-625-kw-motorleistung-2612-216362.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/private-unfallversicherung-wann-eine-unfallversicherung-fuer-itler-sinnvoll-sein-kann-2610-213937.html": {
 "date": "2026-10-11",
 "first_seen": "2026-10-11",
@@ -33210,6 +33705,11 @@
 "first_seen": "2026-11-27",
 "status": "rejected"
 },
+"nw:golem.de/news/rockstar-games-microsoft-sperrt-xbox-spieler-fuer-vulgaeren-erfolg-in-gta-6-2612-216338.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/rockstar-games-neuer-gta-6-leak-zeigt-25-minuten-gameplay-und-nackten-jason-2610-213892.html": {
 "date": "2026-10-09",
 "first_seen": "2026-10-09",
@@ -33233,6 +33733,11 @@
 "nw:golem.de/news/rollenspiel-gothic-3-kommt-mit-community-patch-auf-konsolen-2611-215640.html": {
 "date": "2026-11-26",
 "first_seen": "2026-11-26",
+"status": "rejected"
+},
+"nw:golem.de/news/rotes-rathaus-betroffen-hack-von-berliner-landes-it-groesser-als-bisher-bekannt-2612-216337.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/rtx-spark-n1x-warum-jetzt-auch-apple-nvidia-fuerchten-muss-2610-213870.html": {
@@ -33425,6 +33930,11 @@
 "first_seen": "2026-11-13",
 "status": "rejected"
 },
+"nw:golem.de/news/selbstgebaute-drohne-chinesischer-bastler-fliegt-mit-hoverboard-ueber-strassen-und-fluesse-2612-216350.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/selbsthosting-ohne-beeper-1-456-chats-fuenf-messenger-ein-raspberry-pi-2611-215180.html": {
 "date": "2026-11-14",
 "first_seen": "2026-11-14",
@@ -33563,6 +34073,11 @@
 "nw:golem.de/news/smartphones-und-computer-speicherkrise-mit-steigenden-preisen-soll-noch-zwei-jahre-anhalten-2612-216029.html": {
 "date": "2026-12-05",
 "first_seen": "2026-12-05",
+"status": "rejected"
+},
+"nw:golem.de/news/smartwatch-apple-will-die-apple-watch-grundlegend-veraendern-2612-216336.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/smartwatch-galaxy-watch-nutzer-berichtet-ueber-verbrennungen-2610-214390.html": {
@@ -33710,6 +34225,11 @@
 "first_seen": "2026-11-11",
 "status": "rejected"
 },
+"nw:golem.de/news/sponsoring-aston-martin-beendet-deal-mit-militaer-drohnenhersteller-2612-216359.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/sportuhr-garmin-platziert-solarzellen-zwischen-amoled-pixel-2611-215273.html": {
 "date": "2026-11-17",
 "first_seen": "2026-11-17",
@@ -33848,6 +34368,11 @@
 "nw:golem.de/news/streit-um-kosten-fuer-claude-nutzung-start-up-zwischen-microsoft-und-anthropic-support-gefangen-2610-213934.html": {
 "date": "2026-10-10",
 "first_seen": "2026-10-10",
+"status": "rejected"
+},
+"nw:golem.de/news/stroemungssimulation-formel-1-erlaubt-ab-2028-gpus-und-machine-learning-2612-216341.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:golem.de/news/stromsteuersenkung-ein-nullsummenspiel-fuer-die-verbraucher-2611-215411.html": {
@@ -34550,6 +35075,11 @@
 "first_seen": "2026-12-12",
 "status": "rejected"
 },
+"nw:golem.de/news/workflow-orchestrierung-mit-kestra-wann-kestra-n8n-airflow-und-cron-ueberfluessig-macht-2612-216343.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:golem.de/news/world-of-warcraft-70-480-cpu-kerne-und-251-tbyte-ram-fuer-den-start-von-forever-2611-214984.html": {
 "date": "2026-11-10",
 "first_seen": "2026-11-10",
@@ -35000,6 +35530,11 @@
 "first_seen": "2026-12-04",
 "status": "rejected"
 },
+"nw:heise.de/news/android-18-soll-kontaktloses-bezahlen-sicherer-machen-11559908.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:heise.de/news/android-google-verschaerft-qualitaetsanforderungen-fuer-foldable-apps-ab-april-11531191.html": {
 "date": "2026-11-20",
 "first_seen": "2026-11-20",
@@ -35158,6 +35693,11 @@
 "nw:heise.de/news/aws-strands-box-ki-agenten-an-die-kurze-leine-nehmen-11482058.html": {
 "date": "2026-10-10",
 "first_seen": "2026-10-10",
+"status": "reported"
+},
+"nw:heise.de/news/aws-sucht-schlupfloecher-in-den-regeln-fuer-ki-agenten-11559764.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "reported"
 },
 "nw:heise.de/news/baertierchen-ueberleben-auf-dem-mars-ueber-1000-jahre-wenn-man-sie-schuetzt-11547440.html?wt_mc=rss.red.ho.top-news.atom.beitrag.beitrag": {
@@ -35733,6 +36273,11 @@
 "nw:heise.de/news/github-reviewbench-benchmark-fuer-ki-gestuetzte-code-reviews-11478889.html": {
 "date": "2026-10-08",
 "first_seen": "2026-10-08",
+"status": "rejected"
+},
+"nw:heise.de/news/github-sponsors-abrechnungsfehler-verbuchte-einmalspenden-als-gebuehren-11559486.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:heise.de/news/github-typescript-bleibt-dank-ki-agenten-populaerste-programmiersprache-11493892.html": {
@@ -37090,6 +37635,11 @@
 "first_seen": "2026-12-09",
 "status": "rejected"
 },
+"nw:heise.de/news/vite-kritische-luecke-im-dev-server-attackiert-11558937.html": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:heise.de/news/vmware-ausstieg-ohne-broadcom-openvddk-ersetzt-gesperrtes-vddk-11508855.html": {
 "date": "2026-11-04",
 "first_seen": "2026-11-04",
@@ -37548,6 +38098,11 @@
 "nw:huggingface.co/blog/ibm-research/palette-deck-building": {
 "date": "2026-11-04",
 "first_seen": "2026-11-04",
+"status": "rejected"
+},
+"nw:huggingface.co/blog/ibm-research/programmatic-inference": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:huggingface.co/blog/ibm-research/time-series-powered-streamhouse": {
@@ -38520,6 +39075,11 @@
 "first_seen": "2026-12-02",
 "status": "reported"
 },
+"nw:infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=ai%2c+ml+%26+data+engineering": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "nw:infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=ai%2c+ml+%26+data+engineering": {
 "date": "2026-12-05",
 "first_seen": "2026-12-05",
@@ -38558,6 +39118,11 @@
 "nw:infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=ai%2c+ml+%26+data+engineering": {
 "date": "2026-12-14",
 "first_seen": "2026-12-14",
+"status": "rejected"
+},
+"nw:infoq.com/news/2026/12/ethics-regulation-ai-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=ai%2c+ml+%26+data+engineering": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=ai%2c+ml+%26+data+engineering": {
@@ -38769,6 +39334,11 @@
 "date": "2026-10-21",
 "first_seen": "2026-10-21",
 "status": "rejected"
+},
+"nw:interconnects.ai/p/latest-open-artifacts-26-new-deepseek": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
 },
 "nw:interconnects.ai/p/meta-shakes-up-the-frontiers-open": {
 "date": "2026-10-18",
@@ -39545,6 +40115,11 @@
 "first_seen": "2026-12-11",
 "status": "rejected"
 },
+"nw:leaddev.com/ai/what-mcp-servers-taught-me-about-ai-platform-engineering?utm_source=leaddev&utm_medium=rss": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:leaddev.com/ai/your-ai-coding-agent-lacks-context?utm_source=leaddev&utm_medium=rss": {
 "date": "2026-11-25",
 "first_seen": "2026-11-25",
@@ -39665,6 +40240,11 @@
 "first_seen": "2026-10-06",
 "status": "reported"
 },
+"nw:leaddev.com/software-quality/the-best-engineers-will-write-less-code?utm_source=leaddev&utm_medium=rss": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:leaddev.com/software-quality/the-end-of-manual-code-review?utm_source=leaddev&utm_medium=rss": {
 "date": "2026-11-24",
 "first_seen": "2026-11-24",
@@ -39783,6 +40363,11 @@
 "nw:libreagi.com": {
 "date": "2026-11-13",
 "first_seen": "2026-11-13",
+"status": "rejected"
+},
+"nw:lighthousereports.com/investigation/hidden-exploits": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:linkedin.com/pulse/ai-tool-rich-hickey-kjl8e": {
@@ -40130,6 +40715,11 @@
 "first_seen": "2026-12-08",
 "status": "rejected"
 },
+"nw:mrlokans.work/posts/towards-a-more-secure-local-environment": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:msn.com/en-us/money/top-stocks/anthropic-stock-sinks-below-ipo-price-why-that-s-happened-so-fast/ar-aa2i7rqa": {
 "date": "2026-11-25",
 "first_seen": "2026-11-25",
@@ -40158,6 +40748,11 @@
 "nw:nbcphiladelphia.com/news/local/anthropic-ai-model-submits-false-tip-on-unsolved-philly-murder-police-say/4477051": {
 "date": "2026-10-10",
 "first_seen": "2026-10-10",
+"status": "rejected"
+},
+"nw:nee.lv/2021/02/28/how-i-cut-gta-online-loading-times-by-70": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:neowin.net/news/system76-bans-ai-generated-code-across-many-of-its-cosmic-codebases": {
@@ -40493,6 +41088,11 @@
 "nw:news.google.com/rss/articles/cbmi0gfbvv95cuxqs2q2tgfnn252dxu4q1d0bkrvx19veggyutrzyzhnec1fruzhctdfcgtmsfbqcmziemhnndzodetyqzzguvnjag5yvmtxbgrhb1jeqwtey3h0bkrimnjovu8xqy1lq25woxzyq3nivwhtowtzvjdtewlwdufdsuxhdncwtu1otmkxdkphogvyd1jldjvpqlyzvuzgtlnyqvo1anzic2k1twnntnvwqjd1mjrwvti1exp0turbrkjkqmpqy05ub180vw9ftfhlutzwmue?oc=5": {
 "date": "2026-10-29",
 "first_seen": "2026-10-29",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmi0gfbvv95cuxqthdjee5ibwvrzgpqntk2ce9srmrfztn0v2p5vgm1uze4a1hlzxfknk9hnufns0rlrzrtmjbnuegwc0xmqu9zsdvknljbt1hjntb5m3bbcgrdelp5r0iwsdvomnntsnjfx0lfuenrc2phdvbxb3pgaulnqw5tmendlvetsettufvwquftrtjknu9um0vjn1hzsvpscm1gb2yzrje3tlnddxphvviwohywngwwqjlpv0vowvn0tf8xrwdtaedzelzvdtjwywd2ws1wm2fsadcbqvvfexfmt2ntsc1ovvpgqlzidvvrrhdgdzbuv3z4s2swumswsjjiwm9tm3drufzvmwtmtzldzdu4ze5odm9ndgu1nmtkeez6chj0yvlbbkizevzkm2pkrhjxsmzoodm4wmzcq29xn3frue5nvxlpeezzvwxwmdv3odlktffsmudztmrrsnvqwm91dktxrxnan2lovwnmrkdzbxntz2fqltvkmnlywjbodtjuvtluogjjlwstnkpws01hq1loywrfs3zwefvqm0x3tmlknk10qzrkvi1icfk?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmi0gfbvv95cuxqvwzqslfoehdxytvkchloterry2tmsfnenhhmr3lrcjlgntfxbzziys1wsdnbzkjqrfd2rmo0vtdqqmu3ee1mslvezzrtq2nmqkdcm0lzmtncsfzvqvnyunh2uum3evfungdxngpjvvvhngpkwjjpuwppb3pxceducfbsalpzykq0ckruwfboc1hgrhdgvzhxse5cy3dsemnynlpurwrzvw9ldi1hderlskplewc4tmpxlxrmq0gwaufwty16bkz3ekn6ajjmcgjhq2fsadcbqvvfexfmtwi1ttjmymnzvgh1slbvsg44x2jfrtnuufnfwhpsmefqeuxjsnfartfxvvitvw54denyujlzslrrm3jrsefnd0u1quzrburnlulachvan0xarnhic2vkyue3v2vvvg9pmvzmn3necjqtrdfyadrwemproutluzvxqk5mrtr5vdzkanjhowo0zvltd1vmejjyyvdkswjoyzjtwkhubffwqw1tdjzddks0v09raxy4nnhywl9puun2cew1mv9iumrqdnztvngzyjdnmzvdttzsvmm?oc=5": {
@@ -40935,6 +41535,11 @@
 "first_seen": "2026-11-20",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmi2afbvv95cuxndvztci1snzbbrej0zu53snloyvr3t1etejrstwhwagg5y09uswfmtffdu0zfx0hietb3utzjs3hotxbntw5cslpsahjdqkljog5lmgfwtlvkm3jkz2tflw9fauhxdki2otl4v2vpx1nvx2z1ukpeaus0bfrnu09tvjb5wdfyntvta2jmdef0dxp4elzyzhfhnmvpwe5jzgdfzhr4ytlylwhiz0sxsflztklcwfnozwmwmjq3clc4nnpsukvsswtgt2z1cwxfwknqexv1vklhave?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmi2afbvv95cuxnlufsb0xgz1poeduyrvpeww5lu3lsteh2mhvyq0lpmwjzuvrntg1qbwu4wnn1tkmzu05irfbpuhnistixtvnpwdzdlvb6sjlrngc5akxaz19jbviwt1rqc1fuwlo1yvjfdzzla3v6u1fxzfbuckn3y3rjwjdoumrddgrqbmxtzujertmzv3m2tmtjuwparwdntmdpmfdtt3rcthzjuwlpsurrrdblemhhb1rrqwhvedlvc2ppcerqt0pqoxnkwhdkwvv6a3bzz2x0d0xowwvwrzc?oc=5": {
 "date": "2026-11-05",
 "first_seen": "2026-11-05",
@@ -41269,6 +41874,11 @@
 "date": "2026-10-05",
 "first_seen": "2026-10-05",
 "status": "reported"
+},
+"nw:news.google.com/rss/articles/cbmi3wfbvv95cuxocuo2wtljb2j6benssghzs1detdm2vhluatyzdfrhblllq29bs0dpm09xcdv4uuhblurkru8xeuribktvrulqwufpq1bgzzr6dmrldfhjd21gqu5ebfbraezssjjhywfvr2xyodrjdgrzsxfqmexculbnwnhvvlbcyll4n2thqzrubhpkbtbslthwa1rlrtnnckradkzxbet6wjrwqtq2czi1betlafrdufnurwrmctfycun6rzh2mvftnfl5txhstlzbcwjtczzrvwq1s1dcavjusdjeqjg0?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmi3wfbvv95cuxovhzvrm1jwuh6d1fpovhstf9sdve5tlnqzhhwac14udv1wwkwsjjooulrb2tyuu83dxbnu2jnx0fnsnvpafjcstliowhrsvc2ztzbovr1n25qauxzwm5fzk1yyknhnelfstnqcklvajrmb0fyvdzteefylujvm0cwnhjwd2vuc0hgt05mmuxym0l1tm5fufnjzhnwufryzem0t1nttehbwg95quzhwwpcmnfhznjxq2xvmzrhsfzhvmpoderzwxztana4b3vftwvhwlj6njnlvja1bg5xu1r3?oc=5": {
 "date": "2026-11-15",
@@ -41735,6 +42345,11 @@
 "first_seen": "2026-10-09",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmi5wfbvv95cuxqmfztnjy2v19hzv9mt1otni1xsgywr1d2nldqs3c5eezysnatwtmxnexzu1b0zhh3al9knfe5qks1m0w1d2r4ekxhenf4b0d2bzfpnkpar2rqmkviotrlbedoohoxothlaejjuc1hclhhrmpjvtnnwvoxmuxmdzhpvgtvwjnlb3hxvmrhqlhxdhdtsxrmwmhlvfrlqkmtlw94eddonlzludlet2tpr0deu1dyre1scw0xuglpaulmouc3c3nlr2ffs1a1se02zksxrtvtni1tnvvyszftvkv3m3pvexvyylu?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmi5wfbvv95cuxqq1u0mm9hq0vdqnjjtw9lutfcednoae95q3d4aeoxblbbq19eas05zwt2wxdhww5yu2d0vuphauoyrhfqeu9yvmznehf4oexrcwnoeur6tw1powfpbujgski0anztmkwtam9ktgpvueptcldyy09ad3cwafjotfgzaehpc0hpvgfydkywwg1zb21unw14zk5gq0ryqvlksu8yuhy4bhi1b2q0wufyog1otkt1n2vdrhzsrwdpetr2cvlyrnpnvfk1zxpizwiyzzhqt210nhv4afzes1jpqmq3ctnlz3bubk0?oc=5": {
 "date": "2026-11-24",
 "first_seen": "2026-11-24",
@@ -42000,6 +42615,11 @@
 "first_seen": "2026-11-18",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmi8wfbvv95cuxnbwzwt3kzae56txzqc25kvlo0czz2dhffsg1buhzjuluyn1rpnjblelpwluvoefqzyw92uku1vk80nwlodfqwtmnrrflbexlawufddunftec4rgrfu1rwue0ybhlfelpxzmdqbzbjalrbu3npmdduytqzwk9xqzhkeljkoe03uvo3chc5otj2r0h1r0fuduljngl0cerlzlvqrmt6us1eltdkvlljmvg5rhkwnjh6ndnnd0pnogyynwrov2lpzlyzehvsn3nus3hudvhjqvcwc1k1s2f4zjzpvfrdqwswrxozruhsq1a2akdnc0k?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmi8wfbvv95cuxnrc1utxbgnklocmtjr3vvm3pva3fmc21suljwv3daofjertbhughxb1pzb0lndnoxazzquheydmo2vjvhagy1y3zar21jotdyd1psmup4rzetmkhptw5jlud6dgs0cdh3vmzbltvpr3fwrnpxt1zttzrjbnhoemr6z2cwt3denlzudwvlmwz5behub2w1eu9ncg5doxgwagjsmvljcktvrg1dnm5hsenfqu1imy1ouevivhv3oxdrajlxsddcuvp1dgjobulprtvnwtfimggycdrtexnawjvxwxj2mgdqqji2czd1sne1zvltagc?oc=5": {
 "date": "2026-12-02",
 "first_seen": "2026-12-02",
@@ -42108,6 +42728,11 @@
 "nw:news.google.com/rss/articles/cbmi_afbvv95cuxqa09zqllgrfa4etctdzhdmfk4vmkxeghzctnpcwq5sxhsvu83akhft3ltmdzomg00u3ntnhl4amhstjbtyjhmbi1hzgtvzf8xstfqz29aze02wezvcxpzbw9zb2s0azros25szhpculngbfq5whhbrlpja3zwcktkrezmmdnfbgvdcnlvdhdketnfrvv6n21rc3hlqtjusuk1wffim1fidlrft2rpwvbyr2zyn2luvu1euxb1r0jgqkdwawrzqxfhaernatljzdn3qun0v05wowtnbkl2zelqytatcve5tu5nagitcectq0x0snhbunbuu2tuduw?oc=5": {
 "date": "2026-11-14",
 "first_seen": "2026-11-14",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmi_afbvv95cuxqcetimms0tup3ytfbc0owz0twmfbtcnrxs1dtrwnyqlq4uelockfzwnzsngrvqzdnvg45vvlrdmxrourjavfdr0tbshbnm01yuxz5ue9jtge5sutwexv2rmrwsk5lmuzpvm1pudjdx3i2mjewu1hxnlpjnlf6dkvszdgxvxjyefjfeg1rbgxvai1yc205n1vxlvvfbmd0uzhdvy0ybv9ezursa3fgsfp2celfberhdglhbla1dfb6cw5sc3z5am0zcgeyel9rrufqx1g1etzuvmftvgzcs2d1vc13dgnvs3nunkvsmedkagfydtc4vkj2dni1d24?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmi_gfbvv95cuxnckxpnho4q2rfytbqclk3teprdkrknjrxdlhfmxawaglmbuz0re5us0d2a05pmu5cq0lochn1sjnvsv84mudbwk9ry1rasthstk1inwc3wwm0dfd3exn1n3noexfrdmpjank2twjmttlnyw9znxf6v2nlnnzlvmzxmgxswfruodzyvgfsdzewmjznn0hlutl6ekdkcnpxawdzmuoxczrotzrhbufvvtvtmtu4uersqzzfy01irxzzmdriruzatwu5oxvxlwmycnhvyk1totzbdtuzq0lkyzf6snnnynkxnkzyszgtmflvvgnlzwfedefvmdzxzdnodw?oc=5": {
@@ -42248,6 +42873,11 @@
 "nw:news.google.com/rss/articles/cbmia0fvx3lxte81bnv0ow41slvpmm1rvxe1ngjsbw1rm1lxahvwvdqywl8yq2pfvgztsex5ruzir1dfamety2huvxjknm42wjlzbndhbkxxvjntoxriwvp6v3jscmnrtulhnhziav9oas0zbwjb?oc=5": {
 "date": "2026-12-01",
 "first_seen": "2026-12-01",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmia0fvx3lxte9ob3ljndfoqk9stvdyskjkxznnctvbwtvqa2jvtdvhrfu4yzbdogdsbgdft1iwn2lseffkqty4vxf6adl3smhbsgzyquc0wfvcwjjiq0f2avk2lxntnunsmmnrmjdiatbma2x3?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmia0fvx3lxte9sdvvnue1anjlmogdkrgrtcmlfam9vtwvamdbwbzzbttnld3a2n0rwndbkvm1uck04c2naqvj0v3zvttrksdngwlznyndxeu84wfffd1rjx3dmmuzbnhbzdg9fnlpanwtntehb0gfwqvvfexfmuhposdjnq29cqzzrq084smcxckzftkpwrjhjmwf2nxj6qnv5nmhlqlcwmtfznk56ltfruw4twed0anfvm1pwzzlwzkxzlxvlrldomkhmnetdsfrxy2zisgheyze5u0vwnnpyrzcxmejalq?oc=5": {
@@ -42413,6 +43043,11 @@
 "nw:news.google.com/rss/articles/cbmiaefvx3lxte9hzelzmti1d1f3r09rwtfklu1xmxvilw9frf92bdnfcjzxtzviuhprtmrcovr5wgjhowneds1iaezszjbpru0ycfb6m1rpd2h0zkzwdk1wzwjudzc5cfb3bg93rwryqzfi?oc=5": {
 "date": "2026-10-07",
 "first_seen": "2026-10-07",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiaefvx3lxte9ia0vhvkvcsfrftgftmnnloulzttfzbzz0efdvrtj1offuawflzutszfdnse5bcui4umrlzk00oghcz2jat1huc2xox0lxc1vorklmmepcn0xxrnjvruo4c2fpbgvsb3j2?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiaefvx3lxte9jx3jovm00ele2v2jod1gwyjbgevm0cnkyc0e3umpvzfvkvwhmz3dqvv85ukz4duzvn1zqmtdhnljwuwppvtrucehta0k2t1zqnnfemwy4oxk3t3l4enk0zuhcq2lxtnvl?oc=5": {
@@ -43320,6 +43955,11 @@
 "first_seen": "2026-12-05",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmic0fvx3lxte8wrlb4agtudmdszty1wkhobfp2ymd2a2nhumm4blnjww9aekndn25xrf9ldzfname2a1hiqxixq0hfvwhbmnlrumphc3jxyk1wa1pfaefkb3rumvdpt0o4ewk4u1d0nmjyvhyyudfecjaxruk?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmic0fvx3lxte8yrfg5affxmvffy0vamlbftkdor0vma2rfbuqwzlhfx3axrfn6yzjjvznznjrerw5edmswsgy2affqs1uwofiyy3pha0xncnzqodzpyml3rhjtnmdktedibu92snbpx1pwd1b3nwyyy20yteu?oc=5": {
 "date": "2026-10-11",
 "first_seen": "2026-10-11",
@@ -43403,6 +44043,11 @@
 "nw:news.google.com/rss/articles/cbmic0fvx3lxtfbjzhv2ujhecmxpnflydvjtsupuuvrbbkt2wk1zcxrsodzkt0nhxzu2zhrymeiwrs02b1hnq29fyv9eogppb3fummv1r2datwrgs0vuy1ric1hza1r1t0vwqwzvwgnqteq5nzlztjfwm3rqt2c?oc=5": {
 "date": "2026-10-26",
 "first_seen": "2026-10-26",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmic0fvx3lxtfblctewoujysw5vn1nhck4wwmpuzevstdhcekdfqkrkvefpszvmznnqt05mufrqanzieli0tevzwgngtm9hwlnjm0nos1jrvv9ragxmuwjumejndkxiugf0yuryaxvrc2r5tgttcw5mxzdqx0k?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmic0fvx3lxtfbsnljrtg1mbkvzr1pmstg2uknycufabkhfs1pfr0u3ohnynvnmshjim2hgefrzyvzqx2tsztk3quvwujrtctlyvxcxbg92yxhjwmvmc0rxdnruoc1wnejsq1burtdlnxg0uulqzdjkbzdveu0?oc=5": {
@@ -43563,6 +44208,11 @@
 "nw:news.google.com/rss/articles/cbmicefvx3lxte9felo2q09hzwstqutynglmzgytunjusl81tzrwugdza3bvz016eklgwxn1vngyavhtotlmmldasw5zqwpqv0fneuhqtndianzrb1dumzvbcf9ov3rkr01vze1mdmprsuxlv2nevmlxmg3saxzbvv95cuxqmhr6sxniufjltxvyzkv3cxdmuvnemjdsvkxrakx0b29hdhdrntbzq1m3ltvtbzbouwduc3jfdtu2a3zpnhlxddf2r3zgvuvwbwtrrgnotmmyvzz5ylu3aec3og9psvetm243uzk5thnnogdbufrb?oc=5": {
 "date": "2026-10-26",
 "first_seen": "2026-10-26",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmicefvx3lxte9fv2v6qm5otxq2u2juvvc2dzm1yzzybwn6lvq1ms03nwgzcepjbedituzvyui2z2uxumrecwtmswlwsmw5bf84s19iznhnsw41cfdptjjydlrzmng5ofjibs1otlbhngpictdfsmxqtfa?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmicefvx3lxte9fwtrsz2fla1veztroweptofhjehkxbuhmvkt5ttlkymr1bnc5uxvfm2hkofoxrmt5cmjqu19nt2hjq2jkc2tcwdzpzmc2vehzavq4zwm2mwt6vjk5ueowq0j4b3jzuddxtwnyuunydjq?oc=5": {
@@ -43960,6 +44610,11 @@
 "first_seen": "2026-12-07",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmid0fvx3lxte5wq284axnactm4atn6cfy4sc1jvnpwymhsq1jzwlc2mkr6atkxx2zntzlttggws2eyy2x2nehqavnzbffhnuxkm0j0t3gxwvlzqlhlni15a2rwovltwxbkr0hlws12u3jobzz3zdjhazbgcnjnvuzr?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmid0fvx3lxte5wvkrrbehfquswd2dpaddjuvzncxpozjbhvek0af9st2jpadb4alfwcdnlws1mzfp6sktzlvngdhvfmwjneth0nehubnprr0xpbdztn3hcskvvwkdqlvl6ofhiluhobur6zkktsdq0my1jekuzrmxz?oc=5": {
 "date": "2026-12-03",
 "first_seen": "2026-12-03",
@@ -43973,6 +44628,11 @@
 "nw:news.google.com/rss/articles/cbmid0fvx3lxte5yvhvfdm9rmepqrzfwdtnzmenqnhvvzfz1ytfnuhremmxcue1pdzbqmhq5ylmtu0cza3rwzktzdnvorhbqnuzsvhnhbwg3egdwnefjs2tremvfs1pjdngwvxlvsmitofpqwk9zahm5vmlyb04wbdjn?oc=5": {
 "date": "2026-11-30",
 "first_seen": "2026-11-30",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmid0fvx3lxte82eek1tgvosfhgegprqlgyyu54bjdhvwhcdfgwq1v6qk02dkhzefhxa1niqi1lulrluc1udhblmhvucwjuzwz6x19dshc0owzdwwlttkiyttrqndkxakxyaxq5surun2xpslgwa1ffqnzdbxqtaxj3?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmid0fvx3lxte90wjr3zuotqk0zb2vonelgsm9cytawemlrm0p5vk1rzes1mc01zzlltlmyczczzlvtvhf5ee1bahbyoejyzk9pendnlwo1shfruzvqqufxu1har3pybf9hnzjqzjctbvh2nkxitwxttgrfmtvedgy4?oc=5": {
@@ -44375,6 +45035,11 @@
 "first_seen": "2026-12-10",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmidkfvx3lxte11s0zxrnhfrxhhsw9ocs1pd0wttvmyufl4d0zpdmhuv3hnm1vkn3ber0tlalvdswzlsvpga3ayavrpq2o2tgdkvfpknxdfwhzrenbmendou1davtjqmuvdtwdavu13dxp2uu94mkfrn3m4yvztbve?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmidkfvx3lxte11sxjfqlvlxzlod0zrntjrelpmsvntu01jmnpla3q2axb0twr4mwvrotjxaho3ekvmbljnagtzdw5wv3vtcee4uuztek1utjdwqjjzchpyrlvtng5iulppwwrynugymk1fbg5zru1uewffsunwmee?oc=5": {
 "date": "2026-10-09",
 "first_seen": "2026-10-09",
@@ -44453,6 +45118,11 @@
 "nw:news.google.com/rss/articles/cbmidkfvx3lxte1qv0g3whlusnfnu1y2qwlhskx5rtzwd25fzehkm28wz3u2s0pfczdhquzbohfibvh1n2kyuwiymjdivutld0eyedg3q2cynwzuqi1bmfbwtwe2bmjkykdgs0xzngdzehfyvvvda0qzaenyu0xszxc?oc=5": {
 "date": "2026-11-12",
 "first_seen": "2026-11-03",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmidkfvx3lxte1qv1pezwrvq1lzuk5ttgf6vnblv3ytvhdottjibtrcbtdmzut2wf9ueuhtzmpraunjb2jrzvjivg82d2vitdfmv1piunnex2yzd0fvmxu5sxown0gzqwc2uuhlmdzfz3lwx0dienjssmnycwmznee?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmidkfvx3lxte1ru0xfcetszzvfa2dqy0zpnmxycde3uni1zej4qmj1bzvwnlnpagjtmhrodnl6bl92zwowdzf4uejfxzlzetdmry00rf85a3vkmfdfbwpswm9yqll4rwzem0zvoulhtnm3ttjdztfyru83wjbvm3c?oc=5": {
@@ -44870,6 +45540,11 @@
 "first_seen": "2026-11-21",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmidkfvx3lxtfbermf1og5qajlaynfvagd1m2xzskffb005unj5am90tku4q3fgtdy1r29vogrrx0i1y3m1bvgxamz6a05tvhutrk5numtlovrtmljkue0zwultulvjukdqnmlsekjioe5hqzgzrupoyw1kslutbgc?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmidkfvx3lxtfbjmunqzl9tsedlq3rldy02ow40aktxyndlnkxfalnfzezxn2vjbdvhumeztjdkzxjzmwlzsvc2r3lvykljm25qdknkngm0rwc0x2dndhdwd2m4zzazynfmcui4bmr5nw5obhfksulxqkp6vnpidee?oc=5": {
 "date": "2026-10-10",
 "first_seen": "2026-10-10",
@@ -45260,6 +45935,11 @@
 "first_seen": "2026-10-17",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmieefvx3lxte8xrelcszcyckvnbdzyr3foqmxmu1niaeo0vhy3dxhhedburhnscexvlvzar05zr3fjstzzvurotxpvmutqtuviwtzkekr2n3h0ejbluwduow1tslhivvkys05baedry2rmendruxrauet1egs4nti4aq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmieefvx3lxte8ydwretnroy0q0wvmxzjbrzlpxsxlgeldyazfrujk2t0vfb01ozmxqndnurmjtmeiwwwpyre92amw1dvnstzg1z2e4ql9cv3jtmus4dhnncne5ukw1atnpnnbmynviqvduqwtiahllwkfjvfbrd3jsbq?oc=5": {
 "date": "2026-11-19",
 "first_seen": "2026-11-19",
@@ -45588,6 +46268,11 @@
 "nw:news.google.com/rss/articles/cbmiekfvx3lxte8xdgv3cjayc3dzn0jfdkjyatlwag5fcuxseg4xtlr3evpdwwrgdur5yxbkq2hslvizznnqrvpdszlby0nhejzuwde0mvrdotfyx2fis0hbovl4a3hxafviwkl5sfnjm1pcd1mttlbomfe4vdjws25naunn0ggoaufvx3lxte0xuuvbtjvhbnnrme5aoti5v0frsutlwc16exvtrgp6txnmbujrv0xvaln0vlfsaxpjrtuxtl9wtkjydwd5ef9nb0fim0tomg1nvgrmukxhdle5qtf6wvlbdglqu0hatudvdvbennb6twtscffucmgyr3r0rxjvtmvzn0rkbm52nmxcn3vxbmc?oc=5": {
 "date": "2026-10-22",
 "first_seen": "2026-10-22",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiekfvx3lxte8xsjbaqtltexlmuxjyn25jwxc2ejy5wjlvwxrxvfzdv0t4nzqws05urjzntwxtqwrrrzy3cy1bvuvuznnmrkvrumnhwehcbmtizv90wdrmt1pkcuvzmhfznukwznazynzvt1vtwdlrd3poelbjqs1sai1n?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiekfvx3lxte90mgg0c1jvvkg3m1zfzkvavgxwvxzrmhpzsg9rr2fbdgzdbgvoodldc3zvuxq5y0htlxrsuf9un09nnfk5yy1uoullotlrdnf6n28wdlk0cw9jm1a0wfi3y3j1mepoa1ezr1ldburizmfnwtrfm3voq0xr?oc=5": {
@@ -46335,6 +47020,11 @@
 "first_seen": "2026-10-27",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmifefvx3lxtfbrcxlkbl9rytfduexkx2jvoxrink9zwuxpsentovzfrkrntzzjsm5aa2jrvurym1rqzkjyyzltwwpluglvtjbhduu5tdbtd0nvuum4qkhwy2lqc3phczbut185qxdwqs1ldtzlbngyelvcc0nbmfnluwszrnc?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmifefvx3lxtfbrr3jvlwtqyxu1cvj5dnljv1ninvllmk1dlulhaejpn3dovu5wnhjqu2nrtuzhdtr5x3jgelrdu1c5wddatge0v25ybs13mdhrzs0xzlzgyvhmqmzfb3pcd185dkv0v2rtsvdlmujxt3ham2lqcm5eqth3yvy?oc=5": {
 "date": "2026-10-27",
 "first_seen": "2026-10-27",
@@ -46445,6 +47135,11 @@
 "first_seen": "2026-11-21",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmifkfvx3lxte5dakfoyxzcbtzlt2dqse84ahk1mdlvzfhmylhls1djbutmz2jqohe3aljhqxf4cfa2rjjyvwlosujmbfppnevbof9dei1acff0ndndsmxrmfjwdxozzvbld3bfyxrzowfkytretnkxwvfktjdnlwhmsmdrql92dw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmifkfvx3lxte5dzuk4bfbxtfoxvznyr2pxa2dcckncvxrlnhhvegttmtfwnhcxymzwnwrkc0proehptnbzow5dwhp5x3rzqunammf1cenxyudrd3dydfkxetzwef9dymuynvbydmdvos12qvgyounoouhxuxvpqtjusm56wwlqdw?oc=5": {
 "date": "2026-11-30",
 "first_seen": "2026-11-30",
@@ -46528,6 +47223,11 @@
 "nw:news.google.com/rss/articles/cbmifkfvx3lxte85wkjuy2jsx2djz0riek91ogxdmvy3yld1rgw4rvblukvqbevya1jqntd4me4xrjd6rwdzmwdxc25vngjjnvprbffhanfgeehnlu9mzgjzdunzz3ixwgu3cwzkwgfuzezxrlytwk1fvwdhek9uq1zvdzvudzhldw?oc=5": {
 "date": "2026-10-17",
 "first_seen": "2026-10-17",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmifkfvx3lxte94ugl3r2tltzy0zv9pmzhmnefqowzbzzftmuz4s2uyuzg2nvfmnxdfbxdkcnzkaknmcfbhdusynjriaxytugvtumxtukh4rl81nvqtm2r3alztukr1bdn6dk52mhvpq3nhctlznnppu1rodkk4d3patdrulxvlzw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmifkfvx3lxte95vlpjwxbyzxbbve9prtrzdvy5axfgbxe5bwx2wwpia1lhwmfrc2dtuen0sxi5ohppznbewu1xz0xmegr6s2rntlbntgpndkrfeehaqza5nuo5uurxvhbfzmfoujv3dm12ltjlqww5medlzdrpzg9syuhmmu5fdw?oc=5": {
@@ -46773,6 +47473,11 @@
 "nw:news.google.com/rss/articles/cbmigafbvv95cuxnyzntutdztjlwnvrfswdlbgw5vvrlbe8yajjrrf9blvzmwuq1s2lvulp5verqxzdpwxlhcm5fvgriqzzzukjalvlprxhqrdmtyzz5du0zvg5fum9mqk9xyui4m2zhzkjaz3prytdkuvdfwxnfnxpevzliylf2luhxua?oc=5": {
 "date": "2026-12-10",
 "first_seen": "2026-12-10",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmigafbvv95cuxnzupknmq5z09iqlbvtxu3tvbjbefnu2pkvlnvedbmcwrkchu2whvksjnhadr4t0lcbtrwrjqxzgvobzdfrvfvvtdqulhetldxouq2uxnjtfq4wnvortjpr2rsqu9vsnlbvknflurszzm5bdnox3bgczfcagriy3fgbq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmigafbvv95cuxnzvbgti1jrmq5vm1ste1ptvplt21psk1zzmpmquloz2jmuxfxamdirw9yzvl4cwlwsvrltmdumumyz0fyafr0rdjjzgc2rvnyuletvv9mdkzvxy1vrulmef9gquhvbuhkdg9wtxz0mdjzwwllndh2uk1qmgnwwelmxw?oc=5": {
@@ -47595,6 +48300,11 @@
 "first_seen": "2026-10-19",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmigwfbvv95cuxqctayn2vfrjvlymjqodf1mxdiwkrnuhbpmhvputvzdnjkvu5stdjbvukynglsszhyzfjpalpftdzpu2zlzvrzzwvcwvbdwfpoyvbtt2xksmetrnzxymfocmlny0zvvefkzjq3rxn2a1kzbjyxdwxmzezxakswdhhcrlrfqq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmigwfbvv95cuxqcxruvxzmtzbzcvdomufzyznwm3z0mfpbne50oeq4vzryrvpqrwt5n1ozem9ra0dong4xm2c0cjvwmzztwwe3cv9mawjxdvq0afoxsuxtufrlt0ryvnyynlrseerscnrfmucxym11mg1ledltrnvoz0rxctnfmv93cjdjzw?oc=5": {
 "date": "2026-11-15",
 "first_seen": "2026-11-15",
@@ -47639,6 +48349,11 @@
 "date": "2026-11-23",
 "first_seen": "2026-11-23",
 "status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmigwfbvv95cuxqqvlqtulacnnyumj4dgv5ven6bgrldgv4tmzlquzreujmthreuglyaejmnv82nzg0euzbwglwuu9vluvjym1od0fdejq5wkdqwno4q1zlmjz3q2m3dl9bblrvwmlhqnhpm2jxz0fbqk85ohzzrjlumvvjbmz6wtb4u2lcma?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
 },
 "nw:news.google.com/rss/articles/cbmigwfbvv95cuxquzrtejv4nupgx3zorxvbde5tckjjehzft2xsyljfs2s4bzlsdnj3mepjtzfomxdqmtmznmjay3phtfrweuvhn3g5awr1tghuwxlmshzovwj5ulhoykljukdhrvfjsxrhtgvqq19mvmy1rmxqrzhlew1mu1djevh5stc4rq?oc=5": {
 "date": "2026-12-05",
@@ -48570,6 +49285,11 @@
 "first_seen": "2026-12-10",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmihwfbvv95cuxomxo2nercwlh6zg51rk9vv0hnyw41ujgzbdjptlrqm2mwrc1gbxd6wm5nsflyagtytvblt0rfelnhrglnsjb3ahg0ndqwtgsxczbradlvdmjtz3rltkfpdghzrmdyaufqvwzfzennykg0nvzamvrnv3ktx0frz1iwtwm4wnfmz2m?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmihwfbvv95cuxonedhbu9evfhhtkzcq0lfogr3znfobettykdobhnocwi4rkrmag41a3j1vvg5sjrfvk1qq1rvv1nbunpcundvvwn4sge5x3d6a2rxnlzqx19vs1hid3pmblvzzuvfwflab2njcuhrmy1nd2fvnjlase1xzk51ou5wdu9ra1zfzws?oc=5": {
 "date": "2026-10-14",
 "first_seen": "2026-10-14",
@@ -48633,6 +49353,11 @@
 "nw:news.google.com/rss/articles/cbmihwfbvv95cuxpbju0uwstallrde0zwfjimtnkow1xn3hcvtfpbfzothfkelbkdgrvby1pb3dutfdimwvlbho1z1vsufgyohu2z3hlr3f3vkt6zjr4wvvan002m2jpstlcempxwthktxzrzmvlvmdzdhpemkhlvldld1bknzftqxrrvxe5z09vs1e?oc=5": {
 "date": "2026-12-01",
 "first_seen": "2026-12-01",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmihwfbvv95cuxpcdvkbmm5rtricxjxtktzc3pmy0dinzvwn3h4zla5mmpieuqxdfdprln1utddmetqsko5n25ztgpomeswauncy2rzzjd1bxhqeed6skjwr3rytznrsxrrnupprwhgzzn5rkp1dhfqzeq1nhlzsffrwgf5vvbvbjhqb1zdylvwlxm?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmihwfbvv95cuxpcmcymmo4nwm0wen4slpfc2c4tffxylnpmxrutnpkz2o0bflzqjzqm2nrlwtzefbsbkoxrtzba21lrvniqmozagt6zv9qrnvuq1nnamhvm0x6otz3a2xgrzrtwwdxcuxumfvnywvlv2xyoww3avrjcfhnaujvs1pklwj4mvhqcms?oc=5": {
@@ -49238,6 +49963,11 @@
 "nw:news.google.com/rss/articles/cbmiiafbvv95cuxqs3pzy0mttu1wnml2tnz2zvf4ztj0ylpkoex5mlhsx25jtwdpmtl0tjzsdujtevblzfn6b3hoofbiytjvagfayjuxdm5aewdit09bd1poc09rotbld1pbwnhbvgtsuw5fzg1su0xbyvd4sxjyquzvyjrsnevkeuzhzlz1t1jcwm1t?oc=5": {
 "date": "2026-10-22",
 "first_seen": "2026-10-22",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiiafbvv95cuxqshbws0hxnzq3uwz3anjnuhotndlsmfv5ndjyutc5q3fhskg0twk1ntztsvbyovfyqli5sulmuuzmturhoxo0ae93uzz2zdhfmw1fu09gc0njbtbhq2ltx2rsbkpadzzjdwdlcme2mkm2relycvvfrgs0rvp1ec1sy1u1uliyyujf?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiiafbvv95cuxquhzyzjitajztbkxkcldmm1bwr0x1oencckh5yxzjrkiybnnynjdlv1lomkdkmzvivk4xowr5sjlwrhdrtfjla2hpufc0ahj5wdeyzvnaotblwwf4nv9jswvzas0ztfr2eu9aazdqrwhar1fomg5yvlndc3jsytbbtmtqugu3t09f?oc=5": {
@@ -49895,6 +50625,11 @@
 "first_seen": "2026-10-11",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiiwfbvv95cuxowdexcxbhzvl1efhjltqymhharkvnt3yxuvliu1jhmnfwuny5q3pfzddbvdh2ten1ogs2m3ltdvlfexl0ddb2wlhtdlpwehrydvpneno4qnljagxcbwowq216agpqtfban2hhzhy0n3lkdm85clrbs19nzniwemrurlhgnnpwvxlwmuew?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiiwfbvv95cuxoyk13sxd2vy1mqmywclj0xzm3r1psn0pqx1hhcmf5d3h5c2g3ntvuwkf4mhu3ewlvnjb1cgf2tmjsmy1tvdc4qtjrdml5qmh6ntuzu2jlqu1pvvdknlpbrdzubgxubkvrtkmxcglfx1bka0hvsxhrdud6nnpryxhuntlpsgsta2y2m01v?oc=5": {
 "date": "2026-11-07",
 "first_seen": "2026-11-07",
@@ -50500,6 +51235,11 @@
 "first_seen": "2026-12-10",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmijafbvv95cuxpznh0dtncqumzudvjzmjmaxhvbwnsmupbu1zrrc0tdgrgwgvbzjnymkj4ugdxy29kvxjbsglzv2ittejhblc1ymlyugdfdmv5agdpcm5pskfncvdrltvgmu1tte1ouxvlotdizdvicvlgy3dtqjfhehrnuudjrvfix0eznzribwncueh6dw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmijafbvv95cuxpzvl5m3n6vzrcynl3bun6ofloy0hwuv8xvy0ydlewrgdrnwfewe9snwjsderlq1ftwtlwsnjvz2rychjpztl2ytq0t1z1btdltnhjynpnduhntmn6wvhvyvvssfrvu2hstkxsamznx2tfnfjzd21bs2owmwjlqzrrewlmckxrmkv3eml3vtibkgfbvv95cuxntlftelf3utrktwtbcxjxevfvbuzps3mztutnyy1nu3vsdkxguhk1wjnfc3hleegzvhrwsmpzzf9ubzzpvhdqazvqnhjrrnnoquvhrhppquz5emjhsgnyai1pr3hurk5kz2hwwvnsckrlwgr1exgzb3d3cnhlvmxncfn0zjryru13mfqyd3phzuhiqq?oc=5": {
 "date": "2026-10-14",
 "first_seen": "2026-10-14",
@@ -50730,6 +51470,11 @@
 "first_seen": "2026-11-13",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmijgfbvv95cuxneg1rylvmd0tmvxbuqxvwujrhmgdjrk93bgrnuzdorldzd0tknvpguvfkevvvzlfmvzvwn29rt2ffzgrnykxfbjlcauxvelzczll6bepfzgpybwniek94alvqbxrlmew2sk9by2lwndexynd5nmtlazbemkftc294zmzewnfpc2pjehhhsjd3?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmijgfbvv95cuxnmlzwa0m5tue2bfvpsglomwlwuwnvwld0ejlqyw9jtnvju3jrcmrcc09guxzvsuktdxnkuxoxcjbxatbuvuc5wenpedb2cfg4eke0mxvrelk1dkvpqlrsnvz4dxq4sefjrww1che0rwtqqwhybxnmmgz6swvhs1brt3ktwm9xaklpru82yulb?oc=5": {
 "date": "2026-11-16",
 "first_seen": "2026-11-16",
@@ -50938,6 +51683,11 @@
 "nw:news.google.com/rss/articles/cbmijgfbvv95cuxovunsv0jpavotq2ryrfptvet5x0f3znr6mfbbswdgukstrxz1wdbqcnvpwxdav3e2ugnheu54dudoejn2dwdzdxbmeuhmuzbfedmzu3b4nvpptmnvoeo5albos052nu04vzzmznc1tui4d2jfchromkjzrjq4yxqxek1xztzvmuptu2putfzb?oc=5": {
 "date": "2026-10-05",
 "first_seen": "2026-10-05",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmijgfbvv95cuxovuszmufsvwfium5ndevnahvmy2vay2jjsu9sufa3ek9vaue2uflgq3g5oglsyxqtnjniajbybmdnowzhz0tsoenkymy4c0jun2zfyxzqbwlhcm9vuks4ogpqrfctsxqxcgm1n0t2ndfydljvwfjkcth1ltlrrvbumeiytklhbuqws3zymi13?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmijgfbvv95cuxowum0wmxtr3cyetvxcwtawvzsdnvix2hsve80ejfizehiuvjiohnkshpyqtv1vzlsvljcwdrjqjlksdzangfsmtztrk5lwudktdvmvfjhuuu0swp4tmr1q3paqnbvm3ayv2x3m0tnx1fyrzdfbw1hmzfsmxjolxdqmtnrzvbrs3rsdhzlthfr?oc=5": {
@@ -51535,6 +52285,11 @@
 "first_seen": "2026-11-19",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmijwfbvv95cuxpsevktzhzek5xx0tsbg55wgjxnedqswkxq3fxeu16benvbm55c252ywl5y1vfdtnyctvmm0f2betsdglpzedonmrvtxdlvwj3cl9pazrwtzd6ugvscmnezdm3t3dyyvz0zwdmzhvld1jnunktdna3oxl2luzptvjytnvva0hfx1v0ukzrtfnjcw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmijwfbvv95cuxpsv9oddnwnho3ajz1dzzushiysnpbbtzmbmdpzk12u0pum2zgvtfrdfjqa1bqs0vlum1sy0uzqtzbtljpvu9sexlwrglrn1froethyurkegh6ymfosnm3vlbsa1fyamhiwjvxcjz4tjjdbuftuwptwuxlwnplqwptqmr4t3h4buzrmw9brepizw?oc=5": {
 "date": "2026-10-15",
 "first_seen": "2026-10-15",
@@ -51805,6 +52560,11 @@
 "first_seen": "2026-11-27",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmikafbvv95cuxncvn1mthqalnwzzvzng5powpwwvuzrey1tedlwxfnmvbsmexgbtfsc3lqwjhkutfyevhbm216owi2tnpzenqtdkjmdzqxc2fdufj4sdu0mhler2hhzvzkzhj1ohhnz2vvaxbzbjrmumtfckhkrki2z2pla0rvnxjqudbrunhknvlfuk5jovnddxq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmikafbvv95cuxneuteofp2eul3b0nwnjvsrgjyd25nwjlymlk1s2w1t0zlyw1soxgxwffecujrodzfx2ladjnad2nvamnnqnpns0exdtvzmg9wnjk0ztb2lu12z0xsmu5ymzfrogxnvumxtlhocw1ctnlnrnbiethkq0hhyktqrlv0cepqx3hretqyrknizue4dxq?oc=5": {
 "date": "2026-11-08",
 "first_seen": "2026-11-08",
@@ -52020,6 +52780,11 @@
 "first_seen": "2026-11-03",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmikafbvv95cuxovs1pdu05mmxcdllaqnz0zgfld08toutzwvntzfo5egl6ctiybhbwnhhcv2xrteq2qzjksxfduw1ontmyavnrzes3vwlex2pxbtqytvlft0y3mvl2lvlzwfbxvfrcbnhjcvl5z2nftxgxvzzyzmtqblpvewexalzuajm4ufv0ndr0zxiwc1q0v0i?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmikafbvv95cuxovugtr1r3wgpvs2vwz3jmdgpxutq0rhu5zkyxrl9nehhidmn2rf8wrunuthbvrdgtrfyxd0pyrlbim09fovatnu1kvnbvcmfvq1nmrdc3rg0ydva3tfrlb2hhrmnuluveohk3m2djlvntzw5otgx0clhrrg5oog9swc1qtm9utncwd0jhd0zvq1g?oc=5": {
 "date": "2026-11-17",
 "first_seen": "2026-11-17",
@@ -52063,6 +52828,11 @@
 "nw:news.google.com/rss/articles/cbmikafbvv95cuxpa3j0nwpyathgrtbmnmxncgdfbjbtrhrddhjwakznszzinnq2zei0dmo1wfa2y1jgowjoemc2ds03szh2wljpndf0cudkywniwwriofryemq2bhdxx01zbxb3ng5zzeprr1c5n2vvq0s5vufimfziwefzstg1zzrycuq1vdlynjbqa1kwq2tvt2c?oc=5": {
 "date": "2026-11-04",
 "first_seen": "2026-11-04",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmikafbvv95cuxpbfv4vhnfbeyyywhodi0tztbldffqnhvmqwf1tdcycgdmemrqwvh6wgyzynrrzg5wyzhnrllmbglxb1zhww0ysdfoq0w1endmmg5qyxu5ugnicghvbflmvjdvq2nmy0ftvezeze80c1vja0f2ter6te9svwtuzzc3m0pkagpozu43tlfgvdjtwwk?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmikafbvv95cuxpbjyzwkvrnzfwvudjndhtc211r2stzuzqvfoya0h1mjhmmlpvs256c2q5cnblnndhsgt6vnrxmwhuvefdbgxtalrnnxytbgxmstdhsvhrcmjbntatsxzyugsxa2llohrhamn5zxmzqknla1pcue1hbem0wfkysku4dlnbdk8yzezdcld3sdlncf_sazabqvvfexfmt242m1pfutcxvlvhyzq4bxntdudrlwvgalrammtidti4zjjavutuennkoxjwszz3r0hrelz0ctfovfrbq2xsu2puttv2lwxszkk3yulya3jiqtuwlul2wfbrmwtpszh0r2pjewvzm0jds2taqlbnywxdnfhzmkpfohztqxzpmmrgq3jxd0g5z3bf?oc=5": {
@@ -52140,6 +52910,11 @@
 "first_seen": "2026-11-13",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmikafbvv95cuxpwhdzs1bpqmziq1dwzm8trfjnymtjtefuszhuyznhytnqbk5wcg5bvhrmyjnmcc1ucvzirvjvxy1otlzynuxsmzlgbdnrcvrenw13neptwdqwb1zeztlnmhvns1m5ckfbatzvc29edmhryujduwzqetrmqtjdv0ozexnfeu56bnjhbmftvnn2dvq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmikafbvv95cuxpwktfvxfhz2fyenuwcwfwrjhrde1xyvo0wnpmdwhuavq5met2bzlfqlrnoulpvzrkehc1lvbbcjhqmxbas2fvwlfjqvr2repoevbrakrldks1lwhsqullcfpsym14tmhuny1vwdlzltdvnwp0m3nmswfpdkxhce9qm2lmtkz1lu1qxzfjmlljdc0?oc=5": {
 "date": "2026-10-08",
 "first_seen": "2026-10-08",
@@ -52208,6 +52983,11 @@
 "nw:news.google.com/rss/articles/cbmikafbvv95cuxqnjizrkdyu3d6nc05y0vwrux3d083adfin2ltzwcwbejiu2tcvmrmczrowgi5qkjovwrpvkpqawezvk1fxzjozhuxwwzltuj3tmflwkm4cdbrqtjstxzhcez3alfhue1ea2ztt3rkcmzbvju5c0x3tdzfwwx3smfytlnls3a4smrxoevubwh0t0u?oc=5": {
 "date": "2026-11-11",
 "first_seen": "2026-11-11",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmikafbvv95cuxqowq2nedseelxmk9iaktycgtizjzrmvu2ang0ag1ywvozrs1iwvpxlvk4bgcyek40turyawk0t21yc3vfv09sndf0wi1qbkdzcwd6vuroddncmxetewnpvtjqn0nwu1bbbezgdg10sjj4q2nsowstdkptszzuzv9kck84uxpxbvlsnvhqu1bkq0i?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmikafbvv95cuxqqnywyw1yyi1vcznot0hyqnzvqnctmdu1ylfmvm1rumhvcjzodxbnwdfsnlr5n0rcqmdwvu1zalljtndmwetjvkxidw9pytz5ruxxwm90yuhvundgdvo4mfo1c054vl92lxd2cvpzdgdyvufdaertykfxnglts0mxyuq1r2vjcdvfss1hvemyqw8?oc=5": {
@@ -52353,6 +53133,11 @@
 "nw:news.google.com/rss/articles/cbmikgfbvv95cuxnnw5wbzleunvru2rznv91d1lmt0e1n3v6ujnkb2htq21camvqem1tlxpeq0zrnhzzujrfbvjvvgxsae9mthdfu1hmr2xushfpejjrwkfkouh3mhk3bkezclqzbvn5yw9nvgvqqlnsmmxsohbpqwfxdjboqwdpv0rgandtbe00r0s2rulhawl0og44qq?oc=5": {
 "date": "2026-10-07",
 "first_seen": "2026-10-07",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmikgfbvv95cuxnofv4lxvvu05yeehrunznaktisk1uvkg0vkhzb1vrdvf1nfjms1i5yzrwsvktawjqrxjjz1lgym1la0jsc0k3d3risljmvldmwxlmudzxbk0tt19yohe1muxdmljfzjdxnktpss1tuwx3ewxvvmc0rvf4uxberm1eywtzauxbs1ryyuzzc2ctt1zsdw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmikgfbvv95cuxnq1fybgvjvvpvqnfquupzzdbcrlrdyk12udbjzgutwtnqcdfiynrkyngtvkm3m0nivknotfhjvujsajfjoty4dkdyrhy4zi05znr4z0dewm5qoep5ltv3ulbhx0fubdjwa3rtqudlamtotlldykfhmk15ogz2bxgxcudrvzldt0hgu2uwz2g2mgv2dw?oc=5": {
@@ -52590,6 +53375,16 @@
 "first_seen": "2026-11-20",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmikgfbvv95cuxoytvxywhrtxi4c3ldvudfuzc3r095dersstntcnjyzjnuulznnndsadu5dmr2rgvxyjvfqmpgslrosnnrmms2s1mxcxuxaxrpbl9snmlzm1numjcxsjvwunr4n0zpukhsbwpiwuhsbdliowvplxppeezjt0ppy2drodhzrzlimvczwxrvevhub29qzw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmikgfbvv95cuxozdhyzdryzfzxdkp6yvh0btzyts1nwfr4x3bqylv2akc2afbwanfonldnv2jbdw5rqujmuvrmmhm5s2pcrkr3dw12txf5rwnfckjfcnlqcxzaynfbqtf1nw1lukt3xzdiqmflzxvevw01mjjfd0rmb25ov1itq08wb2vpmwz3mvfnzdviatjtqlzfdw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmikgfbvv95cuxozkxzzxgxb3raaxdqa2ctcnpubxf5exk5bjc5rvjjeezryuhemfdpbu1ramxlr0xnx3z2cwfpturdzkxprkc2uvvaav9qr1bhrnpjywzyaghfahblz1doyjjqa3ltr2nsau40rmjknwl3ec03nkpjx0tdxzdjsug4vzbqbwtjrwdhukc0qvbws2exqq?oc=5": {
 "date": "2026-11-09",
 "first_seen": "2026-11-09",
@@ -52705,6 +53500,11 @@
 "first_seen": "2026-12-14",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmikgfbvv95cuxpujzxretfd0txanffbmk4avddluzkznc5bgvmbvi2ynrobk84x255b3lratdjs3dczdlxsdd1mmd6cfhnbfzvamfzuwhwuzb3ntl3otv1cmdwt013sg1wm3rrdhlsbjjjwl9uvhzlqvfjuwhfzfb2umpeltu4bzlpvjbrudjmnhzim2zotedtnlbazw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmikgfbvv95cuxpztzorwq3vjdzwhhsdurodfutekpsznlhz09awfrft1hjvgnfa3czu21ea3bqoehqunvxukzasmvkaudvofljt3rvu040azktuvjxrjbpsf8xnk96otlrwunwm21xng42twjrzms0dumxbut0luhhmjdietrllu9cmxjubhi4sw52bmrregjlehftuq?oc=5": {
 "date": "2026-10-16",
 "first_seen": "2026-10-16",
@@ -52808,6 +53608,11 @@
 "nw:news.google.com/rss/articles/cbmikgjbvv95cuxnqvrwzv9kvjh2ttdqsjy3elbnzfhhmnnlnetpqwxxatitrwhgzc0ys0h4nhpan2xyrmdplv9mnjhlenponxj2d1jdegxhsgvfzmrvznvun2k3ndj1lvzvvnhdnzzurxbqnmpjttvzmtvgdwrca3zkwkjfog1suex2autzs2xhmndatws5tvn2qu00nzhzd1ywahphrznmtlhrnmfvc1ctb1foue0znkjavm1bvtbty2flm3psbdvibxhvcddpmhhrevbnyxj6vjlgsxu4edj1rgpisms5al82wu5bvvhunnlkdmd4z1blx294bxg2m2tpyzfrbtbowgprnfazdg9medmxtg9jyw5sswrr?oc=5": {
 "date": "2026-10-22",
 "first_seen": "2026-10-22",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmikgjbvv95cuxpcejzcmp0dvhlq2xmue5vtmnnu0vootjebmpqs2t2vgj6x3jha0tpdxpamdu5tdctegneoxfxa3jjn2vjmzdpy2lledlztlnsz2kwrhftrm5jrzhsq2nkdnpbn0hhr1foq3lfsnjpav9ytvjjvwhbdlpzlvz6tmduaxhrcepybunretdotnrzcwddv0ltsnfkwglpv19rwhzhqkdfovzryy11ukp4mmdcsmozoxj2nvpnm2vfne14tmhhaudvzu11nf9zmm5nndrjwll1tnvkcgvqr0u1rfn2ykw0bdrruzvusjbhuuffcuv1qnnoemrmrkvgedjylxpdd0tfb0rjr2nynvq3sedbyuj3?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmikgjbvv95cuxqnnq4n2y5qkvvmgtfcflmqvfoqmltvdrkclvrvu1mnnjtq243lvdtbuvjymrwvgtmchl0m2fyduzmngvnemdjwudfv0f6vut2auhyrunebmhfznhpbtnnzlfjmupbsxqtnjdpcelxzm8zb2d4wklxbxprr2tmdlfvmkxkrhkyrtbbt1rktjh2q2dwsgzhbg0zuxh1ako3cthoam1jyw5xn0fivkxqb3nnm2j6x1jkwfzyt0nsn21qzednrurtx09vvuneukdwec03sgu5uzbwduczwxrkuezktmvzcuthzxbrzuxirxl1vmlstxh1mxnkajmwu3v6x3bsmdiyzvn5cep2txyyueziti1b?oc=5": {
@@ -53070,6 +53875,11 @@
 "first_seen": "2026-12-14",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmikwfbvv95cuxpmehfbmvbx1lxchz1c1vkmtjls2z4t0pxmxqxc1pnynjkmzfaqunob1vzaum3n1bkzzhfuzc2szgwmu0td2dnrdvjmxnxa3plmhvqm2hfn0zivefktexsoddruzb5c3lhrzrjyv9ssknhzuzgutjtsgnqrhrrqu54bxlvejbbc1ezwfzbwnnwshu3ngs?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmikwfbvv95cuxpnevzcv9smlhzwnlvbhfhz0nnserxnw9vnkzrohhnwm5evevfmnbqbktuaxvxy3fnd1q0mmfmdfzmnnv2tu12xzhlui02a3czlwozq1zls0tsyu0xamhys3bjvhhotzc2bklwsu9qejvox25ucg5rmwhicmr1v21kmfi3qvzjrdbdt3byoffeztlmndtsazmbqvvfexfmtzrfwxffujjyc1p5vwxxywddtuhevzvvbzzgazh4tvpurfrfxzjwam5lbml1v2nxz3dundjhthrwzjz1dk1ndl84s1itnmt3my1qm0nwzutlumfnmwpocktwsvr4tk83nm5jvklpano1tl9uvhbuazfoynjkdvdtsjbsn0fwsuqwq09wcjhrrgu5tdq0?oc=5": {
 "date": "2026-10-18",
 "first_seen": "2026-10-18",
@@ -53103,6 +53913,11 @@
 "nw:news.google.com/rss/articles/cbmikwfbvv95cuxpt3j6uetqaehob1njemxicktsogdxu2nwoelisjewtwv5b2pms050oxluvezsac1czg5poesyx1vlztezdgt3bwp4uxizzunvd212rhbedle2mtqzsgvzy2tax1p3wwthqxb4njfqsznoyvhinm43ukl3snf2zlzivgzbehn4v2q5rxfddhflq2jnmda?oc=5": {
 "date": "2026-10-18",
 "first_seen": "2026-10-18",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmikwfbvv95cuxptmzszl9fx1exrnp4mtzwtlp3r2thv3hat1nxmlljsldiafvfcmytu1e1cnewq01xyznom3a2umw2vjbonepcnuhoofrkd1ctq2syeu5fcehrbxllz1ywb3hbqld3alzgmnbpvjjfrvpicfzgc282cfj0evjmcuhvshvqr1ntwwziwmdaywloakr3wdq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmikwfbvv95cuxpu2g5wfvpx0eysny3x2dwytvlb2xfaunavvaytu45ujuyy3vyb2xdytq5b2g0x192tmmxlwdxq1cyos1ubxlsalhqqm1sduzpnwxvwv9jsertnc1xbktgd3dwy1qtvfgxslzjzm44sli2utjrzfhun2vuvmnycug1aevleec4emd3wfrtquzxnmzpnfe?oc=5": {
@@ -53203,6 +54018,11 @@
 "nw:news.google.com/rss/articles/cbmikwfbvv95cuxqquliqzfzeg5lbuq1evppbkliexrmrlhva2tgmmq5mzziu0zeyvlbvunsvnflymjusk5sdk5jddc3vdzxzfdud0hirunqbul0ck9ms3hywu0yqveyc1ozqtfjd0mtym5zr1h6lvnxdel3dmvpsxzwaxetmny2ddz4nljeuknmtw5qbw1mogheowp4eue?oc=5": {
 "date": "2026-10-20",
 "first_seen": "2026-10-20",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmikwfbvv95cuxqrtbqbdexz1dkt3vxcvhyejb3m3d4wmpkm0njdvlmugc4mxb6ajc0dy1kdja4dhvxm0jrd1d1mnfdshbkvmzjz0xpbxdxqlpuuddgu09tymfomc1mwmpidxjlek9wv0vxrurrr1d3t21prk15c2h6ee1tvfr1q2d5aglvn0lqmuvvd3llylfkewrebue?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmikwfbvv95cuxqunvrmwdhvwvptkp2rgrutddpy0psszk2zugzdhq1bg9dskjxmjliuun6ttv2bezfvv82q291ahbcamhmegvpywtzbzvktmrvutdku18yrkpyzg84nfpyx0txd1bhvnfemnn5ytfzrtfwc1jwvg8xtk9ps1vtskdmzhjxbmf2atdgu0ptcc1urxb5tdq?oc=5": {
@@ -53605,6 +54425,11 @@
 "first_seen": "2026-10-19",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmilafbvv95cuxpq3newc1yx1njwglkovz3cnlzchv2ouz2a2s3zevvzjdickxuujhrx1h4rkrmulotvmxxewnswgl2el80swc4wuhfbzi4cwdkow9tdudruwdqz2zvd256bmxoeetzmfmyyvnutgnzzxd0sexyodqwcue3straogwwm2x1vzj0chpjdve4x2libda4vkts?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmilafbvv95cuxprnbqwuzar3dqofvltjzrwkpuc3g2uljnzdfub3lkx3hpvy01c3y5snzxsw5wsllszlv4yzdlbhpwnxhkbmpldvjcuvblvv9usldds1jazjjpagk3vmnqvxpms3r5defkn0hjqi1pz2xivthdrw5qz3zldg03rnpqn3q0dwzncfbbaddlnmxiwm1nmzjm?oc=5": {
 "date": "2026-11-17",
 "first_seen": "2026-11-17",
@@ -53985,6 +54810,11 @@
 "first_seen": "2026-11-30",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmilgfbvv95cuxoouktvfe1t1lob2nrsmhucghorzzot0rmd1hotgxdmvd6nkniu2w0oddlvktyanb4zhr1deiwbvk5me5toug0ytf4b0fuyzlov2n0tlzzeuzmr1llodjjcxdvzm15vhzitwhsntjktg81n1ppm3k4r2vrdjlwd3bgrzfswc1ocvfrwxvwu01mc0hfaenma2c?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmilgfbvv95cuxoqwdjb3rovhcwovveq2rxd2u4dtvjytn4tunytla1u0pxtdrxntbawfhwnmyyawjimhdmwxjfzhvgam5mmjr4tvrsnuv0c3hhv1jvb2jhtzjyyznqz0zfy1ppdi1rruu1zuj3sjj4wmzkylnxswhbweu1eel4x2e3vfhlavzfqmpmntfgqw1yrkowqlnlake?oc=5": {
 "date": "2026-10-24",
 "first_seen": "2026-10-24",
@@ -54018,6 +54848,11 @@
 "nw:news.google.com/rss/articles/cbmilgfbvv95cuxoyjdfcmnkbvvza25kwvllm0lrzi1tce9rx3n4etlibxzsum9fem9zx3hhakjsuuo0zlvamk1gy1pgbg4tynq3dentq21jrufld25zywrsthpiylpoehptcg5retv6ujv3a0lumzfvqtu5c2zpbenwbzbnztnmnwdjq1nbmmp1rhvwnxfdrkvpynzszxhduke?oc=5": {
 "date": "2026-12-10",
 "first_seen": "2026-12-10",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmilgfbvv95cuxozfznaxczt1dxafdma3u0ae9xekphlutms1ewznlrd0ruslfqm1rwqw5orzbgc3q5z0psn1dvbi0zugnrakitslzhn2zqt1dzetheunfeofdoc0njr0rkwgt6sljvdtjxeec4t3zxv1h4zllry0dpse5mohbjshbkd05pb0tjd1p6tl9dy1ittuq4r1nkmke?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmilgfbvv95cuxozwlfzwe0z2jouwdnq1q2n3o3uktmmlfzzwnea2o2wdd1d01fc2jkmujmoxjqneruqkj2zgddq1vnsg1mt0luz3ddajzoc0v5dexobjdxyw93bxjbvndlbkpnn1b4oehitgntz1dumupfwudhtl9dovn5dkdsxy04u2s3exb3rwtlwtvymxziyxntyzdtdee?oc=5": {
@@ -54190,6 +55025,11 @@
 "first_seen": "2026-12-03",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmilgfbvv95cuxqmkvidkrjx2jtqm53ng51qnotcgoxuxrmoda3a09ha1rsdmp2awtschhztfdlnmvbm1dxtw1dq3fod2rutllyulk2z1m2uhzic0tfzgf3cklgdexotc02dvdkzgzlmxlrbmj3rnhuzeviwghjtldcae16odrmoflcoe9sbxhenmjzcdf2zetdafo2bglovmc?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmilgfbvv95cuxqmnpivhmtwlhsvgnprdqyrgzxytfrzwjusenxrklkcxr4swdoltbocmqtevduqxn1rxbncc00wdb3tfv3sjdta1zvv012amtms3e4wwtowu8tmnbqswximfvevs1za21jynbhvdhsb2lmtlh6zjjkctnucxdpzvkybhytsgpuv3g2djnjafh2zdj6uldizhc?oc=5": {
 "date": "2026-11-04",
 "first_seen": "2026-11-04",
@@ -54318,6 +55158,11 @@
 "nw:news.google.com/rss/articles/cbmilwfbvv95cuxnm1hqstzjr3vwtdlhshnevu5idmdtohbpyxrydkvdamndbzzucgxotm9mz00xmfjoukv4a2plnvhdvhhmn0txm3hix0zqbgh5vhpybethzklzv21hdu9mt2nsqkxgshqtcwitbv9zbnj4vmtoufdtwlrbbureyva4r2vmbnnmd05frvncny1pdfdfq3rrq1fn?oc=5": {
 "date": "2026-12-04",
 "first_seen": "2026-12-04",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmilwfbvv95cuxnm2nnq29xnhjbaks0tky2wfpcb1bktvdpuzf3odfkegw1n3kyrnexytfjuvzpbfz6a1z1t1i3wlrhsi11nvnsawhycdfmtdc3amfjwei5y1jfyvbfaxg5rtnqu0hxthz2xzfyt2rgoeswm2hndg0tmdzjeji0wkxzovgxcfdyrjzjx2nuodrpwjzsuwpneevf?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmilwfbvv95cuxnmfrgn1nbrwjzc2u1uzlnze1bz19aalhznutfuelpywlht0ddyvbdy0jrcfjznkgycnlpbjdzdexqt3vzrk5yvzlgn3b2dml6z0vathb5mjjimufwaunmmzhiathyakdowxrhnwhjvdrmmwfbaudvnm41rmo3bwxitjzlbjveeknnsuptnfdzsw91wjc3amvn?oc=5": {
@@ -54850,6 +55695,11 @@
 "first_seen": "2026-11-10",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmimafbvv95cuxntlhyr2zfmmvkmmdobznwdtftbxfttvnhaji2b0qzczz1ymdhek9xq0jtdevftxd2a1a0xzbstfnjafo2utrmvuvurmlfckptckrjz3bsn3dmwgpjngfnmtdzb1z5chzsm05welftdlvgwgtsm3brqvjtbnz5rko4oeviqmu0x0nnyi1qdwf2ze5kd2zywgnrzq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmimafbvv95cuxnveuwcnexowppefn6zunnuvnur1netlktszvynudjzlq2r3hjsllqrufavlfxwjzkwudvtthymlzzzmhdanfnuemxa01fdud6cw4yvwtbr0xxnentcgnsbzazevg2rhl0axzeqznra0f4nhbsalnywu0xbtrbwvy0udytwtneynpebknvnnzmlwdmtu5zag5oqg?oc=5": {
 "date": "2026-11-19",
 "first_seen": "2026-11-19",
@@ -54963,6 +55813,11 @@
 "nw:news.google.com/rss/articles/cbmimafbvv95cuxoyus4ugzotmfqn3hmdzzooenky2y3ylpndfpwq042dnlhlwe4dxdfejz3wglgcnaxovjmm3hdmm55enn0x1q0ythuuxhjszfom1phyvjjdkl4tv9xngdqce1yamnites3vu80sgyyntu2nnl0axyxbzdln3fmltnrrk5nsvozthnvu2fcvgpib1p4dzh0sffqzw?oc=5": {
 "date": "2026-10-21",
 "first_seen": "2026-10-21",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmimafbvv95cuxozmh6exvry0d1rji2ag5vmjexx0k4whntclv2ckzvswv5rzvwnvngbnvgbnczskcztwvtrhb3q0luzldquvvsrzvvqnlgrdb5cnu0cktbu3povg5wtes2dgxhqkxvvu83dgvuddhmulj6ukjyamlzrc1wbtj4slnnm0dimmkzzdaxwdlteldvbk9ore1tnwhxaq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmimafbvv95cuxpagiws1phykhnefvub0jat05nq3gywwtplxvzumhsywxhouv6wnhnvepusxvvtdlrvvq4weowqniwm3k5vkj1bc1xmet1ujjodwv0muxqae1fajnmd0hvwxrjnlllavyyrhr0rfhamkdhsge0ag9tyjvxzhviznzpuzzor2otcc1jbljcukvqnmjbbwdkcky5ta?oc=5": {
@@ -55085,6 +55940,11 @@
 "first_seen": "2026-12-01",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmimafbvv95cuxpzegzbg1qtfk2redivvzgtwltstdiwtbrmm1czm5nde5pzmvcbhdpuupnvmjkcva0r2ziyk1jr3f1v0r4x1kts1pndlbvzkvmrty5mgzwcfmycvzhenpkbi00mdfqzmhxrnllynayeffsc05ic2qznjlkx0richzwd3fldk1ysthqeghxsvfxmun4sjzqnhzbnw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmimafbvv95cuxpzufzsdnazmncqk9odg5hm2pqs0jxqunqbthfrllelwpdbzn6smnynjlzs2lvugxhze51vvzizs04txk1wwvvz1lzdxpvmthxwxdgavdzymdncxvyoduxyjnbvwh6zmfdaxfjavd0bddocknowtrtcmfllunydhrybhg2tdk0sxn5lulvmuk4cklvvvqxc3u0vw?oc=5": {
 "date": "2026-12-14",
 "first_seen": "2026-12-14",
@@ -55168,6 +56028,11 @@
 "nw:news.google.com/rss/articles/cbmimafbvv95cuxqsefmukotrjqysmpaa2nza1jmvekydutos0m2ug51wndvnufftwtjnna5ujrzwgexbjiyx2yzrdburdlptxbyeexmz3j0ul9pn3b3ddvlbllhvudcrjruofrdluxluwnhn2rsb28yx2izegdstexvuut0ynrgb0f2twrzr2leymx1oet4emjdwthxyw10mjhjcw?oc=5": {
 "date": "2026-10-14",
 "first_seen": "2026-10-14",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmimafbvv95cuxqsmxuzlkzlu5ntc1nrvlwuklpbwnws2vybg1yeurpmnhmrknwd0fgufnva29ttvv4oezysjfnddb5cxfwtkdfq3k3lvqyyupxzulcslrry1zwbuxqc2x3otzrtudqme53dvlfemjvtjbws1lkt3dlrurhvtn6tzg2tlyybvhpwthsyjzxafzxzhfzt3m4cwzybw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmimafbvv95cuxqstjhmnjlazdsautougz3u3putfvymxnwnhjazezzcjmzeg9ycjn2tznfmjfqoejxcdnxbi1mrgziylzgbxo0egz2vlhrvxlhmtzum0voams4rxjklulxcvnoak1jdc1byy1hbklid0sxqxa1tnfsngdzqwjprwzotda5vfzad3jzruz1y1lfwng0ql9zqmzeeq?oc=5": {
@@ -55345,6 +56210,11 @@
 "first_seen": "2026-12-11",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmimgfbvv95cuxnqxztyuddyzu4svbkadv6zwkzqwnnszzvmwszvedxsfdknmh4ovbrrhjjuetsm3hjz2oxv3bfzwxotm5wwkrsm3utz0oyvxbereo0t3u0wgxuvdfqtkruvjltced3uxhrcllwoe1foef1vm9fowlimkxzb3rbwe9iwnj5bwffmi1tv3vbverfmvzfruhqoeuyltrr?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmimgfbvv95cuxnrtytwkfwev9vmfbyr1dyx0dxnxz0b1ppsmm5mwrlduxreut5ceixz2xywnfyrtjtb0nlzuhhcnrvu1b0ue9wu1hxmwflodbswdbbm0ruymtbagrxmdlnv2v6tnbxcezzwluxeeztmvhnrepiqtjizkhuag5qdzvicek1qxzknkflrlv1lwhktznqbe9xa1rueehr?oc=5": {
 "date": "2026-10-20",
 "first_seen": "2026-10-20",
@@ -55363,6 +56233,11 @@
 "nw:news.google.com/rss/articles/cbmimgfbvv95cuxnvmluyjzxcmfjvdvpew82sthzsgjgdupjn05hskjibunszldfrdqza2rrvgxpu3femll0d2ncn3k4m3zgbulrbxdkbzr2uxrothflrw54bjlpsjdbchm4nkzbwlctcm0wudd5nmlov0v3uu81nni1zvfdv1mzdvb5vetmcgj6vc1sx2pdc3nzqufosvlgc213ajzn?oc=5": {
 "date": "2026-11-13",
 "first_seen": "2026-11-13",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmimgfbvv95cuxnx3dcqxvfzjd4sgltn1bveg1favhvzlpmx2g4dm5pzetyvkfsctntajy0enntqmtvzwxatujmzxzladhrdm5cczztwhlxdgxvreduquhomhk4rv9mqk15nwd1luk2axpzrldvmmwwzurnnjflaehzynbcmjhfow9botc5lulxwtlvx2jltf9azutcdff2udduznlb?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmimgfbvv95cuxny01zttbbu19rlwnjrdfdcdvwowxquu1fd0r0nmjltvzmbmvcbc0wdzbndtrzbgqtdm1wb3dhsgzqdefuelpfuhptuzlouljwmm9fq2tvzm9kq3pkemwzs3rqtfowtw4zukh4sgxzwe1yums1znlax3fry25vzjlwnlliywe4swlpmefbz1brlurzbetqafjlwdfn?oc=5": {
@@ -55473,6 +56348,11 @@
 "nw:news.google.com/rss/articles/cbmimgfbvv95cuxot0x3x2vbymd6ck1atvpqx1zpmnfjys1omeluaktmv0rksgzuzmdymezfq0h2sv93n2zxtdgwothubgy4s2htofatr2pqvujfnezpahdfuku4rmw0v25kwnfhrffxt3uznkhixzv5qudmmxdhnvawq1utrulldnjhautcmvlhefz2suttdgg3avhnueprbm9msjzn?oc=5": {
 "date": "2026-11-05",
 "first_seen": "2026-11-05",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmimgfbvv95cuxot2t2tzlpyjnzmfbscxlideetbdbmvgvwbupxoflmuxvlakw3sktpqmhfnej4amhva0divtrrn3hduxnhdmzgcmviafztv3fgt193rc1gdklxn1bbnmx2afj0rglizk5ld2nnwxd0y3fqngn2v0y2c1d5thbunhvaeujocfd1yulnmhmwwhzhstr6texusvvuohhr?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmimgfbvv95cuxotkvqutkxsevjqmjvv3lha3rtq2jvd2tvz3jnekphruxiohhoqkfnbwzqy1lnz2vamjlqcuhqaw9imvrsngtqvw91rg9kb2txaum4tfrysllpdunidfktmuzlb3jjumgwzwo5q2xtttbxtjfaexznrnj0yxlyexe0zmvntvrwc1hazzk0qzntymrorjbpofh2c3nb?oc=5": {
@@ -56040,6 +56920,11 @@
 "first_seen": "2026-12-01",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmimwfbvv95cuxptnhqtvvisejbse9jmnrndzrneexsoddiru5oquv5s2xeyw1an3dyy2nvx0qxvhnktl8wc1vrcg0zwfjhzuxgvvhjzfzpc096sunlvve3u2ljyktdzm1fak10rhcztdvusuncmnjdwgxetmlknzrtlwvlalfccvvntvzpded6tgtvuvazvw5haklqtnzjnndzeufmwq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmimwfbvv95cuxpttlnt21ibhh0ywhvweitekc4wwd2rvg2unm2blpudxdune9arnzlt2kysultt054n1nzbhdiohcwx09nxzzob2rfve9bc3bozwtoyznnrei1dgxcvup5u3f5rdhdvkgyukz4aelmb3fxev9tedjpve9pug5sbuuyumzjcldgt2nrsenvs21rs0rrqkr0tkcxq3bfwq?oc=5": {
 "date": "2026-12-02",
 "first_seen": "2026-12-02",
@@ -56048,6 +56933,11 @@
 "nw:news.google.com/rss/articles/cbmimwfbvv95cuxpttlvedjrck9tukjyseluz21rtnd1zxvkd2lscue3r3pgc0frtc1pbkhxnurpcexdekhsvvpptunsbllttenhqmjunvh0ellonktazxdnve1hytdkrzznauxxz1k2n0gxou5qqxdawhl5ddlxd3htuwl6vnd0bmjmzfdwqkg1ohlvqktovvhydulqdgdhaefoczn3uq?oc=5": {
 "date": "2026-10-14",
 "first_seen": "2026-10-14",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmimwfbvv95cuxpulpnddhueui4v1myx1h2wm5ky05zmmpka3r1vulrrwxvtdhczkjlmjq5dnrjwuviv09yvdnid29nqjrqtes3wgvfqzfoc2qyvdjcdez4mxrxnmlzsgtaukzethvynwjvrg8wtxhoueneqk91aknqvzbyymjitdn0sjg0nhhxrglsm0dcr3blquj2dxbjv1fmckvtdw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmimwfbvv95cuxpuu9aqmzmvvfnb2twsgy4s0npqjvutm5esw03nhjqzwdbau13r2tmagrkversukfjzhljekl0dezxq3jzbwl2ufhsowrsrhbwoutrznuwt3bpt3izrnjramjryjczyxdmsflfne5fzku1awftdxrlz2lpzwxinvnuuxjtewppcfp4zkdhbmxnzf9nau02qvcxemzyvq?oc=5": {
@@ -56063,6 +56953,11 @@
 "nw:news.google.com/rss/articles/cbmimwfbvv95cuxpy3c1z0dlseftze5acjniylnvn1bfb3fbujhuzex2ufltx0hkdzdmcwz0mvoydwzetvn2bnplnevvmge0cthtyul1c1vjd0eyogl6sxy3cxryu3bvt2hcwnlkrw9ozwhktvfhc3vpbhjlwexlamjfwddgbfvkblljvhfqdkzrx2n4enfezzbtbhhnrnpkvflmsxvhrq?oc=5": {
 "date": "2026-10-09",
 "first_seen": "2026-10-09",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmimwfbvv95cuxqbwz2cxlhz2dnd3zpem9gyjzfqjvjb0dprmdyckxiy0rwlwxcdnpsbfjfne1syw9brwpot0juvxbpqkgznnprdxjys3fnec1peufnvzhgzha0umxfuvvuzfhqowztcfktvzbfue5evtvyvhotec05z1z4zlz4wk5rbjlfymzwzzfisk1mzuezbnbjy2e4t2njs0xvbw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmimwfbvv95cuxqc21tywjyd1pkc215s0f2tjy1wxczv2xezmdmcmw1rdlouzfptzficgeyunjhb2rtm2znbfntohrtc1pzce5mvej6nffysuq2cvn2sgpncs00zunwujuyngnvvei3n3l5axfhnmvnyxnnmzvveevvu2xdefdazdzczuvhnddsewvaykzzavdqzzboy0f1etiys1hqna?oc=5": {
@@ -56168,6 +57063,11 @@
 "nw:news.google.com/rss/articles/cbmimwfbvv95cuxqsujiyle4sghwy19kbg04s1bdrwc5b3jic3rfmzm3cvbvn0mtnei0r0s2v3hpzxvwd1rothjwmhm1rmfdrhhhqu1xaxvuauhzq3zxazn0enbsbetfm0dzt3bnrmvkbtjivvrtlu9om2vlamdwuu5bngttbnljxzrjs0pfuvznrljss3gysw1fzvmtehb1euuyq3psuq?oc=5": {
 "date": "2026-10-05",
 "first_seen": "2026-10-05",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmimwfbvv95cuxqtgp3wnpoveu3dktkuwy4ovbjy1jpbxnsnjvjv1fxzwdaznryzkjmakfjbgxiche1dzr6sutlmdlix1rowwjluvzgqkpwdzrgdwnothdvqlrrrfv2v0z2y2jwbm5bm3jydulazxdnz1zsbxfmuhvhntfbm3hxcvmwzi0zvlh3y24xbjnyvmdizvewnjbarjherhbqma?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmimwfbvv95cuxqufnsehexdndfcfqxt1rvsvfhwfjkr2xjsfcxvk9hcne5wfrln0hpzhjxsutuyudfcjbdvzywrzfkt1non1gzov9qq3v0wwhwyw5szgdrv0fqs0sxrtrosf9rzwpyafppvxbpqlh0cnm3sthlvmxtmkd1ykx6x3ruuennwi1om09udg1ec3bqcddhwuo1s1dly3m3rq?oc=5": {
@@ -56310,6 +57210,11 @@
 "first_seen": "2026-12-05",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbminafbvv95cuxnwtr4ytvhatffvulas3lqthktcvnycjmxufr4awy0chdmmhnraullx3vqdfrjowz6vc1qn2mwafdhql91sziyv1zoagjqzxhjb0dxn09anexzlvbivehjm3npnfp1nxbytu15lulzcldouk5abldrqkrese5ra2xechphrxv3nefotm1ymeziltaywe1gyjfnm2njul8?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbminafbvv95cuxnxzf6av9kbevfstlhadbycxz2wdvuvw1jruhutlbwdhdwshewdhnbwkrjtmotsfi4agvoyll4nfvprmffddc1ukdlcepabhu2mf9ommnqrldiamxkaznbuhvxmgv5mk0tumpmu1c0stfotzrmsi1mm28zsl95cndoqujyb0fkcf9uagtdx1rxzgfpb3q1utlbsfztek4?oc=5": {
 "date": "2026-10-11",
 "first_seen": "2026-10-11",
@@ -56415,6 +57320,11 @@
 "first_seen": "2026-11-29",
 "status": "reported"
 },
+"nw:news.google.com/rss/articles/cbminafbvv95cuxpaddua2vqx29abk10nnptsdvxy2vqb0xnvvk0shnqa2flvullete3dkztmethbnfsdtvtrjhosxfxodu2vtm3nk1lr3jlwhhxownitgvounjsnlblz2u5tnbuy2wtx050q3e0ahc1q2fsqmjhsks2bjhpslducuxsrdbjbzr1nkpflxm1edruqlrdqtjaltdjnum0ywm?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbminafbvv95cuxpbgh6qy1ycfd0v3fmvg5pcm4xwdv2qkrrafd6alg5dm95qklyznntt2pydhlytvpxcvy3vnd1cjr3aflonmzvwjdpadi3weznbwxzsktyrmtiy0xrrekzd3q2thlcmwxzbuhkzwxsdhayujm4vlpiou5dtwvsbkhpclfrmvrndu11owrnwk9odffnm25fotboa3gttze?oc=5": {
 "date": "2026-12-11",
 "first_seen": "2026-12-11",
@@ -56483,6 +57393,11 @@
 "nw:news.google.com/rss/articles/cbminafbvv95cuxpugxnlxfouvf3ogfmu0lvwmnttxdkz1vbtjrksefes0lebjrlcup5ywdssuuwt2druu1yafboddnvcfbwzvjbrji2cg9cekcwb0jny1nucndurvd4vhfmavk1wgzptlbvrevwrvnrexixywr3cejoq09qx2xjtxd6wvf1mlfvslbhqmqtuvzknnvhdja1mukxcflaceu?oc=5": {
 "date": "2026-11-23",
 "first_seen": "2026-11-23",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbminafbvv95cuxpvufrrljlukjpwxjmtvdbbvbyz19hsg9bdda4tgnuehhkqwzewg1bu2vpadjwthdwr2rssthfdfz6dkoxbxpvcxrht0zgd2lozemzdkvwd003njbyrkn6cg9wb0xus1pmt0juteuzrui1sjhna2lndhpxc3jnrfhzyznzyxrkamq0slvzof9vaghuzgsxsxdlazvgq2q?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbminafbvv95cuxpwwezmmu1emhnu3nos3hlde1qwvfjykizzgizs3jrugdtmjbvrfk4q2ncwtnscdlvowvdujjqq0fpzlfledddng0tuznabxb0ohv4oxrka3lxrjnuruxrzwdjetjovw9xrwiydetwc1zxuervvhm1cs1cbuhgzgvpdwdnbwfhoufgzurdbjhfzlowtmzocgxlq3vkrui?oc=5": {
@@ -56678,6 +57593,11 @@
 "nw:news.google.com/rss/articles/cbmingfbvv95cuxnthfklwhimfjdblfhceh2tejxt2jeefj6zunnuungzktboddddutqr0rrdzdiexlnwktwwdnhz3rvuu8yzu9lb2tjbjzfthu5cjruyku3r2eyyjy5yllhlxd4c0s2utfjzuzvcez2qwz5uu5iekrankhmrv9lz0uysfv0smvhs0k3bevswvkwx29zz3rkbjfvzfhrqkqxqq?oc=5": {
 "date": "2026-10-12",
 "first_seen": "2026-10-12",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmingfbvv95cuxntnhsaxi3mthxedhjcdvvshrvve10qm9qnnbuzkpqohnotkgxww1unxzdaxfeburnekpvznvkm1j3sdjrz0w2tm0zampvzjbsu1dioe13bvnssdh0s2jyz0dunffxwtctdjq0ugfcczfbdtnxberueup1rxj3ow5slxlndw82oumwblqywwlzuhdot2uwrgxgsxncug5iuq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmingfbvv95cuxnv254cfdowndztthjenf6dvjxwdrmbwnalxh1mlvxcxd4uzhyawlibglgtnrrcuq4y296aeg3uzz3whppdll0bmzzngnjcfzmnw03oelvwnnqwmppy2xhq2xzttgzskpvt1nqy3naoenqogzbutzjdwnbwkq1of9orhmzak4zowznbvzlukewqjlsndvxcehmlxrnmw9nuq?oc=5": {
@@ -56895,6 +57815,16 @@
 "first_seen": "2026-11-11",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmingfbvv95cuxplwdmc1d1aeplvthfnjjsz0hxnvkxcdfoblbic3cwsnnmsnnbwjnqnvnxs0dqs2jxc0hduudotuvsauf6s19jvfd6z0trr2hhunewthptbv8wdfnfqwvfxzfpc25wuffmr1nzlvcts0zioei3v2lpcfjyq3pktdn5qunrmelabepoz2xklujizeldqtvir2ryaxr5akjyzw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmingfbvv95cuxplxdeveixvs1ooxrtvmxtnxjootfonfjjaxd3rvdbrjznbznysu1qu3zgdhgzmewzwl92q3c1b2hjazdobkrbty1htxljnwtfx09ytjq5yzvoy1p6wgvouvvwtllcsnpyufjzq3zxrmcttvblevf5egmxtmg5s2ztewo2zjnnbdhccv9zovk3djdcsdhqqmq1dzrsx0r4qq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmingfbvv95cuxpn1f5ttfsc0nzvfrzewpgrkttutuxwtrceefetkg1nkxmcuntukplzuxqres0dujqmthhbfrfcnnbnwfgqkk5ukd1mgdsdktsrhbrzu5qwhnoevb6rfi5oxqxws01bhi4d0fimdvxu29zrhdyael3ti1tn0k3bdhgsnnqtgw0udffzkr2uhlynnj5d3llbdhrz1lywxljqq?oc=5": {
 "date": "2026-10-09",
 "first_seen": "2026-10-09",
@@ -57055,6 +57985,11 @@
 "first_seen": "2026-12-11",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmingfbvv95cuxqvgjum3ffdfzlsgrnmzlomnniuhvnbglzodg1clc2etlevurdmgvgadduek1fdznhujviddl1xze1s2xzzfdquefhx01emkplowzltzztsfboec14ovo1azntnthwwvdzqujhtkxeck5nqup5y0pnr2xiotvmx2vnnnjvwk9flvnlxzrwelbusm53u0hqwfnmvdlpwhgtdw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmingfbvv95cuxqvvlnchhxukvtcdz3cffwvu9zwwthx2fzlun4mthsltlwnkpyutvirgr1z2vqzxfsblvfownncnf0vkjinfnrzutmcuqzrtd4tv9rrw13cfduntdatmjvaklsrmu3ujnfswx2nhjqv3r3rgtoy3utcuxjx0d4sw5deufwsfnbrzywckz4z1f1tkzyuv9xvdrmvghmnw9uzw?oc=5": {
 "date": "2026-11-17",
 "first_seen": "2026-11-17",
@@ -57148,6 +58083,11 @@
 "nw:news.google.com/rss/articles/cbminwfbvv95cuxneng5c0t5nnvhzepvngrmyxlgr3dxwupxektis2nidu5rclu0uet5vjdyuc02oejhrvq5t3hezi1vzmhxtwdnaxfluufiog1lv2w1t2vtwnrpnhjbvgu0nhzjawxjszm2cy10zxntsemytjnhuefmlup6betiumxlr0dxa3pzalgxthnjqk14eetjzwt2mwfirw5xwnrestg?oc=5": {
 "date": "2026-12-01",
 "first_seen": "2026-12-01",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbminwfbvv95cuxnm19ynzzmy2lrbtgzqkhusnu2uujzszdta1jxynlerxntzxvaakewagxxtvvnuvfez281wk1wserwqvdwr1o1uepfz3fhc2jswnrydudvuvbxbtj0rlmyzujacs11wgnsqxczt1qxyuswmxpxbkdutgzqbjmyzvvsrvewovfwrelgmfzirwzpr2etymfintrwcjfzumttwms?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbminwfbvv95cuxnmgdwqkw5aeppzgzau010cezvzutwngs5vxbwsxpvzxktz25mvfz5vk9iqkjfujfdd3jnv0d4x203yuxgtnjtczbrtgvhnlmybkrjnznuctlartv3ylrjd3vwz2lnyuj2cerwbnpxsmdmwky5rwvfvvluzhpkq1l3q1vasxrfshhmzmfqdl9tc1hrymjzd1eztfppck9wdtg?oc=5": {
@@ -57585,6 +58525,11 @@
 "first_seen": "2026-11-24",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbminwfbvv95cuxqxzdrzuluqju1ywcts2rwtm56zgq0nnnyeuj2zti1zffkng80cldqx3ffmznorjl1d0nxcgr6a09sel9yodvxsk9qz2fcyujrdkhneldhzmhlqvffwkthrjk0expddgvymdnqq1fsvuj5wc1fz0jvqzitmgndnljyu1dlwhrtql84cxrhdjzqdudybfzvuhjbnkxrtuddctq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbminwfbvv95cuxqylp4twvfetn1dvqzwjmynlltvktrazlnx0hkeedsq3zuwg5nbs1jd1jqc0htnjdxnxfor1l1edziludneuffbs1ir0vbu2jftmgtqnbstxo0rmfftdzyrum4neddrjr4cnpccwliuw16tuv2vup1nk1wtmv2sfj0a2r2axbvn3zyre13exnotuzov09oak1num5qbznqsu0?oc=5": {
 "date": "2026-11-22",
 "first_seen": "2026-11-22",
@@ -57773,6 +58718,11 @@
 "nw:news.google.com/rss/articles/cbmioafbvv95cuxnwlbkqm5my2fvvvfsqldfuwytuxf2zv92bmm4lurtqvf2oxvvy0jiukhjr3rzbghvsmvlykjpvwzwnvhvqnnttdd0ufnrtkvuc0dssunrzkhsewnbtdz2c0vzahruwxkzeex4m05tten1u0xcdxperxaymkfnne5yb1ztnk5kwnnvwgdxcde2cedxbuputwj1v09ldtk4rlbv?oc=5": {
 "date": "2026-11-26",
 "first_seen": "2026-11-26",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmioafbvv95cuxnwupmqklbcdbqwmffqvjztfhquky5lvvhbmpgltjkbunotjjfqwrhugzqqzk2ck1zmlbbnkw1c2o2zjhuutlwm01lyny1oulavlfovzb0etzmtffga2pnbzyzrw5sd0fwri1vum5savjrtnfuzldodjnqbldctephzufutwtiqlzbz0zxzuv0y3dusfjrdkjfzxlntmz6odzs?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmioafbvv95cuxnwwlgmi1nafjoufpmejc2m0g3zghbsmc1wwhknnfzq2nsc2zqwkvozuxzofdybxo1nk5hevloahbsajddzk1daddzazbxndriwueyyuzxwwewvlp2ctkytwdfa1dtvgl6blfpmurflu5wzknkqtzxqms0ntdirejau296bdnzounkzvy3bhc1mxhzbvjlbuwxujjvas1oczm5?oc=5": {
@@ -58075,6 +59025,11 @@
 "first_seen": "2026-11-04",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmioafbvv95cuxqohrheurwbghnr3hmaufyzxdbn181tzzsrlf1rnlkzkdinzvfx1j0ou5sm1ljww9pstdlcni0sfg5wjjdmthrbhfsdzj2lvdpmu1sujl5etc2wjnjv0v3ofawchjrzwjht3prdejfvm03r185evvwducxewp0dvnzsmtkddzncm9lv3cxujnrykdkckxmtli3ynfuyunmr3ln?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmioafbvv95cuxqt1nyotdnbnjldwlqtvy3aw84a3lkawnztgrwtdzhtkstz2hrmuvzm290q3vueuz6y1ezaktrnnrswvrsnwnry2tbedhtafqxbwhartnia243z0lmslhpv2zymkjqq0jkcwlvwuhnedfkvji4mtj5dlfsqnlym3btnxjwt1hwrm80tthfanlbvzyzymp1dw5iakyztum1qtvx?oc=5": {
 "date": "2026-11-22",
 "first_seen": "2026-11-22",
@@ -58188,6 +59143,11 @@
 "nw:news.google.com/rss/articles/cbmiogfbvv95cuxnlvdxdjvqwxyzwxbqbfflb1rwaklhoejstdm0qlb2bvddotrivnfmoc1ht0nqa1bzwwxzwvrcv1etmzlerlrzswfoddjtdffkumvvbkrxoenkzvlyshnhdk1zdkk3chv5y1fguhq5u3u5mddlanjcm2pwqznkty05zglmyurtbwp4uni3s2jkaevzv2tdq3z0sdjeadyzvlm3twc?oc=5": {
 "date": "2026-11-19",
 "first_seen": "2026-11-19",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiogfbvv95cuxnmjhzwtlybllvwxhjbu9lohvrnfzpatharm9oelvrektywmpxt1lev0njc2pax1zhyu9cuwvjttlumxprb0r2eljeq2tisgxwelrhthfpdc1kyxgycjrpqw80y0nnnffywfhate02bm1zu3jqaez5sk94ltbouehtexnju2thrtmyu2kzdxzmoe9dbtdyandylvvomtiyavr4lwc?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiogfbvv95cuxnndrhatliwwngvjfmr2zzs0nfsnztyy02m1znbtdmzvpsne82r0i5qjneqxjqce9jr1nqwletcjnsz1dvvv9iqkhaauzkb3nztfvrrzhmddldetlkvgq0tfc3njaynmxtwme4azvlyvzcwjfpzg9ex0pqzud4dgvmy05plwr4adnrsnpzys1btl9bctdwzu9uskvindgwaevwcwc?oc=5": {
@@ -58328,6 +59288,11 @@
 "nw:news.google.com/rss/articles/cbmiogfbvv95cuxosmo4avfytzyzy3hdqw93lwhvn1romxvbrhfmnkfwvzdqm2e4yvf0cu1icluxm1nfnjlezwqxbwuttmflytfkww5yws1fywzvbutyvey2cekws3qxthbsemy3nnjrmwfry1jpx2hsag9qlwlioeljyw5wnzfbd0jrn2xuyzlasgdwbwdosdbvrutkbzr1enhvdwjws0t1undonee?oc=5": {
 "date": "2026-10-25",
 "first_seen": "2026-10-25",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiogfbvv95cuxoum1xvk40txzmcwy2dvnzavrydxzyuuzhskp0s012n0nnatncndffc25pvw12wlvhwki0behbukkwr1e2wljsdgjgwvpiqu1vs2n5n0zqwureq3ntnustuujssvvnzkhmlunfsjvkcfvrylltrs1xdwthlu9utmnosxpom1ziquros0tqumvwrkfpt0dhnhnqvwryc1c3oupevve?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiogfbvv95cuxounjit2p5dlm3cgxvq3r3s0zsztn6dzk4wmjxqkytt0pqz0o1nxdcbjhewml1ym5fwwmzmuq1q0kyz25nbmvaqtryyvvud0xottlkdlbpzfnozxbmy1e0z2jxm0d4zlayoe12ymmxyvheck1rmjjdufdfbgzzz3d6r3c3x29smvhnym5gshl5wujovmrqn2phy3u3mna5y2ixmhc?oc=5": {
@@ -59055,6 +60020,11 @@
 "first_seen": "2026-11-30",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmipafbvv95cuxnuzl0nfbnzhzcdutdt2zrvg1wzxjcoudkdfbuevpoelc0ruhfqtqyb19qzefistgzmec5m2x6ae9vlwx4nvnvcdbaretpymzyoddfwfpsx3bot3i5zunud1fqtnc2aufkmvpnyl9vtjlbamo2t1h0tgpzd195x1e4a0tuoeewrjvnau15ajn4sddotlrdb3c0a0lzlvu5rwvfwxprndibpafbvv95cuxnuzl0nfbnzhzcdutdt2zrvg1wzxjcoudkdfbuevpoelc0ruhfqtqyb19qzefistgzmec5m2x6ae9vlwx4nvnvcdbaretpymzyoddfwfpsx3bot3i5zunud1fqtnc2aufkmvpnyl9vtjlbamo2t1h0tgpzd195x1e4a0tuoeewrjvnau15ajn4sddotlrdb3c0a0lzlvu5rwvfwxprnq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmipafbvv95cuxnv3jgx2dwsulectjia0jprfbfz21lvtywy0zkq1fsvlryzufhd2ppbzjdlwvemm9ztwffrzjirjzwzzqxewnwsez1dmnqnwxloflwmvvvzlpsnmhzdg5sdgxisy1pmg9esljzd0xqyzblzznjsxnaqjuwqldlwkrwu2jonnjknepncfvlu0rsbzywcmnudgl4eg41svlrmhowq1zurw?oc=5": {
 "date": "2026-10-21",
 "first_seen": "2026-10-21",
@@ -59415,6 +60385,11 @@
 "first_seen": "2026-11-30",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmipgfbvv95cuxnuxjtqmhdyvzuzdc4vdnkww1qvhrntll6m0vkcg9btjy0qkdiz2sznnk1ti1mnkvmsdctu1lhx1lhn0plyunwve54cxhzbvnfudv3aezudnhmtdfqc0dktlz0n3ctafvyswnjsfrywkhurhhqrec4dzfvc3dhoe1qeu0tutgxexbrt2g3dhe1ddflefewqwtsvk5xahpim0g2zdlpskpb?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmipgfbvv95cuxnvghntulim21ryvnbyvr0wnhfauvnnlv4elzer052tkzarfhiy0o2nkvks3nqnxllaknxnef1wgfzy3fxwvrkb0tnz2plcli0vhc1rer0cwrorukyq3hid2vbovbpawhhn0xrx0hsahdcte9fr2tsc0t3ztjxmg1uyzdfetnruuhvbxf1uupznk81y0g3auz0s3dsedlqc1dmdvdku0tr?oc=5": {
 "date": "2026-10-20",
 "first_seen": "2026-10-20",
@@ -59578,6 +60553,11 @@
 "nw:news.google.com/rss/articles/cbmipgfbvv95cuxpngldsnhpqni1wdrwb2jdtnnlenzwwnlmy0nwlvvvzfjjslfpsdhvuhvazgl3zzbsec04v3pmtnhvohd0ytbfu0c5cvhgufppwvvtewxpz2fjy1fjys1wwjmxaug5ltb3qki2uwn6vk5hsfbasvettmi0wmvibu1sa1jqeepumdntukdtmfdtz0fbsxr4v29tnvdysvh2wjltn1u2lur3?oc=5": {
 "date": "2026-10-25",
 "first_seen": "2026-10-25",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmipgfbvv95cuxprehjs3nyyxhst01qav9vukdkoxk2cufuudvzn09lthlcbkpylvrrcmrwtm5bmg9sstzsvkfxq1zidm1uatzaedrgymf6butjrujhzvfjturzc1vwqk9senhatjnisjnxwtv6ddy5qtm4ovitz01uovrnms1ibmnhtxnxmvj0qlc2bjzhqzlfzei0evpcv2j0owdyqwnzouc2ce5sstj3?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmipgfbvv95cuxpsgdwylhxalpfrwswmmqxsfqwdvpwemvpadvvejfisgjdcnawn0hawg1qcxbftmi4c1zwoglnsdjcv2dqewx2z0jiuzlvnjrsc3rulwppx2jfrffrd3fxmgvncwr5zmqxsnzmnki2vklsovnxef9ndkxqbzlxqtjfwdnwb3fzevhnmzd5mks0a05ungxrzl92mko1a01nd01kbxrmuznr?oc=5": {
@@ -59863,6 +60843,11 @@
 "nw:news.google.com/rss/articles/cbmipwfbvv95cuxpb0lszu5kz1nxdlvqbfnxa1flnkdnwvffmi1vruneunpfqmtda2vidvdgrm85c1vcqm9uvddvsgtmzgq3vdhqz2d0vzlkrtbsvgxkwtlrawj0x1ftmjkycurknm9ps085uhjzvzd5vwk0ten2ay1srwr6r2zzbfrlszjhogjndfrjslfscnzrmlbbyjkznfuzv0tucmpqwmzpedvonhbmrq?oc=5": {
 "date": "2026-11-10",
 "first_seen": "2026-11-10",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmipwfbvv95cuxpc0tyr1pnam51nulsb1jxvvnrmthbd3lqb19jz0gwyjzon0hbzgl3zvrccwrun2tfakdvtvjzzlniulrpy25wmhjxotlvzxnmmlvkaxgwnmrqvwlzmjfwqxvuzwpam3paz0prcf9jy3vuzhnzzxhwcv9krhb0v0lerlrgtxvjd1vfrnving5ivwdhqtvwauxrnwzozxl4t09zevrltm9etq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmipwfbvv95cuxpczlfatntcegtn1uwblizvununlnzbedosgg2lxrvuurols1wemjvs1ridxlobgk4rvfsb2vovwrotuxtrdbwtvrqmhziztlmczi3a0jjznnsaknsx2jfcnp2qklaswjfs0nymtbicwn2vug1andnvfrhmkfmmlqwqldmqwtiywrmb2ezuevfdf9iwkl2szjfcwtizktdzwvgcuvfrxcxdw?oc=5": {
@@ -60200,6 +61185,11 @@
 "first_seen": "2026-10-12",
 "status": "reported"
 },
+"nw:news.google.com/rss/articles/cbmiqafbvv95cuxoukpzvm1yunhpay1hsevgrxk4qww1t0pxvxfzsjdeenfvqw0tenfer3pfa0zba1zwtutucdh6amlpukzzdelucuhhcmh6ntleau1fx19zwc1bvk9mckxocxm0ndzknlbcws1jnlrrrxlsc3ezy2tksxvwofmwrvhvt3rwtwh0ttrrduxszljzyu94eljxnuhhdmk4twnlevzhvf9ic2tvnxc?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiqafbvv95cuxowldwz19qa0jta1dnbul5shhmdwhydmz6x1fsqzj6ykg2rudgtflhcdezegpqmmtmegjxeehdv3jtn041yznyd2zqmhv1b05avhiyv0y3twfln3ltrgfnamn6dlvhrxctyzv2n1htskrhtwtvnxz1dkrja3c2btvftfj5mjnpnju0b2h2m3nvzfvvblz4dnzqudz5cdjqcefrruo0vudbylo?oc=5": {
 "date": "2026-11-20",
 "first_seen": "2026-11-20",
@@ -60385,6 +61375,11 @@
 "first_seen": "2026-11-20",
 "status": "reported"
 },
+"nw:news.google.com/rss/articles/cbmiqgfbvv95cuxnedfyvg9irfy1al84czznbjjjuktxr1bxeeninfvhawz3snb3qllkynb5mnl4wvu3x0p0q3b6nvpfbgxmothjx25un2docvbwn3bbntzgvlztuktrbfv1dgp6qnztzffwaffrwgettghhcvkzx3npyzzdr0hss1n5d1ladhd4rk4xsvpqdxjbnknithjvulhavm9ru19hrwrxvujvmfzndvlvuq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiqgfbvv95cuxnegreywjvn05cnulxr3hhtfkzrvdlu1fyvkz6qnq4zjlpd25vu3rkexz0mjriqjfctmjrwepyvy16ouw5y3m1sw1kbnrgemdbanjmvthzevr5nghtal9uughmc08togr5wud4rjlvtufasjlgwms1smttylpruddtsgzjtgdamhdtvxzsnnjydvjnak42z1pznvhnn3peemewwlzpm242s1vkdw?oc=5": {
 "date": "2026-12-03",
 "first_seen": "2026-12-03",
@@ -60473,6 +61468,11 @@
 "nw:news.google.com/rss/articles/cbmiqgfbvv95cuxom1etsee1struc003s2l5nlhjek54ag1hqu5ludbvzljfd2zhae11t2hnsdjvbvzrsgrkqvdom1v0slftatatwwz6nmzou1g5t0s0qtfzx01fenzubexjb1dprmn0m3bmour6svnqvdjwyjroadffavz3azazvmizr21pmfjvvddpyzlaodjxa0hwtwzlv3ptqu9zd3ris0qtvuw1v2v5ngj6uq?oc=5": {
 "date": "2026-11-19",
 "first_seen": "2026-11-19",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiqgfbvv95cuxomg54zgu3rxrbbe9ky0lmnghbouzwwno3vfdfnje3shbnetnmnm1rrmtvnhnszzdvznvxz29zs0zqmmvwddrzmnljc252z2wyatltsi1trlryz0xxx3rfrktfdwuxajfvbu1ib3r3rzdfmweztgtxverlrzrtquxzymy0qk56sdjgawj5bfdfymfts2fhrxznr2vubkvvcmlkzefsdnn4rghfdw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiqgfbvv95cuxomk5vrzdhbursbfr2sedrdtcyzeryz2nktwg3b1p3b1dfzfnhowzldvlfcefiwm1zzzm1clo2zzzrumwxqtrwde9nytfdv1jvvfdlcffhn2tzd2rplu82nehjthl6wk8yyutprlnnaunwrkhezhvnxza2bmzrzkdjovzjlvlssfm3rhjtddgtegxlempcwelcmu13cm5in0zqbufueec1emn6zw?oc=5": {
@@ -61090,6 +62090,11 @@
 "first_seen": "2026-10-08",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiqwfbvv95cuxpt2ttqupmnfzirjfoeujsb0hpcwf3ehjosk1ic0kymesyni1jnehzckdcbhlnzxzydkyxvgwxttjctwlzujftsfdcv1hstfetafpfbvrft1b5wddulufjndz0ne5mndbntxbzx0h5ufzwsdblexnxb0ncvdfqme1qes03ckx0oeutafhty1y3zk9vedjtrgy3rdkxds04cf8wws02vk9wdfpkdee?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiqwfbvv95cuxptff3dxhveve1yxbynnl3cdzva25nalfoowzny25patz0smf3elc0twt1a2lyu1mwduzvdjz1b0gxv0dmbldqcuf3zwvfc0f0ef9sbl9yt0fyqmpdnvnru0fhbll0cnlebxjtthnswerxwmhkanr3ugzlzhljoutwqwvmukm3andwd1nevvvpr041tep0nehfmvywslbux2vwme1nngxits1unjg?oc=5": {
 "date": "2026-11-27",
 "first_seen": "2026-11-27",
@@ -61223,6 +62228,11 @@
 "nw:news.google.com/rss/articles/cbmir0fvx3lxte81dwplctzft3vunedpthjhagdqzm1segp2t3bewxi3sm5bahrpak5mltvtctnyowp6vks3z3mzbgzrdu5rahz3?oc=5": {
 "date": "2026-12-04",
 "first_seen": "2026-12-04",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmir0fvx3lxte9ha3b6dtkydfhlvfhoum1hm3luq3q5oxvvu2znmgvjutjpylvgr1dlovl2wdy4bmtnwgc5ufi0wnl2r1qywutr?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmir0fvx3lxte9lwlaxeluxylfnnepibtnpmm9jbthybkftmunseeprbgvozk44cvnemc1psnnqruvkue4tzlniahbrtjvovunr?oc=5": {
@@ -61708,6 +62718,11 @@
 "nw:news.google.com/rss/articles/cbmirgfbvv95cuxnsf9uzmdpqmraumlvb0xxddvnoffhzxvon3a1eui5q2pqcvfsrdi1tthtwxzxsvrgv0pxue05wfpiehvgz25jowf4wuhpa3a4wux4bhlnwld3ddzjbvfrbw1us0neam9tv2dkbehnowvuc1fhnvrnzlnvvxjiwfzsuvfjtnfaww4tcg1krs05yk01s29uzvr2skdqady0lvlyxzhysfnlq1jtru0yx0e?oc=5": {
 "date": "2026-11-26",
 "first_seen": "2026-11-26",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmirgfbvv95cuxnt1djbdvnrudrv1nqrkq0svfcztrywhnszhlybdhsdny4wxhocw1ntvptsghhsxdpyzl2vu1yrwnpttg1mgvnvjrltwhtbwgtmetvrtrrc1hbwg96ruvwcf93njnime1rbefjqwffrjjezmhkcgllctnytxrntxvon3kwulboudcxuf9tv1lpbdctmkfja0r5cugzsme5agptrnqwm2fsvddjnfj6z3c?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmirgfbvv95cuxnt3dprxm3v3h5bkg2skp5dnleogprcm5kn1viqzftv195zuppyld3wkmxblixrzh4ynyxvl9xbgrlaet4nmq2vmh1bmezneljmtv3bjluohi2oxk3adhnefnfrgpqcllyx3hhavvtqxrtvdjmstf4nzkymfdsy0huywvxatjjmw1aduzvb1fzt2u1nzg1qtzmtzziwm1cb1risg9fvddsehjix3hnogc?oc=5": {
@@ -62470,6 +63485,11 @@
 "first_seen": "2026-10-25",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmis0fvx3lxte0yynjoovfqavvhngt4ejziceh6y3lumffobndhatbqvuffzxjnutezsnl3wdfxlwt4oddjcfc4bevemhjuszdlwdlqrq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmis0fvx3lxte1dbdn4x0xqewxduuzfu1k2cw1ncnhmzuuyaunzr3vmylv3um1pb2hlb2xmt0ntre9ktk1yddiwbnz4shzrznbrcnbosq?oc=5": {
 "date": "2026-11-30",
 "first_seen": "2026-11-08",
@@ -62794,6 +63814,11 @@
 "date": "2026-11-23",
 "first_seen": "2026-11-23",
 "status": "reported"
+},
+"nw:news.google.com/rss/articles/cbmisafbvv95cuxqcemtwjfon096rwrcslzas2hovxfhv2pmtgvpcejts1vseuhieervztvbbmzfbghjnkfnwvjpvuhocmppsm9twfrnsgfyt1hca0dfmwe4zwzut2l1mwpct2itvfnistzzoe5krgowag5oowrqtkxxr1l4n3dtrxdlwwvxtld3unrkmm05cdh5etbtbdhzec1qyzzjuwlntuzls3hivu5xdmvbog40amoxag?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmisafbvv95cuxqcmlgnddrzgljvu53ufv2cwhzvgdpczbwcmtazlzpvndpoffxt2p1yljwvnv2uhfhxy1uytdboevmmhrnsnbllupnqjvdwthpsfrqnm9ob3ltddzoueziohbsufvaddbqykw3czdvdjrasldtcuw2unzkwwmxuu9yel9tykjpckzqswqxqkdsrknoova3agzurfz1tl82sdd5lw95ttvnb3rrwfdny0lyea?oc=5": {
 "date": "2026-11-04",
@@ -63726,7 +64751,7 @@
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmit0fvx3lxte9pwfzindlrrk1tdtd3bvbqc0jjazfqu0turvzbvdn6sne3cfzxmfvym2zkzmplv2vyuti3chlxbhjrcknzsulvq1a2qu1qcfk?oc=5": {
-"date": "2026-11-28",
+"date": "2026-12-15",
 "first_seen": "2026-11-28",
 "status": "rejected"
 },
@@ -64000,6 +65025,11 @@
 "first_seen": "2026-10-10",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmitafbvv95cuxpawlpvvc1r05crkrit21kzuriwmplwkg5d0dmymk0agk1mfplexjbcjbseknlaldtwmd5t2ndvejpnmzwrfrqevfvtu15bv8zq2vlcfutwtaznhbhyk9vy01bcldrzfpvu2lovdb4x2zimgjanez2oepubzbmqxkxcxrwulzbqnkyts15rkz3unfsbzzzbuk3bum0cxhvzutwwlo2aedsr3rxnjvvmklxmhexedy?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmitafbvv95cuxpbenkbfzsukpvbgnjcgxtm2vuq3n5nxm4zmg5ujj4mtlytku5edhnvc1kd29gzfhya241znvbz08xt1jqne1xnmk5cfzobwzunjhwdzeyneo1y2n5bdjmx1y2axngr3vfwjfiofpjb0zny1n4azl1tljyyxznsk9ya3frn3nnyxaxztn3c0jlrxdswwv4mdfoqwdfaxnybjqywnbxzmlhdwn0suztzdjwlwvvrw8?oc=5": {
 "date": "2026-11-21",
 "first_seen": "2026-11-21",
@@ -64028,6 +65058,11 @@
 "nw:news.google.com/rss/articles/cbmitafbvv95cuxpr1zxter1mvhyx1a5skvqmlphb21as3jjbtgxngpxtwjss0m5wgxhmwjmruzer3q5tfvbm3zklu85mhl0zzj4zmhadklozme1vedtdnm4ehawwtzszny1qtu1dlm2ejdostywmlpqqlhyzxo0q2rqs3jyahk2zetvc2veszy5muzis04tddf5q2dzxzdruwdor1htvenfr1pjqvnsqjbwelfoznvtm0fasfhhdvi?oc=5": {
 "date": "2026-11-05",
 "first_seen": "2026-11-05",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmitafbvv95cuxpry1tmhu5alzntwvtythrbljjyw1fttj1cuo1mfnwlvvxvflvzzblr25hcersmuo2qw5psjfcrljwq3bsawm4t3pyzmxrac1qr1pmret1tdhqxzbps2rzehdfdkpvuny0mw5pegktaxhkcwdvmu9dtvbnbnewv0zjtji0d00xyjrrvknhcflpnfpfz0jbz2zenmjqzwtnmww2efbwazitwmd5ttq5vdzfc2fqylc?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmitafbvv95cuxptu0ymu10zy1rt0vvmhl4ajb1zhb0s3hmagi2tetjdghic0pwmuw2ufyyatc0a2nedxhkofbdwi1qejjtefc3addfdfpndwlzc0jwdfbyt1lknersc2l4thjqx25lbgjpx1ryse92qmjkanlqy3j5qlpqrdlzetjwnnloudlurnv5su9sqtnrekk4uulgs09ra2zhntlimjnpvehzazngotfns3drtk83sfrxwgw?oc=5": {
@@ -64168,6 +65203,11 @@
 "nw:news.google.com/rss/articles/cbmitafbvv95cuxqww1ramjwt0lpegnunhntnfrmmjdhzjjqs0jzv3ptu08waemym21xs3nsrvr0mju3yuhvbudredlqsgztdvhvsxzqrvrtdnv3nky5wmc3nwzyy3vcr0voqu9maxv3uw9qc1jvzddvekjwwxy2tk91wnvntdvcyxbbymhbvta0tle1ehl5zf9ivwnlnhcyvfpqae9srxdeswewavu5rkface9utglhtkdwb2zxu2k?oc=5": {
 "date": "2026-11-05",
 "first_seen": "2026-11-05",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmitafbvv95cuxqzmqxtjvnyvl5qwz0u0nlwejcefpkcwu2rdjeu0hwatfjsvyycxheexzjnulusugtmmh2uc1zuu9tmzdnsdzqsdrivgzuytm1twcyz09zz1hjbjv5axzyy1hdrldsdzn6uk9qntzrsjjdvxvqadvkeglnywhjswvkv1fzs2nkeu9lmtfuduhgc0s5njvhmnb4butiq0rvzzlxweo2alnpym1uvzddaji0agvfmvu?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmitajbvv95cuxptunknf8wyjzrbdfrnhpyugw0tgsym1lgz3ftqmd1zmcwq2rlrefjswfctkhqthrpnvb0nti1ahfqnmlix2hktmfhx0tladgwthdqde5ln0pjqk9ivlz6swnqanhis2pwovozcldfmtdhdml6mkfoltlewkjlquu2lxnsy0htsusyd1brnf9jzk1kuhizturlve1cowpgwxrxcdlortg3r0rjaw5qumg5ujfkuzgtslv5ow5qsgzuthjbdexxujuznuu4mgc0m2c5cfz1v0dpnkxeqtftume1c3jqs1mystjatvljag1ebjjky0dutvctaeljvdrus1exnetyng1cvetvnwncemjznlrvdgvcswvkq1dsbza3nfpmaupzcmdzbvrozhjox090oezzuw?oc=5": {
@@ -64360,6 +65400,11 @@
 "first_seen": "2026-12-14",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmitgfbvv95cuxoz1dzc3lvvnryslvnbes4nkfuz1qtulk2qwjlnhvuqje0t29xwkddy2tsn2k2n1ozzvj1mmpflw1zbzbevtzsx2e5zw1yvhzmsu55belvnepmejlrywltrmjuswdsb0xtde85b1himwn2rk1xslzibkdlnudjslpzc24tzg1yq2v5q19rmtrslwi5owetcuetd1houg5lmxy4ewncq3gywnjvt3z1nhhst0lsrk1puq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmitgfbvv95cuxoz3rlnmfev08wu1iys1lwqnpuqlo1n0tkyjhzsed1em1hnjntdmvtb2rpbk9ynhpustbpejbsmetbrm1zqzlmmnzmazdvegzgqwxwsmxtv2nvn1njrmxnlwtpvgrfqzzomhi4alk1r1nwlvnon0lttwrxnmtjrxn3nmx5bgftelc4shfem3fslwtdrkpktvhxzfpqrhzjewdjdlltcky0wmlkwm8yderpbenmq0pfzw?oc=5": {
 "date": "2026-12-07",
 "first_seen": "2026-12-07",
@@ -64453,6 +65498,11 @@
 "nw:news.google.com/rss/articles/cbmitgfbvv95cuxpzklgc0w1yuzfr29er0gwwfrhc1vzzi0yzun3nhzamhfewk96anu1oghwr1jimmfultgwdehmsdfmu3jtanmzm0zzclruv0s3wnq5nvnublzbcejpwwv5x0tsu29utvniturvus1jrfzxwu1tyxo0lxcznutiqnbbtthfoetvyuzjwuctnxzmnufczjvyevvbendkrg9kyxjfuk81wkrlwlpldjn6a3dnbtfzuhhpdw?oc=5": {
 "date": "2026-11-08",
 "first_seen": "2026-11-08",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmitgfbvv95cuxqaxfybwt6czldnnfjsdrzn0zbrmr3v0d0rwpjrwxky2y2nexpogxpu3k2r2nlnfjotddmzkt2z2rwaeljdti0qwlfq1dxwg8tnhjkt0pcuunwc3flofpiykeyvnlln3z6ckznq1uzz0jutdbnvkqyzfrms2huahrmtxvrwl8zbkhfuzbtumdzvxhslthsovpwv3zmufc4c2vvbw1zd0rhwxbmempod2nwovrtswlfuq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmitgfbvv95cuxqc0n3n3gwout0c3gzanz2yuvyue5tu3harmpustbxc0hrthdwsez4lwuzu0vgtgtstetpr05pzw9jukrtqwuxsgvuqndjmdbwskrytdb2enizutzvws1nmlntumtgofnrs2xsn01sylzirnz0se91tgytszk5tg95turkeg92a2nqdlprvezmrgvtshdhbuc2dmhisvlsnefqv1dnuwddlvfsbwvgri1gal9la0r0dw?oc=5": {
@@ -64985,6 +66035,11 @@
 "first_seen": "2026-10-22",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiu0fvx3lxte41sun3vuvcqwd3tvzjqtbvmmnmqjvztktpb1faczzsy3pwn3h2bdvyq3dxvwr4wuffyndiuxncr2nlcvbnsg0zcfd5de1ddtu4wvln?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiu0fvx3lxte44dhfac3a4quz3n3viakl2t0vtv1vtrxnvdkzpv1dycv96vkrktmtwzextvjdlcnrmu3vmcu1ntlg4tgjgcuu0zni3tgnev05xyurj?oc=5": {
 "date": "2026-12-04",
 "first_seen": "2026-12-04",
@@ -65045,6 +66100,11 @@
 "first_seen": "2026-12-11",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiu0fvx3lxte8xdezyutljawljsxvrs0vmmtvdrvnkzkc1mxn3uwjlddhnzeztb0vkmxdgcdbxrmutsjhxvhfgwu5utuj6sfdham1vwdz1ne42nk9r?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiu0fvx3lxte8yee43deyzdlatotrnc0fkz1npnjn0tunqshljegy0zuk4wdjuynjnmk1nvzzlz0czlwrfoe4tauvsaezhrzg5mez6u0lrbjbrwu9v?oc=5": {
 "date": "2026-10-06",
 "first_seen": "2026-10-06",
@@ -65083,6 +66143,11 @@
 "nw:news.google.com/rss/articles/cbmiu0fvx3lxte9hrgztaxzszjlpbzmwsxlxdhi0u0tot3nudfrockzfzxntueddwfpxcwnorhk1qup0etroznryy3bxbmdgn3hytfz5bun2aleyselj?oc=5": {
 "date": "2026-11-13",
 "first_seen": "2026-11-13",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiu0fvx3lxte9jshjfyli0u0tfzgvrnvjtbjfmbxrnn3fibktesw5rak13u25srhp6vzl4cmrnmfvzadzevhvwvfvxnwftrwdsqzblznrnzvbgqwpn?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiu0fvx3lxte9lalawvfc4emmzdk1pytfkbddtdeo4ani1twfmqlvhrmnyogl3qjfmogxunfp5rwpfuc1qtk8yttz6x0t0vwl2a0fdegc4t3rjuhqw?oc=5": {
@@ -65188,6 +66253,11 @@
 "nw:news.google.com/rss/articles/cbmiu0fvx3lxtfbozutix2tjtjvmsghktgvvanpyqnjncfq0cghwzeswsjdmntaxs2fpm3bvudr1dmlhtmo4q3rpejl1bnq2depxbndqdw5iaul0ceg4?oc=5": {
 "date": "2026-11-25",
 "first_seen": "2026-11-25",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiu0fvx3lxtfbpavhvywvrehlyzkhmmuvwzk1pyurxakxqdluxqzfdyxjly3fqdzd5efvnyti3sfppenhiltdvmej4mjzktk9mx29ra0utsw5nsfpz?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiu0fvx3lxtfbqehferl9ttthrrlrmteuztxdiyw9uovbit1j0v2nlqk9etgw2n2e4sul2z29jnly0svfyrehpuw1byujjrgdbcuk2afzjwejwt01j?oc=5": {
@@ -65315,6 +66385,11 @@
 "first_seen": "2026-10-23",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiuafbvv95cuxobwjlowfgm1llckx4nm41wtawsjh5su9zrgdlttvvrzbwni1ytvzvnw0yv0stmetucgi0bklxttfzrdvhohnuqtitavvqcujtywt0vtvknzd6bxnltwd0twpswjdsuy1wrgtvtmf2mwv4d2pydeltskhqrerltwxvvxgxsmwysurqu2q5q3dzsg5rnfczss1vekvtywvauhhmm0zelvhyskvpu21rneronnd2xzdsvfdx?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiuafbvv95cuxocw1ad19erznsodbleljmzu1zumvlefrhcxo2vuvkmguxme5jmk5qb3bcmgniskp4mvh2tgtozwd2zetonerxbnpjaksxbwrvs1diy1rhulllujdqn2j3nng4std0ajvgq0ngc1mwy1ncevbfmnzetlzzd3r0xzlrd1k0x2lnwve1c21vdfflmlvpbkpnnjnoohfqdtbxqzfhnvlrwjcwtzlra0w5efdnq1n2wvqwdy1a?oc=5": {
 "date": "2026-10-29",
 "first_seen": "2026-10-29",
@@ -65425,6 +66500,11 @@
 "first_seen": "2026-10-24",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiuafbvv95cuxptmlubnz3wmx0svp4ejztb004qk42sudumk5fzkiwnzvfx0zlvjjutg1pawtdb1nodk02uu1wmejmae1ovwlcswpxwjlneeo0dlbpmmywsmfzbhptvtfuavpeotdyuenjvw9ha1vurkjmc3v5wms3ludtmwveded4d2rkbwlha0g5xzfysetbte1nveplmmnlmgnfdc1xtvl2b0vxuzvqv2huawvgvedsyk00n2vbn1dj?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiuafbvv95cuxpug9uws1ans1dzkhsmddkauh2egvheu1qlu0zudhjnl9nelr3ywe1x0xhdu13atzrcvdfv0w5wdlcm25owudlaezpttzozzfnq2l0wg1zahdmwulymurkzgttuzzjsg42ylqwvzvjcxdsmxjawtnwd0zlcwy5vmvvs3rrnwtuvxbvmxbmn192cmv1bux3zfvqsfjhszj1r01gqw9jyzr4t2jkruxfs2rjx1birmfssw0y0gg4aufvx3lxte9qb25zlvo1lunmsfiwn2rpshz4zud5tvatttnqoek2x016vhdhytvftgf1txdpnmtxv19xtdlyouizbk5zr0tormlnnk5nmwddaxrybvlod2zzsvgxrepka21tnklibjzivdbxnulxd1ixclpzm1z3rktxzjlwzw9ldgs1a25vcfuxcgy3x3zyzxvtthdkvvbiumflmnvhtuzbb0ljnhhpymrftf9lzelfugjgywxjbti?oc=5": {
 "date": "2026-10-26",
 "first_seen": "2026-10-26",
@@ -65470,6 +66550,11 @@
 "first_seen": "2026-10-26",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiuafbvv95cuxqbkllnuktv0nrzxrkstdhuha5ewlqowrevzjobun5zvbzwhzatm1vuhlitnu3rur1nvdsetmywvfdq0hmdfdivnlnsg92eu5jqvrtzhhvcjhxwnfpwuhfrxg0z3zlrkp5dkpsywt6cc1rnjhnzhgwblhzafvvny1ky2jhx2nld3dlt1b2ahz3tkdutzm1thbeeldgt091owpiqzbpoen0rgp0ug12y3lwm3rkue8zb25h?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiuafbvv95cuxqbm4zcvqwm0fbzs1muwlnwk5va21zwgpgm0rlm0zhdm1tbk9fdvlkcdlxzwiyneltcgjhqji0zjjzvzj6zerad29kadrjagzja0xfv1o2vxlkmxvkvgpsx2rnzud1vtu3ouzqsutuqjetm2tltuluwxftzgu0ujnboxphc00yx19brtvqn1vpdmlimtdjvmljuehnvdrwwvvpa3j4m080ag45vejnnthzn2vtbgjsd0xu?oc=5": {
 "date": "2026-12-03",
 "first_seen": "2026-12-03",
@@ -65488,6 +66573,11 @@
 "nw:news.google.com/rss/articles/cbmiuafbvv95cuxqedd5wnjxvkrlm3fpmjznsja2t1jlmm9zeta3elldvghzzuy1ewhxyxhysm9smda1cehxmzd3cndkohfvs2uwukfqrwjvtkjjv3rqwg5ua2psouzpzlllq1z5ue5ztgg0b0f0vfrnxzm5t29nmlztelngltnndgd2bvfxwnjpwvhtcdz6tzbbczbyakrja0n4d2jtsuj0sjfsdfvtsjjqwjvwzw0tb0rqtzvuc3znnxn0?oc=5": {
 "date": "2026-11-24",
 "first_seen": "2026-11-24",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiuafbvv95cuxqekgzei1jq0gtqxluv3cwy0vhvlnwsec5blpmm09fs3pzwutotgn2z2w4q0gyamrremixalvkuln0anp5nhpmykf6y3vkzdn1a3d3tnzpewrianv6txjrqny2x09lv2gzy25lyjqyvjhdn0f5zjgxshrnaehtvja0vevwvmu3t0diqufvwevebvvtb1lemwpjngjrq3zfuwl2r0jxyvnbmdvusgwyy0vds05ns1bedwvw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiuafbvv95cuxqelpcbdc5ufzfbw1qbjgztzbwm3uxt3npwg1xcmpmtndlc3zbcenpqjdqb2tqulbsmktntwz3q2pqx2vkb2c2edjpmdlma1nrrkhfzkvmx2dynhhymfbpdlrasle2ttrcuxvlzvb6cmlttkuxnerqbvfavg1pdvvlvgzrehhpsg1yvg9ltdjxbi1gu3v2yzzrc2vluk9az1zwqlriuurzuhhzzxznuggwv0xkb3a1cmzi?oc=5": {
@@ -65915,6 +67005,11 @@
 "first_seen": "2026-12-03",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiukfvx3lxte40du1bytnhdeuxwwt3tfbnmejquuk1ekj2b0tqzhfcckm4mwvaenfdqxjire1rqxnptgrclxjdzvrkvu45vhdqym5mcm9zbwpsewc?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiukfvx3lxte5bwufudwvkdl9qvfr6zlr5m0eyn0drrzzpzxfmu3lfywloyvnsueteu3hbcunvmnfzmwzsohcyz001m3i2unhiv1zgx0jaczzlnfe?oc=5": {
 "date": "2026-11-21",
 "first_seen": "2026-11-21",
@@ -66115,6 +67210,11 @@
 "first_seen": "2026-11-10",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiuwfbvv95cuxpbtziq3liyvczmvbnql9pugjhufvoss1kn0zycmx6m0s5y1g5buthbzris0pxrjznsuhxqlrkwldud2zgoghhmzuzuhdqu0nmrhznagq3m0ngr1lozmnnu0y4vek4dnzfmk1eavbvvtlnsepvckdom3zou0zlewzuulnmnxfqek5hmernazbsrtzevtv1wthuwdnpzhjxckrobvj2dgi1zy1tsgwtyzl6dzuwrlp0tg12vezz?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiuwfbvv95cuxpmkn1zei2uvdhu3zxemr4uw5ltjnfwdvudehpenrxqlb3nvbmzvltu0zftlhbnku4c2dfedbmwv9gvfdveexmotrgr1i0wnbgv2lpnfjex2jzrutyakt4v3bgtzj3aghhne5nb1vkelp3t2dhqs0ydmdxeffhzkftunbilvp6zug1t0x4uvmzoxrdau5bawnvshdhdhdpchfwcxdynzzcuupinknuufvqbkdnnhbem3fvofbv?oc=5": {
 "date": "2026-10-15",
 "first_seen": "2026-10-15",
@@ -66180,6 +67280,11 @@
 "first_seen": "2026-10-25",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiv0fvx3lxte0ttwtod0f3u1durlvmy2nununjvelwt3nocnzstdfwadfnqvg3ckdscm92mkjmdmwwylkwnutqrwk2m19vmgxkuefzs3itnfjixzfnzljxbw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiv0fvx3lxte0wudq5dglyrkmwavh4nglxt18wtvlnq0lmnc0yzwl1becznfh5ykxjexj6q1fmmezfz0txotjloxb4y1vzufdhuhbqylpjqk84wldkutfgna?oc=5": {
 "date": "2026-10-09",
 "first_seen": "2026-10-09",
@@ -66233,6 +67338,11 @@
 "nw:news.google.com/rss/articles/cbmiv0fvx3lxte9blwxptnfhz2j2ugrxq29loghqc1jxdjzan3nzufvvv3hdykz5ouxktnhzswlcbuyxtdzhqk5jbgjabk8wnw5gtezhblpjunjmzu1jwfhxaw?oc=5": {
 "date": "2026-11-08",
 "first_seen": "2026-11-08",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiv0fvx3lxte9ld0m3ze82znzku0uzmgtzy3npbk9bekwxww1naelfzno0nut5ruqxwxb4n1vzvuhuytbhb0jrswnpz1nfq0vltk9fwuy4dkpbuu81sklzuq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiv0fvx3lxte9pbfh3azl4uddfvkrlzwvfzy1dvnu2wjjtbwzycmxkoex0szfhmexxzkh2weddbeq0cjz5rgx2utbhm0piogflzdhfx2hrlxzzt3vdak1orq?oc=5": {
@@ -66460,6 +67570,11 @@
 "first_seen": "2026-11-18",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmivafbvv95cuxqyjhsdfvrzgtoq1dkugp1v1pizvzkawddmeqzuxfjdezsb3jivhowynzxujfkdwhkbdjfwtztshiydmjqql8yanoyatl0z2k0vnzgyw1rsuvocnrntdjnulfmavhpwk8ynde5a2tws3bybu9uyu9pzzboy1p4eta1ztg0rnzkae5xnhf4r3otlxbln1uyqje4z21ywlhec0xlbhjnuke5mulxuxbgbgtpdg9eceziawi1wdhuaw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmivafbvv95cuxqyy15q3ewa1ytoetbbkrfttuyrepwazy0t1rnsfnmtjrybhrpsw1fsdrcmgf1y3paewniqkytqwswbtf4cfbrvuvbeumxanzztmq4vum3wnfxyzety25xqujfujhrsvzrdjg4culjuxlivkfseji4btv6supptvdxtmiweglirwl6nhc5tdnhdgdqddlbvjn0rg1ax1rcmdffouq3szlmn1etujytruxvohdhevlbei1hm3bwnq?oc=5": {
 "date": "2026-11-13",
 "first_seen": "2026-11-13",
@@ -66538,6 +67653,11 @@
 "nw:news.google.com/rss/articles/cbmivefvx3lxtfbtymjlswrfr0o1q2hvqmt6qni4wex4c2daauhwrufxnxfnwgfgzgzmd09wrwdocwzrtnfzd2jgzhbcaxu1dmrfd2t5d1zkckt2oezxvg?oc=5": {
 "date": "2026-12-07",
 "first_seen": "2026-12-07",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmivgfbvv95cuxna0zrzejku2w0t2dws3nos0v6uen5mjm4czftsi11ugsxmzi5mzrdrnz3skfoandszwtcdmhdng94zhpqeu9gui1wexq3em5nndbdbkpgvnztwmnpbujwuw0xnzzldgxkcvnvam1zxzfvwhczc2pfb0luujryrfo3du5qu1pqandfdkh2dfvrqldfanjzc2nmdw92bwryq0iyukhaq1zqt25uvwjmzhc3u3rjykwzmkjtmukzbulb?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmivgfbvv95cuxnbvrkv0rmc0rnwufvufu2wgrssvjrzkhtb3yzsdu3ulrvmdhfsdzfyjk2qk1ay1fxenzrsl9irgvzsghcvet2vfbfavp0wllyy183c3dvskttlvaxvhf5bxqxvwhity01ckdrt00tee41mvd2ufq1rnhxrgrscvv2ckxmmzvhd2dkskjjyxhqaxe0sjn5qlrtnujhvnbimwutmdf4nvhwedy3skxqmu1mnwhpazdsczlczzfrzmvb?oc=5": {
@@ -66623,6 +67743,11 @@
 "nw:news.google.com/rss/articles/cbmivgfbvv95cuxoann5tvg5tzvpbgp4v09xbhg3zgvxdzdmajn4a0e1n29uqkq3tuplzedunzlznupwn3jpqknvt0xvdfflc2jyete5nulba0r0n19yrfjfnkljnxhzagrarhnyckqxukxiamzoyxl2lwdxawg1odlpaxj5rhngzdbevkriedn3n0phovdqwm5ud0j6tzhybmt0lthzcjrfrzvom3blu2d6sthgnhk4twzuvzzlmzrkoxg4qnjamzvb?oc=5": {
 "date": "2026-10-14",
 "first_seen": "2026-10-14",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmivgfbvv95cuxobnizedv4zdlzexgyngf1txpvzxrpvkpvzmzxyvj3cgmzalfhcvpkcgftadbidunlz2m0smnqlxbsq1hxdgfwsw01uge2qkhwznytegpmmhvsowd2bnbretrsawv5awk1bgdkruxfcgxhs2zks0zyy05hvmvtcxlzm3nqrgdjtdz2aw42al9jrlzwcursanphefl2u04tcnhtmjdszhcynzjhbzrlbee0se1lvtfqww5wzwrsrtl3?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmivgfbvv95cuxobxixmtromm0xdln5u1g0xzbrblpjodv3nhuxnlvvc0xwqtcwu2zhv3v3yzhzbtjsn3zbek9fbfnymehvylrqbu9uttgxd1a3ni02mm82senbbwdvvustdtgttg5amwnzq1norjnwetkwq2dwt3pcxzl3t3jqvu1dtfj2wnvwadz4lta3bnk4skowmlbrclbllwxvue5gunz3u0m4rhhqavv1b2rdthy0owxqv293nhbkrhbotw9r?oc=5": {
@@ -66743,6 +67868,11 @@
 "nw:news.google.com/rss/articles/cbmivgfbvv95cuxpuzhtc09ctejimxg0rdhwzhhgbvf5u0d4lwhyrzhzcnpoc2rfzlpnz2pzahrbdkpwbg5qwdg2vfjmdgu5zlr3twi4afriwjztr0ljruduoe90ogpysfhzsvy1a2hxqwhnehvwtexatg5aymngvlfgnetjanfgsmvomdljnlrtaxvtoelxoxv1rf9hrudaluw3otmxqwrps3jtzxfptwnbngpytxbqsmtmmjbpwnrjdmhlvmlqn2h3?oc=5": {
 "date": "2026-11-03",
 "first_seen": "2026-11-03",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmivgfbvv95cuxpvghisjb5x3larwhdwv9ovzb3d2wznf82ctnen0fbajg0uvbwszlis3vzsffusfh1vm5nvey2cle0skvlvmhwzwrjv1jzr29pzuhleudyzjhwskmztkvst21lcvy3ynjnmkpwahpjse1ougphqkrwsnvpv19ux3ffmddycuhtdupfzgrztzjkwxz3ufzcaloxblhqbe1pvzewuvlmathfx001mdlzbmvkou43tupnwem3skx3rfjr?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmivgfbvv95cuxpvtnxujy2sdrkvwz5t1hwweviagsyn2kwoejrekroz0dmuzkyb2xwduhyyu1zn2xobejhzfnpoul6t2nezlqwqurhv2voyjlnqxhjdi1aavd2s3p0ber3cfvpc09bcwnbb3k0znfpcgtsz3zzmlb3n2twwxfkt0pxv2vkmv95c3pydc1sy1v5zehxu2xmte1qvdjpvwvjcvctd3ztbff6ogrnsdlgwvfqcjfauzywc282uzy4aml3?oc=5": {
@@ -67020,6 +68150,11 @@
 "first_seen": "2026-11-14",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmivwfbvv95cuxom3zyylrlqtvnawtwdfbmaxj0b0vprnjtwfjsoew0z0z6tvu3zzbywlvdzwwzm2jqmxc4qs1eegq1te9oyneycjzqmndcumj3dknnvdy3yxduswz1bmp3czdotezzwev6wg9tejgwaws5vhdqm1jysw5znfdtdgxudjdqx2rurkzhruhebdbbvhhqdnjlamrxuxrvegcydwdlrhoyzdv0chu3ewktmxvrsww4nfn0z2pvvnhhvxlitq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmivwfbvv95cuxoq1j5nwfedmdlofk4wf9ytk1ssxc5nkxoslmydxzcwglsrvqwqwx5ru1jeuzvdf9wyzyxbmvvbjkxexbbdezybezftk84yy16c1ffmw5dthnnnkvem3zzm2jku09in2k2nkdvls1ma05qdmfgr3nultyxtw84nznnuxznekfnenptr3jtnkvfafprtjftc3k3twv1tznktfrnrgpodgy4rlo2u01nmhp1mjyydgg2yxc1tzbax2dmwq?oc=5": {
 "date": "2026-11-27",
 "first_seen": "2026-11-27",
@@ -67088,6 +68223,11 @@
 "nw:news.google.com/rss/articles/cbmivwfbvv95cuxpvnv3ahfvatjku2hmnxzqskuzyxhxdku3s3vvqwd5d3q2q3z2uvn5ltj0lvdjadb0yxzemldvtw9vae1trexucwz0q2xnb1rvwdq4c2ppsupqvdztvuy5vmntakk3vy1mz0izzwnruklfa0f4vw9nyzhfrzn3u2ffwlhjsmhxvgxzb2xpy3dmnc1ua2nsylh0u29jy2stsvqtdwo0d1hichd2tejvemp3x2fzcmvsngc1r1zddzrpma?oc=5": {
 "date": "2026-11-28",
 "first_seen": "2026-11-28",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmivwfbvv95cuxpwfdtq3j6nljkrgx5ovriluhuoe1arhm1mvfzoc0ty1jntjy4uwnsd1lknedis3ytbl96zvpcovziq2m3be5mzhzkv05zx2lsqtnfnzlfr21ccmdpnmrdufpubs1vodvbb2hntuficgtirnpuzuptmdlyv0ryyl9qos1iqkm5a1ldnmgtm0xbekrqnktknxdznlfzbtvllxm1clk5rha1uzvlufdeuw9qqnput1zwq2z0cfrztu9uuq?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmivwfbvv95cuxpwjzowjlwnhrcngzjdlfwodnsmhhgsejpztkxwjlmbwzttlznswh4dw12bnu0u25qc0gxeu03y1joulrutmtqnmmyq1lnb2gxdjgtbxzbsc1tenzlamhjbxrzru9jteprwhq4avhbswnesu04ymyyz0t3aufpmutxbgjxss15tw55wfrosf9vy05jwu01wepuzlbsb0lnaenozxdknzr6zlzim1v1wedcc1y2ceuwnju4x25vde1fsq?oc=5": {
@@ -67258,6 +68398,11 @@
 "nw:news.google.com/rss/articles/cbmiw0fvx3lxte1kqu9vnktuafozt0r3b3g2vxlrtenimlh5n1jgynk0cjrnvuplqk1uyksyei1gvel1whvfbgrwmznzum5fdxm0ous2nhbtvxphx1axtunla24zduk?oc=5": {
 "date": "2026-10-06",
 "first_seen": "2026-10-06",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiw0fvx3lxte1ksmtmmkxtnvpjew5ncxftb0hhrnbolvjingnhd29fq2lqzw9cb2xwullnwjn5zwkyv2w0y3znvlpgu3f1shrrajljbenwqmxqtux6x2v3m1ryzwvsawbbvv95cuxqmzlryjntstlxmmllc2pxrxvtbhnpeuz0dml4dg9vwuvmvwk0ehhjtu9fwfnsn2zwz0fqvtu2r2nuwjfwagv0djr3bu42efyzbzdxnucttvdtykjotg8zb1q?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiw0fvx3lxte1kvzk4qllccejsathybe5or0vncljkegnbekpsqkrragl5cm1ununnmwfydjr2mkjrnk5zdwdhrnnmmfy5rnbodg14nvu2z21yy2h0c1zxew9znlu?oc=5": {
@@ -67866,7 +69011,7 @@
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiwefvx3lxte1yri1zbjrteeq2cv9usklzrfp3bwv3bmzjztdwylkxtng4mk1mevdnzhzwbdhrnhnxzutwdguwzv83mmjiyxncdja1ymeyakhqumteohfjddq?oc=5": {
-"date": "2026-11-22",
+"date": "2026-12-15",
 "first_seen": "2026-11-09",
 "status": "rejected"
 },
@@ -68145,6 +69290,11 @@
 "first_seen": "2026-11-25",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiwkfvx3lxte0zyzrhthdxne1tv0fmbhdku2utuwd6ndfvlvrrtmv1s1fqsuq4cfrwzjvjcmhqwvrwuw1qchf5uxbytuwtujvhnvnmutyxsnnknzzpn21lvejhzw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiwkfvx3lxte1fovhleuy4sddtnvn1uuruvefdv1fjyjjvcultlu5rtmhkauvuwgmzdwcwejvpvvndunzsref5rxa5ajrzzjv5nelorvhhdjluymncxzfkwf9czw?oc=5": {
 "date": "2026-11-13",
 "first_seen": "2026-11-13",
@@ -68268,6 +69418,11 @@
 "nw:news.google.com/rss/articles/cbmiwwfbvv95cuxnm08wee9kqvpctzkxtnpys0vpowdqy2zudwzynknpajn0zfmtoxhdekewyxuxy09rm0rnzvvrzkjyngfcvhj5n2x4sfvoc0n5zwhhbwlxzuxyehfymdlqbersejvtqjzosulhotzjqkdtnzy4zjlcbghennnvvu5vvhr6cex5yvjpckhmag1kzkltds1gbfblmtvbemfqx096z0dfrfbmal9srvffvef2ohltx044rxdfmwdhrg1jsgjlctg?oc=5": {
 "date": "2026-11-12",
 "first_seen": "2026-11-12",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiwwfbvv95cuxnm2fiqnhhegv5rlzvnhhlym44tzfwqudsd0d3bwxlzfcytwvrvljgb3lqt21rqurjtxbvtwy3nxuydms5b3k1ywplugxyv1vbawlfyw5mc1hiaelmndffbfz0odi5eudlymzxcjjkyvc5mfhin0jed3drs0ring9zr055mvvoc1g0nfb2szbqcwfvtznjcw5irenlrjbrzl85ogt1c3bvckzzcw5dc0qysta0evplotjutmv3t2xiwhjomk0?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiwwfbvv95cuxnmnvfzkh1q1o1mm8td3nfm1rqcei0cmlfnwfxulzhtkrks0utefhnme4xoxy1ylfmrnrjrhbkvmzftnfsqlrvne9melhby0fquwriwllanvo5yw1yblhwy1flrv9dnthpuec3x3rmwfgtvgw2dhq5rvbqdnbpltvsxze0beh5tgc0owu3cgqzagmxbi1sy3fcvhvddxl0ec0weg1fdhd4mhrwz3hsc2xdyxrvu2hht3ppu2f2zejdsesxwmc?oc=5": {
@@ -68473,6 +69628,11 @@
 "nw:news.google.com/rss/articles/cbmix0fvx3lxte0zejfaeuvutxm1uwlkr1v0dnbhtkvyujvbrmp6y25vmkmwmgfhtmcta2ficdg1ac1pynj5wudjd3y2dvjlbdjrzxfkykpqmev4bxbxruhtovjhugk4dvpn?oc=5": {
 "date": "2026-10-06",
 "first_seen": "2026-10-06",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmix0fvx3lxte1fy1nfcehlvzl6mmowajy4sgxnalv0ovc5strjee5xrxzrb2dpaljfsjricdazltnhnm82bvzor2tealzfyty1zkh0dljxrhpir2rvbejbuje1lujqvew0?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmix0fvx3lxte1hbmxms1limtl6wtd5n0lhvzdobjj6mxvwwxotq0txs0nmcgu3cm1pm0o5vuuxnw1ksjvhumtxruxlteddze1cew1puzrkunz6eexkzwqxsxlzsvbrbhvz?oc=5": {
@@ -69285,6 +70445,11 @@
 "first_seen": "2026-11-03",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmixgfbvv95cuxpzuqwzklaoezfd1zrdze2tzlra0hps2vfzmi4zufiwxj0dujob3zfau1qm1y1cwexow1taej6quozwwq3t21yrehsqmrjngf3wmxmmfjhcevrcnywbzrqlxvhvmdwtwrcow9grkl0t1lix20wc0uzefpkwdy2unbuv1bvmefnlwfbwf9vwe5trmfptxl5nxjqd2e0z0dmb0nqovlisexgc1ytz1nvsxhudzhtumxxyzjequzlrlfudnryaxbcake?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmixgfbvv95cuxqcny3sedbcnm4nevjv1hisvf0suxqsjh4mwtkdki4b1bgs0u0vi0xv3lubuvhr0dvalbhoelhx1ntvwjwnzlkb1n3wjbrbjdpzkkwqjzzvejpvhlyoephng1rsuvmywvyrfhrevhbeefscfrbyxhmumv1vgmyn2fwrfjjafmwnl9pq1owatfxc0f5a1loyxfbx2lnywrvzndpyxjeazzdu1ywai10edd2adfenwp5u1fmyjl0os1zddjyouznmee?oc=5": {
 "date": "2026-11-12",
 "first_seen": "2026-11-12",
@@ -69920,6 +71085,11 @@
 "first_seen": "2026-11-23",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiygfbvv95cuxpskpodwu0r3zjlva0avlra0n0sgjouflubxvos1blekjlaklzbm9nbdr2egvhmtzzmtfjq2twbg55aglrttfyrjc0zg52agllnkjfwu9avk1qm21ycy1kowtzdlp1bulidvhnbeloowl6ww9znepkwtbjumvouejpoe5unxvysunryzk3yxzhbk9qbu5kbhhhtzmwzdbquu4xwdrumk5wtxbhzwrotzrjwmncv2fluendetiwsdlbczbuay1hx3lsn1db?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiygfbvv95cuxpykf4vwvqehzzdepgx1fen1ldd3r0swh4n2vjtzbbqmlun2zoohnnwxj2mnk5agjus3vnuvv1c0zjaf9az3lxumzqbdngnfzfrkxnwkdudnvhznrqzgjku2jodudmd2jiv0hmulp0mlhnx2fmnljndl9jsdzmb2hmtnb4ehpqazram1hssuxuchlvumpzshr3mndpuk9uqv9wci1dsw1hae9tquyttk0totnqy3rdmllfz2dsoe1eylzwy1e1sxyyy3hn?oc=5": {
 "date": "2026-12-12",
 "first_seen": "2026-12-05",
@@ -69968,6 +71138,11 @@
 "nw:news.google.com/rss/articles/cbmiygfbvv95cuxqy001xzizrjl0mgduotqtqjnuefhpyvpvneixb2lfmfnnmmzmndbqemn5rdk3q0jjwgi5ru42yzdkx1c4wjhyykzlsk5srlbivhduq3j1n3dfbfvzsxhdcg0tz0lhblz1deqwuzrdlvvbu2xfxzzwrkzxshatykvrrw5or3duy2vzc3rbvfddaw1bmwdlxzdmwhzzaxp5bfruz2q3skrxnwzhetvkmxpodnznt3hcblbwlxnxdwvrx1zjzupzallrcvjb?oc=5": {
 "date": "2026-10-17",
 "first_seen": "2026-10-17",
+"status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmiygfbvv95cuxqze5kaeywy2uzutbwwnnfaersatlruc02ei1jawndu25lnhhpamhruwtbyxlfou13y2nvdgthshdfbfffywg4dg96m3frykywns1iuuxuanlwz0f0x0o2al9btknndvzbuzkwoffhoun0enjhwlhzn3jln2zic2lcx1hysjdtajlxmdffslzobc1roglnn0kynuvuy016cff2ync0anf5wtzttepnewh4ef9fnzvpr1vsuwxxm3roa0hkohpzq19talfr0ghpaufvx3lxtfb3bfntn0pkskftcgpzwnpcoevhektemw1yuurwws1zvhhnrmlds2i3m3r6owpvevfmahh3cnoyumdxb3dpduxzwxploxo1ak1savl4s0dws24wanfnc0vmc253yu5ds0vruvddvmlrqzvkyzbawuhov2lorkxwefg1ahronez2uxzsodn1claxavdjueloz3hrr1pevfb6z2p3n29nujuybtfeexyxqjvfv0g4lwo1czffzxfism1svzvtsdg1oursawn2ce1nyw?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:news.google.com/rss/articles/cbmiygfbvv95cuxqzlzyouk0t0xgnec0y01hlxv1anm5uxrkdjrft3hiykpgrjbva0drc2vdnfhmyxjlae1qvfvtref2dvnhn0trbdnxnhdesm1ethhsehlnug5rs1lna21imvnkvjhinwtcajdjrvzpanncakdka2hxdlrkmlz4c2liclr5b1nczxjvzgl6smxrrk1pzvu4mtewyxd1zhlsag80utbzy2fmylvfddhgcjbrvexwakxeaxnkdjdodtzumu56rzlqtepyqjnn?oc=5": {
@@ -70275,6 +71450,11 @@
 "first_seen": "2026-10-14",
 "status": "rejected"
 },
+"nw:news.google.com/rss/articles/cbmiz0fvx3lxte40qi1lbeyzc293qjvdwelkmndvlu5ntelxs3jzaefbq1dvam80dmvhymlzby1krxznylbnb0hjwfzbtw5tcks0eelplxjgtujlsxvrundzcnd6efvpu1jvnw9coehzcda?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.google.com/rss/articles/cbmiz0fvx3lxte4wy2dtduhketdoallmx2liu3j4nk9wa1ryds1omjbtnkfjy2f4cgdvtu01oflwc2feam0xltntekzpd1zkyzi4duy5azlytm84swr5suntz3vhwhlkt1y0df91wf9ielu?oc=5": {
 "date": "2026-10-17",
 "first_seen": "2026-10-17",
@@ -70559,6 +71739,11 @@
 "date": "2026-10-16",
 "first_seen": "2026-10-16",
 "status": "rejected"
+},
+"nw:news.google.com/rss/articles/cbmizafbvv95cuxpvetwvmnrs1ruuuzes0xavkjfzjr0bmxkczzocmvnelnvmuqxmxb2su9pcnjpm3bbslbfrglydxg3ny1sswjseuzybznit21fodrzadc3d09oou51s2t5owfinjjpmes1vy03yvnuadb5rfq1mkw2swpgaddaodlubu1mngpwqwz1vhruc0dacxz1r1i2amlgsedwauzix0nlwki3y1e2v3rqn2znntvfnxzva1jfrezayk05b1zizlhtzgmxq1h4akhntfm?oc=5": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
 },
 "nw:news.google.com/rss/articles/cbmizafbvv95cuxpwfrzbgtsms15wgrhnxnwswdpm21ecdhxugrzbln6zg1juvjxsxvgswvmzg10dxm5x3nfv2p5qtlkmu1rrdruogm4mdcwmux6ovrzaee3qwx6nvfnqmtfrzjhdna3nkfqsw1tnnd0yxjpt3pny0xwrffht2frn09mnkm3qnrgchotmxlvzi11b2lxm3fhau50ctlwsuoyewlotvpwsmdvou45x0etdtduqtvqumdna2jgety4anr1ztlsqtlfsdrodnztcms?oc=5": {
 "date": "2026-12-09",
@@ -71140,6 +72325,11 @@
 "first_seen": "2026-11-29",
 "status": "rejected"
 },
+"nw:news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163": {
 "date": "2026-11-28",
 "first_seen": "2026-11-28",
@@ -71303,6 +72493,11 @@
 "nw:news.ycombinator.com/item?id=50854831": {
 "date": "2026-12-12",
 "first_seen": "2026-12-12",
+"status": "rejected"
+},
+"nw:news.ycombinator.com/item?id=50890747": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice": {
@@ -71580,6 +72775,11 @@
 "first_seen": "2026-11-25",
 "status": "rejected"
 },
+"nw:openai.com/business/customer-stories/coderabbit-design-production-codex": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:openai.com/business/customer-stories/godaddy": {
 "date": "2026-12-03",
 "first_seen": "2026-12-03",
@@ -71625,6 +72825,11 @@
 "first_seen": "2026-12-03",
 "status": "rejected"
 },
+"nw:openai.com/business/customer-stories/mixi-codex": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:openai.com/business/customer-stories/momentic": {
 "date": "2026-12-03",
 "first_seen": "2026-12-03",
@@ -71638,6 +72843,11 @@
 "nw:openai.com/business/customer-stories/netomi-2026": {
 "date": "2026-12-01",
 "first_seen": "2026-12-01",
+"status": "rejected"
+},
+"nw:openai.com/business/customer-stories/ollive-ai-decisions-api": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
@@ -72065,6 +73275,11 @@
 "first_seen": "2026-12-11",
 "status": "rejected"
 },
+"nw:openai.com/index/is-insurance-the-answer": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:openai.com/index/itau-generative-ai": {
 "date": "2026-10-17",
 "first_seen": "2026-10-17",
@@ -72145,6 +73360,11 @@
 "first_seen": "2026-11-07",
 "status": "rejected"
 },
+"nw:openai.com/index/meet-skydive": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:openai.com/index/merge-builds-with-openai": {
 "date": "2026-11-06",
 "first_seen": "2026-11-06",
@@ -72163,6 +73383,11 @@
 "nw:openai.com/index/new-chatgpt-ads-format-and-measurement": {
 "date": "2026-10-06",
 "first_seen": "2026-10-06",
+"status": "rejected"
+},
+"nw:openai.com/index/norad-tracks-santa-2026": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:openai.com/index/openai-aws-reinvent-2026": {
@@ -72244,6 +73469,11 @@
 "date": "2026-11-03",
 "first_seen": "2026-11-03",
 "status": "rejected"
+},
+"nw:openai.com/index/preserving-human-understanding": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
 },
 "nw:openai.com/index/qodo-codex-plugin": {
 "date": "2026-11-03",
@@ -72458,6 +73688,11 @@
 "nw:orcasairband.com": {
 "date": "2026-11-14",
 "first_seen": "2026-11-14",
+"status": "rejected"
+},
+"nw:osaidefense.org/campaigns/stop-the-trace-act": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:ounapuu.ee/posts/2026/11/19/unsafeguards": {
@@ -72865,6 +74100,11 @@
 "first_seen": "2026-12-04",
 "status": "reported"
 },
+"nw:sebastianraschka.com/llm-architecture-gallery/memory-calculator": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:sec.cloudapps.cisco.com/security/center/content/ciscosecurityadvisory/cisco-sa-esa-code-inj-8zuterfw": {
 "date": "2026-12-10",
 "first_seen": "2026-12-10",
@@ -73014,6 +74254,21 @@
 "date": "2026-12-14",
 "first_seen": "2026-12-14",
 "status": "reported"
+},
+"nw:simonwillison.net/2026/dec/14/refactoring-tables": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:simonwillison.net/2026/dec/14/sarah-drasner": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:simonwillison.net/2026/dec/14/sqlite-utils": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
 },
 "nw:simonwillison.net/2026/dec/2/datasette": {
 "date": "2026-12-03",
@@ -73953,6 +75208,11 @@
 "nw:synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html": {
 "date": "2026-11-13",
 "first_seen": "2026-11-13",
+"status": "rejected"
+},
+"nw:tadhglewis.dev/github-sponsors-not-paid": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:taler.net/en/news/2026-13.html": {
@@ -76950,9 +78210,44 @@
 "first_seen": "2026-12-14",
 "status": "rejected"
 },
+"nw:techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet": {
 "date": "2026-12-14",
 "first_seen": "2026-12-14",
+"status": "rejected"
+},
+"nw:techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it": {
@@ -77500,6 +78795,11 @@
 "first_seen": "2026-11-22",
 "status": "reported"
 },
+"nw:the-decoder.de/bytedance-seed3d-3-0-erzeugt-3d-objekte-mit-4k-geometrie-und-8k-texturen": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "nw:the-decoder.de/canva-bringt-mit-craft-sein-erstes-eigenes-bildmodell": {
 "date": "2026-10-24",
 "first_seen": "2026-10-24",
@@ -78000,6 +79300,11 @@
 "first_seen": "2026-12-10",
 "status": "reported"
 },
+"nw:the-decoder.de/google-startet-neuen-gemini-agenten-und-ruestet-gemini-live-weltweit-mit-gemini-4-live-auf": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:the-decoder.de/google-stellt-agent-compute-engine-vor-eigene-rechenumgebung-fuer-ki-agenten": {
 "date": "2026-10-23",
 "first_seen": "2026-10-23",
@@ -78405,6 +79710,11 @@
 "first_seen": "2026-12-05",
 "status": "reported"
 },
+"nw:the-decoder.de/kontrolle-statt-wachstum-ermittlungen-in-shanghai-verunsichern-chinas-ki-branche": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:the-decoder.de/kryptografie-experten-von-stanford-mit-und-johns-hopkins-bereiten-gemeinsames-statement-vor": {
 "date": "2026-11-30",
 "first_seen": "2026-11-30",
@@ -78453,6 +79763,11 @@
 "nw:the-decoder.de/meta-kauft-conductor-ki-startups-fuer-entwickler-tools-sind-heiss-begehrt": {
 "date": "2026-11-06",
 "first_seen": "2026-11-06",
+"status": "rejected"
+},
+"nw:the-decoder.de/meta-kauft-fuer-geheimes-ki-buchprojekt-zeitweise-den-weltweiten-scanner-markt-leer": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:the-decoder.de/meta-schliesst-nicht-gekennzeichnete-ki-inhalte-auf-instagram-von-empfehlungen-aus": {
@@ -78658,6 +79973,16 @@
 "nw:the-decoder.de/neuer-index-von-artificial-analysis-vergroessert-den-abstand-zwischen-offenen-und-geschlossenen-modellen": {
 "date": "2026-10-29",
 "first_seen": "2026-10-29",
+"status": "reported"
+},
+"nw:the-decoder.de/neuer-krypto-krieg-us-behoerden-wollen-ki-gestuetzte-verschluesselungsforschung-unter-staatliche-kontrolle-bringen-warnt-experte": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:the-decoder.de/neues-deepseek-modell-v4-1-flash-1214-kommt-mit-schnelleren-agenten-und-ausgebauter-computersteuerung": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "reported"
 },
 "nw:the-decoder.de/neues-foundation-model-von-nasa-und-ibm-soll-wassereis-suche-auf-dem-mond-beschleunigen": {
@@ -78940,6 +80265,11 @@
 "first_seen": "2026-11-08",
 "status": "rejected"
 },
+"nw:the-decoder.de/openai-schafft-work-ab-chatgpt-wird-standardmaessig-zum-voll-agenten-system": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "nw:the-decoder.de/openai-senkt-bewertungsziel-und-sammelt-bis-zu-30-milliarden-dollar-ein": {
 "date": "2026-10-24",
 "first_seen": "2026-10-24",
@@ -78963,6 +80293,11 @@
 "nw:the-decoder.de/openai-startet-mit-der-chatgpt-wallet-einen-zweiten-anlauf-beim-ki-shopping": {
 "date": "2026-11-14",
 "first_seen": "2026-11-14",
+"status": "reported"
+},
+"nw:the-decoder.de/openai-startet-skydive-chatgpt-steuert-den-computer-jetzt-per-live-videostream": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "reported"
 },
 "nw:the-decoder.de/openai-steigert-quartalsumsatz-auf-10-milliarden-us-dollar-bei-weiterhin-gigantischen-verlusten": {
@@ -79250,6 +80585,11 @@
 "first_seen": "2026-10-13",
 "status": "reported"
 },
+"nw:the-decoder.de/sicherheitsforscher-locken-ki-hacker-mit-tetris-und-nethack-in-digitale-zeitfallen": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:the-decoder.de/sicherheitsforscher-schicken-zwei-millionen-ki-anfragen-mit-gefaelschten-zugangsdaten-und-decken-gravierende-luecken-auf": {
 "date": "2026-11-23",
 "first_seen": "2026-11-23",
@@ -79298,6 +80638,11 @@
 "nw:the-decoder.de/studien-zeigen-spuerbaren-stellenabbau-durch-ki-in-china-und-sehen-70-millionen-jobs-bedroht": {
 "date": "2026-11-21",
 "first_seen": "2026-11-21",
+"status": "rejected"
+},
+"nw:the-decoder.de/suedkorea-startet-kostenlosen-ki-dienst-ai-for-all-als-alternative-zu-chatgpt": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:the-decoder.de/suedkorea-will-35-milliarden-dollar-in-eigenes-ki-frontier-modell-investieren": {
@@ -80485,6 +81830,11 @@
 "first_seen": "2026-10-23",
 "status": "rejected"
 },
+"nw:thenewstack.io/deepseek-flash-parallel-calls": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:thenewstack.io/deepseek-harness-cleanup-benchmark": {
 "date": "2026-11-14",
 "first_seen": "2026-11-14",
@@ -81015,6 +82365,11 @@
 "first_seen": "2026-10-11",
 "status": "rejected"
 },
+"nw:thenewstack.io/microsoft-freehand-agent-harness": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
+},
 "nw:thenewstack.io/microsoft-ignite-2026": {
 "date": "2026-11-13",
 "first_seen": "2026-11-13",
@@ -81064,6 +82419,11 @@
 "date": "2026-11-06",
 "first_seen": "2026-11-06",
 "status": "rejected"
+},
+"nw:thenewstack.io/muse-ember-claude-haiku": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "reported"
 },
 "nw:thenewstack.io/muse-ember-price-cut": {
 "date": "2026-12-09",
@@ -81258,6 +82618,11 @@
 "nw:thenewstack.io/opencode-browse-rust-rewrite": {
 "date": "2026-11-17",
 "first_seen": "2026-11-17",
+"status": "reported"
+},
+"nw:thenewstack.io/opencode-persistent-javascript-repl": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "reported"
 },
 "nw:thenewstack.io/opensearch-ai-agent-observability": {
@@ -81658,6 +83023,11 @@
 "nw:thenewstack.io/webflow-agent-code-review": {
 "date": "2026-12-04",
 "first_seen": "2026-12-04",
+"status": "rejected"
+},
+"nw:thenewstack.io/webflow-multi-agent-system": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:thenewstack.io/why-kubernetes-autoscalers-fight": {
@@ -82570,6 +83940,11 @@
 "first_seen": "2026-12-14",
 "status": "reported"
 },
+"nw:theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy": {
 "date": "2026-11-07",
 "first_seen": "2026-11-07",
@@ -82795,6 +84170,11 @@
 "first_seen": "2026-12-11",
 "status": "rejected"
 },
+"nw:theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:theverge.com/podcast/1004286/senator-adam-schiff-ai-trump-regulation-corruption": {
 "date": "2026-10-06",
 "first_seen": "2026-10-06",
@@ -82878,6 +84258,11 @@
 "nw:theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei": {
 "date": "2026-12-11",
 "first_seen": "2026-12-11",
+"status": "rejected"
+},
+"nw:theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:theverge.com/policy/1008677/trump-super-intelligence-ai-rebranding": {
@@ -83620,6 +85005,26 @@
 "first_seen": "2026-12-11",
 "status": "rejected"
 },
+"nw:theverge.com/tech/1055610/apple-ios-27-3-update-availability": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:theverge.com/tech/1055677/meta-project-vellum-book-scanning": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:theverge.com/tech/1055733/google-gemini-ai-agent": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
+"nw:theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:theverge.com/transportation/1015281/gemini-ai-apple-carplay-voice-google-maps": {
 "date": "2026-10-22",
 "first_seen": "2026-10-22",
@@ -83770,6 +85175,11 @@
 "first_seen": "2026-10-14",
 "status": "rejected"
 },
+"nw:twitter.com/paulg/status/2132515722815316160": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:twitter.com/raul_bs3/status/2125213756238291075": {
 "date": "2026-11-25",
 "first_seen": "2026-11-25",
@@ -83900,6 +85310,11 @@
 "first_seen": "2026-12-08",
 "status": "rejected"
 },
+"nw:unity.com/blog/game-idea-generator": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:unity.com/blog/games-made-with-unity-november-2026-releases": {
 "date": "2026-12-05",
 "first_seen": "2026-12-05",
@@ -83998,6 +85413,11 @@
 "nw:unity.com/blog/skipping-domain-reload-faster-iteration-using-the-methodreload-feature": {
 "date": "2026-10-23",
 "first_seen": "2026-10-23",
+"status": "rejected"
+},
+"nw:unity.com/blog/stefanie-family-game-unity-spark": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:unity.com/blog/synty-studios-acquisition": {
@@ -84235,6 +85655,11 @@
 "first_seen": "2026-10-20",
 "status": "rejected"
 },
+"nw:wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98": {
 "date": "2026-12-14",
 "first_seen": "2026-12-14",
@@ -84278,6 +85703,11 @@
 "nw:youtube.com/shorts/2xwjlszsxc0": {
 "date": "2026-12-04",
 "first_seen": "2026-12-04",
+"status": "rejected"
+},
+"nw:youtube.com/shorts/4zr0y6hk1tq": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:youtube.com/shorts/5ejniyrr8rg": {
@@ -84483,6 +85913,11 @@
 "nw:youtube.com/shorts/qnxxx1fpnf8": {
 "date": "2026-10-09",
 "first_seen": "2026-10-09",
+"status": "rejected"
+},
+"nw:youtube.com/shorts/s4__f57bbeg": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:youtube.com/shorts/seypikrfaua": {
@@ -84950,6 +86385,11 @@
 "first_seen": "2026-12-03",
 "status": "rejected"
 },
+"nw:youtube.com/watch?v=kqf7suyjq_o": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
+"status": "rejected"
+},
 "nw:youtube.com/watch?v=lfzbzzhzese": {
 "date": "2026-11-13",
 "first_seen": "2026-11-13",
@@ -85088,6 +86528,11 @@
 "nw:youtube.com/watch?v=rmame32qqka": {
 "date": "2026-11-21",
 "first_seen": "2026-11-21",
+"status": "rejected"
+},
+"nw:youtube.com/watch?v=rodwpzjrraq": {
+"date": "2026-12-15",
+"first_seen": "2026-12-15",
 "status": "rejected"
 },
 "nw:youtube.com/watch?v=scg0zou56o0": {
@@ -165713,34 +167158,6 @@
 },
 "titles": [
 {
-"date": "2026-12-07",
-"title": "Claude Code schreibt standardmäßig Fehlerberichte für Anthropic – auf Ihre Token-Rechnung"
-},
-{
-"date": "2026-12-07",
-"title": "Microsoft veröffentlicht Freehand: Harness, in dem das Modell selbst entscheidet"
-},
-{
-"date": "2026-12-07",
-"title": "Offene Modelle als verlässliche Recherche-Assistenten für Mathematiker"
-},
-{
-"date": "2026-12-07",
-"title": "Ai2 trainiert Recherche-Agenten in 17-Dollar-Mini-Internet"
-},
-{
-"date": "2026-12-07",
-"title": "„Local models are good enough now“ – Diskussion über lokale Modelle"
-},
-{
-"date": "2026-12-07",
-"title": "„LLM UI Smells“: Typische Erkennungszeichen KI-gestalteter Oberflächen"
-},
-{
-"date": "2026-12-07",
-"title": "Vibe-Coding-Startup Anything schaltet App-Builder ab"
-},
-{
 "date": "2026-12-08",
 "title": "Copilot Fusion landet auf Platz 1 des Coding-Agent-Index – bei einem Drittel der Kosten"
 },
@@ -166103,6 +167520,70 @@
 {
 "date": "2026-12-14",
 "title": "ComputerBase zu Unreal Engine 5.9: 700 Codeänderungen und viel KI"
+},
+{
+"date": "2026-12-15",
+"title": "OpenAI Skydive: ChatGPT steuert den Mac per Live-Videostream"
+},
+{
+"date": "2026-12-15",
+"title": "OpenAI streicht „Work“: ChatGPT wird Voll-Agent, Codex teilt sich das Kontingent"
+},
+{
+"date": "2026-12-15",
+"title": "Vite-Lücke wird aktiv ausgenutzt, um Zugangsdaten von Claude Code und Codex zu stehlen"
+},
+{
+"date": "2026-12-15",
+"title": "Microsoft veröffentlicht Bash-only-Agent, der Claude Code und Codex übertreffen soll"
+},
+{
+"date": "2026-12-15",
+"title": "Deepseek V4.1-Flash-1214: parallele Werkzeugaufrufe und mehr Computersteuerung"
+},
+{
+"date": "2026-12-15",
+"title": "npm beendet Veröffentlichen mit 2FA-umgehenden Tokens zum 28. Februar 2027"
+},
+{
+"date": "2026-12-15",
+"title": "AWS Greenlight prüft Regeln für KI-Agenten mathematisch, Agenten bekommen IAM-Identitäten"
+},
+{
+"date": "2026-12-15",
+"title": "OpenAI: KI-Forschung unter menschlicher Führung, keine vollständige Selbstverbesserung"
+},
+{
+"date": "2026-12-15",
+"title": "OpenCode will verhindern, dass Agenten denselben Code immer wieder neu schreiben"
+},
+{
+"date": "2026-12-15",
+"title": "Muse Ember 1.1 gegen Claude Haiku 5.5: genauer bei einem Fünftel der Kosten"
+},
+{
+"date": "2026-12-15",
+"title": "AWS veröffentlicht Agent Tokenomics Framework gegen steigende Agenten-Kosten"
+},
+{
+"date": "2026-12-15",
+"title": "Show HN: Grad, quelloffener Post-Training-Stack für kleine Modelle"
+},
+{
+"date": "2026-12-15",
+"title": "Interconnects: Qwen 4, Kimi K3.1 Pro, Inkling-Small und Amazon Ergo im Überblick"
+},
+{
+"date": "2026-12-15",
+"title": "KI-Spiel-Engine Immens von Ex-Epic-Team zeigt ersten Trailer"
+},
+{
+"date": "2026-12-15",
+"title": "Bytedance Seed3D 3.0 erzeugt 3D-Objekte mit 4K-Geometrie und 8K-Texturen"
+},
+{
+"date": "2026-12-15",
+"title": "Epic-COO: Ein Spiel wie GTA 6 sei für KI „nicht außer Reichweite“"
 }
 ],
 "urls": {

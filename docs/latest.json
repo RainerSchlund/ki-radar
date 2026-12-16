@@ -1,76 +1,76 @@
 {
- "date": "2026-12-15",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-15.html",
+ "date": "2026-12-16",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-16.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 16,
-  "headline": "OpenAI lässt ChatGPT den Mac per Live-Video bedienen, Vite-Lücke stiehlt Agenten-Zugänge, DeepSeek und Microsoft liefern Agenten-Updates",
+  "count": 19,
+  "headline": "Gemini steuert den Mac im Hintergrund, Deepseek knackt Hacker-Aufgaben, Copilot spart Energie",
   "top": [
    {
-    "title": "OpenAI Skydive: ChatGPT steuert den Mac per Live-Videostream",
-    "what": "OpenAI bringt mit Skydive eine deutlich schnellere Computersteuerung in die macOS-App von ChatGPT. Statt einzelner Screenshots verarbeitet die KI ein laufendes Videosignal des Bildschirms; Eingabe per Text oder Sprache. Laut The Verge läuft es auf dem neuen Modell GPT-6.1 Terra. Pro-Nutzer in Europa sind zum Start ausgenommen.",
+    "title": "Gemini steuert den Mac jetzt kostenlos im Hintergrund",
+    "what": "Google öffnet „Computer Use“ in der kostenlosen Gemini-Mac-App. Die KI füllt Webformulare aus oder bearbeitet Fotos in einem Hintergrundfenster, Bildschirm und Maus bleiben frei. Dazu kommen eine Apple-Mail-Anbindung und das Erstellen von Dateien.",
     "importance": 3
    },
    {
-    "title": "OpenAI streicht „Work“: ChatGPT wird Voll-Agent, Codex teilt sich das Kontingent",
-    "what": "OpenAI hebt die Trennung zwischen „Chat“ und „Work“ auf und baut Agentenfunktionen in reguläre ChatGPT-Gespräche ein. Bei komplexen Aufgaben schaltet das System automatisch oder per Vorschlag in höhere Denkstufen. ChatGPT und Codex teilen sich künftig ein gemeinsames Token-Kontingent.",
+    "title": "Copilot Fusion braucht laut GitHub 41 % weniger Energie",
+    "what": "Eine Analyse mit Microsofts AI for Good Lab beziffert den Energieverbrauch von Copilot Fusion auf etwa 41 % weniger pro Versuch als beim Zweitplatzierten im Benchmark Terminal-Bench 4.1. Ein Presseecho nennt zusätzlich 58 % niedrigere Kosten gegenüber Claude Code. Beide Angaben stammen von GitHub selbst.",
     "importance": 3
    },
    {
-    "title": "Vite-Lücke wird aktiv ausgenutzt, um Zugangsdaten von Claude Code und Codex zu stehlen",
-    "what": "Angreifer nutzen eine kritische Schwachstelle im Build-Tool Vite aus und platzieren eine Hintertür, die es auf Zugangsdaten von Claude Code, Codex und weiteren Agenten abgesehen hat. Laut CISA (über heise) sind nur ins Netz freigegebene Dev-Server betroffen.",
+    "title": "Update: Deepseek V4.1 Flash löst 37 von 100 Hacker-Aufgaben",
+    "what": "Das offene Modell führt die Blackbox Arena an und löst 37 von 100 Hacker-Aufgaben. Damit liegt es vor Amazons Ergo 1.0 und Anthropics Claude Opus 5. Eine Lösung kostet 1,08 US-Dollar, das ist der niedrigste Wert im Ranking. Das Modell lehnte keine Anfrage aus Sicherheitsgründen ab.",
     "importance": 3
    },
    {
-    "title": "Microsoft veröffentlicht Bash-only-Agent, der Claude Code und Codex übertreffen soll",
-    "what": "Microsoft hat einen Agenten als Open Source freigegeben, der nur mit Bash arbeitet und laut The New Stack Claude Code und Codex in Tests übertrifft. Das Argument: Gängige Harnesses seien „schwer“ geworden, das Modell solle stärker selbst entscheiden.",
+    "title": "Google stellt Gemini Decision 2 vor, ein Entscheidungsmodell",
+    "what": "Google DeepMind veröffentlicht Gemini Decision 2 als „frontier decision model“. Das ist ein Modell, das für schnelle Entscheidungen zwischen vorgegebenen Optionen gebaut ist. Auf Hacker News erreichte der Beitrag über 300 Punkte; Details zu Zahlen liegen im Text nicht vor.",
     "importance": 2
    },
    {
-    "title": "Deepseek V4.1-Flash-1214: parallele Werkzeugaufrufe und mehr Computersteuerung",
-    "what": "Deepseek aktualisiert V4.1-Flash um parallele Werkzeugaufrufe, die Agenten-Aufgaben beschleunigen sollen, sowie ausgebaute Computersteuerung. Die Benchmarks springen deutlich nach oben, die Lücke zu proprietären Spitzenmodellen bleibt laut The Decoder aber bestehen. Der Preis liegt weiter teils deutlich unter dem westlicher Anbieter.",
+    "title": "Claude Enterprise wählt das passende Modell selbst",
+    "what": "Kunden von Claude Enterprise können die Modellwahl einem automatischen Router überlassen. Er entscheidet pro Anfrage, welches Claude-Modell antwortet.",
     "importance": 2
    },
    {
-    "title": "npm beendet Veröffentlichen mit 2FA-umgehenden Tokens zum 28. Februar 2027",
-    "what": "npm will zum 28. Februar 2027 das direkte Veröffentlichen mit granularen Zugriffs-Tokens beenden, die die Zwei-Faktor-Authentifizierung umgehen. Ab dann laufen solche Tokens automatisch ab.",
+    "title": "Perplexity: Modell-Team schlägt automatische Router",
+    "what": "Laut Perplexity liefert bei Agentenaufgaben ein starkes Modell, das Teilaufgaben an ein günstigeres abgibt, bessere Ergebnisse als zwei getestete automatische Modell-Router. Die Angabe stammt vom Hersteller.",
     "importance": 2
    },
    {
-    "title": "AWS Greenlight prüft Regeln für KI-Agenten mathematisch, Agenten bekommen IAM-Identitäten",
-    "what": "Mit Greenlight will AWS die Regeln für KI-Agenten vor dem Einsatz mathematisch auf Schlupflöcher prüfen. Außerdem erhalten Agenten eigene Identitäten in IAM, dem Rechtesystem von AWS.",
+    "title": "GitHub kündigt Noodles an, einen gemeinsamen Arbeitsraum für Mensch und Agent",
+    "what": "GitHub stellt ein Kollaborationswerkzeug vor, in dem Entwicklungsteams und ihre KI-Coding-Agenten gemeinsam planen. Das geht aus der Meldung der New Stack hervor; weitere Einzelheiten nennt sie nicht.",
     "importance": 2
    }
   ]
  },
  "github": {
-  "count": 14,
-  "headline": "Agenten-Gedächtnis, Kostenkontrolle für Coding-Agenten und Skills für Blender dominieren den Tag",
+  "count": 16,
+  "headline": "Prüfen, was Agenten behaupten – und neue Coding-Agenten und Computer-Steuerung",
   "top": [
    {
-    "title": "microsoft/TokenEconomizer",
-    "what": "Microsofts Projekt TokenEconomizer will die Kosten von Coding-Agenten wie Claude Code oder Codex senken, ohne in das Modell hineinzugreifen („Black-Box“). Laut Beschreibung lernt es dazu aus Erfahrung früherer Läufe.",
+    "title": "facebookresearch/code-proof",
+    "what": "Ein Skill (Zusatzfähigkeit für Coding-Agenten) von Facebook Research. Er sucht mit dem Beweissystem Lean 4 Fehler in echtem Code und soll für C-Code beweisen, dass bestimmte Fehler nicht vorkommen.",
     "importance": 3
    },
    {
-    "title": "arjun988/blender-skills",
-    "what": "Eine Sammlung von 94 Skills für Cursor, Claude Code, Kiro und Codex, die über MCP (eine Schnittstelle, über die Agenten Programme steuern) eine Blender-Pipeline vom groben Blockout bis zum Export für Spiele-Engines abdecken sollen.",
+    "title": "SakanaAI/SakanaCode",
+    "what": "Ein quelloffener Coding-Agent von Sakana AI mit Kommandozeilen-Oberfläche. Der Kern ist in Rust geschrieben, hat keine feste Oberfläche und lässt sich über Plugin-SDKs erweitern.",
     "importance": 3
    },
    {
-    "title": "JazzuLu/agent-offload",
-    "what": "Ein MCP-Server und CLI ohne Abhängigkeiten: Ein teures Hauptmodell bleibt im Gespräch und behält seinen KV-Cache (zwischengespeicherte Rechenergebnisse des Kontexts), während Lesen, Reviews und begrenzte Edits an günstige lokale Agenten-CLIs ausgelagert werden, mit mechanischen Leitplanken.",
+    "title": "withsay-ai/withsay",
+    "what": "Ein Rust-Werkzeug, das vergleicht, was ein KI-Agent über seine Arbeit sagt, mit dem, was tatsächlich passiert ist. Es nutzt dafür Belege (Receipts) und kann falsche Einträge wieder aus dem Agenten-Gedächtnis zurücknehmen.",
     "importance": 2
    },
    {
-    "title": "sunnyhuihui/jarvis",
-    "what": "Lokales Gedächtnis aus Markdown-Notizen mit Wissensgraph, das über MCP von Codex, Claude und weiteren Assistenten gemeinsam genutzt werden kann; Antworten lassen sich auf Notizen zurückverfolgen.",
+    "title": "0xnuu/herdr-web",
+    "what": "Eine Web-Oberfläche fürs Handy, mit der sich über Herdr mehrere Kommandozeilen-Agenten (Codex, Claude Code, Grok, Kimi, OpenCode, Cursor) steuern lassen. Sie bringt eine dauerhafte Aufgabenwarteschlange und einen Dateimanager mit.",
     "importance": 2
    },
    {
-    "title": "kasimlohar/engram",
-    "what": "Ein von Agenten gepflegter Wissensgraph aus Markdown in Git, mit deterministischer Validierung, Sicherheitsprüfungen und Hybrid-Suche.",
+    "title": "pierridotite/web-agent-testers",
+    "what": "Ein Plugin für Claude Code: KI-Tester mit verschiedenen Personas benutzen eine Website wie echte Menschen, am Desktop und am Handy. Jeder gefundene Klickpfad wird zu einem Playwright-Test (automatisierter Browser-Test).",
     "importance": 2
    }
   ]

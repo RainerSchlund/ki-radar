@@ -1,76 +1,76 @@
 {
- "date": "2026-12-18",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-18.html",
+ "date": "2026-12-19",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-19.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 12,
-  "headline": "Claude Conjectures, Perplexity als Coding-Agent und Claudes neue Sprachfunktionen",
+  "count": 11,
+  "headline": "Gemini Helium und Mistral 5 prägen den Tag, Anthropic bremst KI-Forschung, Perplexity greift Coding-Agenten an",
   "top": [
    {
-    "title": "Claude Conjectures: Anthropic veröffentlicht KI-erzeugte Biologie-Hypothesen",
-    "what": "Anthropic stellt im Programm „Claude Conjectures“ Hunderte von KI-Agenten erstellte, vorläufige Biologie-Hypothesen vor und lobt bis zu 100 Mio. US-Dollar Fördergeld für deren experimentelle Prüfung aus. Die Agenten durchsuchten Fachartikel und Rohdaten, DNA-Abschnitte von bis zu 64.000 Buchstaben wurden untersucht.",
+    "title": "Google startet Gemini Helium als schnelles Agenten- und Coding-Modell",
+    "what": "Gemini Helium ersetzt das einen Monat alte Gemini 4 Hydrogen: gleicher Preis, bessere Benchmarks, weniger Tokens. Laut Artificial Analysis erreicht es auf höchster Denkstufe das Niveau von Claude Opus 5.5 bei rund einem Drittel der Kosten.",
     "importance": 3
    },
    {
-    "title": "Perplexity for Engineering: Multi-Modell-Coding-Agent für Mac und Kommandozeile",
-    "what": "Perplexity startet einen Coding-Agenten, der mehrere Modelle kombiniert, in der Mac-App und auf der Kommandozeile läuft und Remote-Rechner nutzen kann. Laut einer Meldung führt er den Artificial Analysis Coding Agent Index mit 60,2 an; das stammt aus einer Zweitquelle.",
+    "title": "Anthropic blockiert Pretraining-Forschung beim nächsten Claude Opus",
+    "what": "Anthropic erweitert die Schutzmaßnahmen: Das nächste Claude Opus soll Anfragen zur Forschung an LLM-Pretraining blockieren, um die Beschleunigung der KI-Entwicklung zu bremsen. Auf Hacker News hat der Beitrag über 300 Punkte.",
     "importance": 3
    },
    {
-    "title": "Claude: Quick Write diktiert in fast jede App, dazu Live-Übersetzung",
-    "what": "Anthropic ergänzt die Claude-Desktop-App um „Quick Write“: Per Tastenkürzel wird unter Mac, Windows und Linux in fast jede App diktiert, die KI bereinigt die Sätze. Dazu kommen Diktat in 60 Sprachen, Live-Übersetzung auf dem Smartphone und ein Sprachmodus, der Aufgaben auslöst und Texte erstellt.",
+    "title": "Mistral 5 Flash und Nano: stärkstes offenes Modell außerhalb Chinas",
+    "what": "Mistral veröffentlicht zwei Open-Weight-Modelle, die das eigene Flaggschiff Large 4 bei deutlich geringerer Größe übertreffen. Flash erreicht im Artificial-Analysis-Index 40 Punkte, 14 mehr als Large 4; Nvidia war am Training beteiligt.",
+    "importance": 3
+   },
+   {
+    "title": "Meta Muse Glimmer 1.5: Coding-Modell auf Haiku-Niveau läuft lokal auf dem Mac",
+    "what": "Meta hat Muse Glimmer 1.5 veröffentlicht, ein dichtes Open-Weight-Modell mit 30 Mrd. Parametern, das jüngere chinesische Modelle laut The New Stack klar übertrifft und auf einem Mac lokal laufen kann.",
     "importance": 2
    },
    {
-    "title": "Letta: Agenten-Schwarm aus Claude und Gemini schneidet besser ab als Einzelmodelle",
-    "what": "Laut Forschung von Letta arbeitet ein Agenten-Schwarm aus Claude Opus 5.5 und Gemini 4 Carbon besser zusammen als die Modelle einzeln. Der Text liegt nur als Anriss vor, Details zu den Zahlen fehlen.",
+    "title": "OpenAI GPT-Live-1.2: Vollduplex-Video in ChatGPT und API",
+    "what": "GPT-Live-1.2 löst den Advanced Voice Mode ab, verarbeitet Kamera- und Bildschirmbilder in Echtzeit während des Zuhörens und bringt 15 neue Stimmen. Entwickler erhalten Vollduplex-Video über die API.",
     "importance": 2
    },
    {
-    "title": "KI-Code-Review übersieht 75 % versteckter Schwachstellen",
-    "what": "LeadDev berichtet, dass KI-gestützte Code-Reviews 75 % absichtlich versteckter Schwachstellen nicht erkennen; sie seien schnell und günstig, aber leicht zu täuschen. Der Anriss nennt keine Details zur Methodik.",
+    "title": "OpenAI: Forscher übersehen oft Entscheidungen, die Codex in Experimenten trifft",
+    "what": "OpenAI misst, wie gut Forscher die Entscheidungen von Codex beim Entwurf von Experimenten erkennen können. Laut Berichten verpassen sie oft auch wichtige Weichenstellungen.",
     "importance": 2
    },
    {
-    "title": "Mistral veröffentlicht zwei kleinere offene Modelle gegen chinesische Konkurrenz",
-    "what": "Mistral bringt zwei kleinere Modelle mit offenen Gewichten, die laut TechCrunch bei Leistung und Effizienz mit chinesischen Konkurrenten mithalten. Eine Zweitquelle nennt NemoChonk, Mistral 5 Flash und Nano.",
-    "importance": 2
-   },
-   {
-    "title": "Unity Pipeline: Claude Code und Codex sollen Spiele über die Unity-CLI bauen",
-    "what": "Unity beschreibt, wie Unity Pipeline mit der Unity-CLI, dem Plugin, dem Asset-Library-Plugin und KI-Asset-Generatoren zusammenspielt, damit Agenten wie Claude Code und Codex ein Spiel bauen können.",
+    "title": "Anthropic veröffentlicht Rattle, eine bis auf x86-Bytes verifizierte Sprache",
+    "what": "Anthropic hat Rattle auf GitHub veröffentlicht, laut Berichten verifiziert bis auf die x86-Bytes. Ein Folgebeitrag benennt drei Fehler im verifizierten Parser.",
     "importance": 2
    }
   ]
  },
  "github": {
-  "count": 16,
-  "headline": "Agent-Harnesses, Gedächtnis-Systeme und Computer-Use-Werkzeuge dominieren",
+  "count": 20,
+  "headline": "Neue Repos drehen sich heute um Gedächtnis als einfache Markdown-Dateien, Coding-Agenten in Rust und in der Cloud sowie Skills und Werkzeuge für Spiele- und 3D-Arbeit. Bei den Modellen fallen Linear-Attention-Forschung (Aufmerksamkeitsverfahren mit konstantem Speicherbedarf) und Inferenz auf kleiner Hardware auf.",
   "top": [
    {
-    "title": "truefoundry/trueforge",
-    "what": "trueforge ist ein quelloffener Agent-Harness, also die Laufzeitschicht, die aus einem Sprachmodell einen arbeitenden Agenten macht. Das Repo wurde im Juli angelegt und bekommt aktuell rund 279 Sterne pro Tag.",
+    "title": "davidondrej/cloudroom",
+    "what": "Lässt Claude Code, Codex, Pi und OpenCode in abgeschotteten Cloud-Umgebungen (Sandboxes) laufen. Laufende Sitzungen lassen sich zwischen dem Mac und der Cloud verschieben.",
     "importance": 3
    },
    {
-    "title": "MemPalace/mempalace",
-    "what": "MemPalace ist ein quelloffenes Gedächtnis-System für KI-Agenten in Python. Laut Topics nutzt es ChromaDB (eine Vektordatenbank) und bietet eine MCP-Anbindung. Es wirbt mit Bestwerten in Benchmarks, die ich nicht geprüft habe.",
+    "title": "ftooling/fcode",
+    "what": "Ein in Rust geschriebener Coding-Agent mit Kommandozeile, Terminal-Oberfläche und Desktop-App. Er unterstützt MCP (Standard, über den Agenten externe Werkzeuge ansprechen), ACP (Protokoll zwischen Editoren und Agenten) und einen eingebauten /swarm-Befehl für mehrere Agenten.",
     "importance": 3
    },
    {
-    "title": "sun168567/cc-desk-tunnel",
-    "what": "cc-desk-tunnel lässt Claude Code zentral auf einem Server laufen und auf mehreren eigenen Rechnern arbeiten, auch auf solchen ohne öffentliche Adresse. Sitzungen lassen sich zwischen Desktop, Handy und Terminal teilen.",
+    "title": "willsshan/kaze",
+    "what": "Ein persönlicher Desktop-Agent (Electron), der sich alles in reinen Markdown-Dateien im eigenen Notizordner merkt. Er läuft lokal und bindet MCP an.",
     "importance": 2
    },
    {
-    "title": "Audrey-cn/Oria",
-    "what": "Oria ist eine lokale Desktop-Oberfläche für Coding-Agenten (Claude Code, Codex). Aufgaben laufen parallel in getrennten Git-Worktrees (eigene Arbeitskopien desselben Repos), Änderungen werden vor der Abgabe geprüft.",
+    "title": "theogchallenger/neuro",
+    "what": "Ein lokaler MCP-Server als Gedächtnis für Agenten, der ohne Sprachmodell auskommt und nur auf der CPU läuft. Die Autoren nennen 99,97 % weniger Prompt-Tokens und 90 % gegenüber 43 % bei BM25 (klassische Stichwortsuche) in eigenen Tests.",
     "importance": 2
    },
    {
-    "title": "cloudflare/cloudflare-os",
-    "what": "cloudflare-os ist ein Agenten-Arbeitsbereich auf Cloudflare Workers, in dem Dokumente und Apps entstehen und Agenten mit dem Kontext und den Systemen einer Firma laufen. Es ist von Cloudflare selbst.",
+    "title": "AutonomOps/OpenDevv",
+    "what": "Ein Open-Source-Coding-Agent als „persönlicher Software-Ingenieur“. Laut Topics gehören ein Code-Graph (Beziehungen im Code als Netz) und KI-Code-Review dazu.",
     "importance": 2
    }
   ]

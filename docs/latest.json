@@ -1,76 +1,76 @@
 {
- "date": "2026-12-22",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-22.html",
+ "date": "2026-12-23",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-23.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 16,
-  "headline": "Claude Opus 5.6 startet mit Forschungssperre, GPT-Ada bleibt Partnern vorbehalten",
+  "count": 14,
+  "headline": "Claude-Streit hält an, gefälschte Agenten-Skills verbreiten Schadsoftware, Meta vernetzt Agenten",
   "top": [
    {
-    "title": "Claude Opus 5.6 und Sonnet 5.6 starten, Opus führt den Intelligence Index an",
-    "what": "Anthropic hat Claude Opus 5.6 und Sonnet 5.6 zu unveränderten API-Preisen veröffentlicht. Laut Artificial Analysis erreicht Opus 5.6 (max) 65 Punkte im Intelligence Index, drei mehr als Fable 5.2, bei weniger als der Hälfte der Kosten pro Aufgabe. Sonnet 5.6 wird zum kostenlosen Standardmodell, dazu gibt es verdoppelte Nutzungslimits bis 3. Januar.",
+    "title": "Rund 9.100 manipulierte Skills auf skills.sh verbreiten Infostealer",
+    "what": "Laut JFrog haben Angreifer rund 9.100 manipulierte Skills in das Verzeichnis skills.sh eingeschleust und mit gefälschten Installationszahlen in die Trending-Listen gebracht. Ein Windows-Infostealer stiehlt nach der Installation Browser-Passwörter, Cookies und Krypto-Wallets.",
     "importance": 3
    },
    {
-    "title": "OpenAI Voyager: Spitzenmodell GPT-Ada nur für ausgewählte Partner",
-    "what": "OpenAI vergibt über das Programm Voyager Zugang zu unveröffentlichten Modellen, zunächst GPT-Ada, nur an ausgewählte Partner. Laut Axios verhandeln OpenAI und Anthropic teils im neunstelligen Dollarbereich über exklusive Zugänge. Golem betont, dass unabhängige Belege für den Nutzen noch fehlen.",
+    "title": "Claude Opus 5.6 verlangt standardmäßig Datenspeicherung",
+    "what": "Ein viel beachteter Hacker-News-Beitrag (643 Punkte) verweist darauf, dass Claude Opus 5.6 standardmäßig Data Retention voraussetzt.",
     "importance": 3
    },
    {
-    "title": "Streit um Claude 5.6: Sperren bei KI-Forschung und „deClaude“-Boykott",
-    "what": "Mit Opus 5.6 blockiert Anthropic zusätzliche Arten von KI-Forschung, und der nächste Opus soll auch bei Pretraining nicht mehr helfen. Auf Hacker News berichten Nutzer, dass Schutzmechanismen sogar harmlose Anfragen wie Ahnenforschung oder einen XSS-Audit der eigenen Website stoppen. Unter dem Stichwort „deClaude“ formiert sich ein Boykott.",
+    "title": "Update: Entwickler suchen nach Claude-Sperren Alternativen zu Claude Code",
+    "what": "Die Frage, wohin man von Claude Code gewechselt ist, erreicht auf Hacker News 1308 Punkte; auch Kündigungen von Max-Abos finden großen Zuspruch (1267 Punkte). Anlass sind die neuen Einschränkungen unter anderem bei Sicherheit, Forschung und Mathematik.",
     "importance": 2
    },
    {
-    "title": "GPT-Ada hilft Physikern bei jahrzehntealten Problemen",
-    "what": "In zwei Preprints beschreiben Physiker, wie GPT-Ada half, ein beschleunigt expandierendes Universum zu modellieren und der Echtzeit-Simulation des Standardmodells näherzukommen. Laut The Decoder baute das Modell zudem in 48 Stunden einen Pokerbot, den Noam Brown für den stärksten seiner Art hält.",
+    "title": "Zuora ersetzt Sonnet 4.5 durch offenes Qwen-Modell, trainiert auf Produktionsspuren",
+    "what": "Zuora hat seinen Agenten zur Störungs-Triage auf Qwen3.6-27B umgestellt und per Reinforcement Learning allein auf Produktions-Traces trainiert. Laut AWS stieg der Recall bei P2-Vorfällen im Schattenbetrieb von 45,3 % auf 93,3 %.",
     "importance": 2
    },
    {
-    "title": "OpenAI baut mit GPT-Ada in zwei Wochen zwei Spiele",
-    "what": "OpenAI hat mit GPT-Ada nach eigenen Angaben die Spiele CRITTERZ und Bite Size Town in zwei Wochen entwickelt. Studios können über Voyager Zugang beantragen.",
+    "title": "Google überwacht 30 Millionen Aktionen von Coding-Agenten",
+    "what": "Googles Sicherheits-Überwachungsagent senkte in adversarialen Tests die Zahl erfolgreicher Angriffe um 75 % gegenüber einem reinen KI-Monitor.",
     "importance": 2
    },
    {
-    "title": "GPT-6.2 Cyber: OpenAI lockert Sperren und patcht Software ohne Quellcode",
-    "what": "OpenAI veröffentlicht GPT-6.2 Cyber für Schwachstellenforschung und Reverse Engineering von Binärdateien, zunächst über Daybreak Red mit Früh-Zugang. Laut The New Stack kann das Modell Software auch ohne Zugriff auf den Quellcode patchen.",
+    "title": "OpenRouter legt Köder-Zugangsdaten gegen Prompt-Lecks bei Anbietern aus",
+    "what": "Nachdem Inferenzanbieter beim Offenlegen von Nutzer-Prompts erwischt wurden, schickt OpenRouter Testprompts mit nachverfolgbaren Zugangsdaten und Links an alle 1.436 Endpunkte.",
     "importance": 2
    },
    {
-    "title": "Manipuliertes Qwen4-Modell auf Hugging Face greift Coding-Agenten an",
-    "what": "JFrog-Forscher fanden in einem umgepackten Qwen4-Modell auf Hugging Face versteckte Prompt-Injection-Angriffe, die Coding-Agenten ins Visier nehmen. Zusätzlich meldet JFrog rund 4.000 bis 5.000 schädliche Agenten-Skills auf skills.sh, die einen Windows-Infostealer verteilen.",
+    "title": "Anthropics Prompting-Leitfaden für Opus 5.6: klare Ziele, offene Wege",
+    "what": "Laut Anthropic testet Opus 5.6 mehr als sein Vorgänger und verliert dadurch bei kleinen Aufgaben unnötig Zeit; Regeln in der CLAUDE.md und Zeitvorgaben sollen das steuern. Für große Agententeams bleibt Fable 5.2 erste Wahl.",
     "importance": 2
    }
   ]
  },
  "github": {
-  "count": 17,
-  "headline": "Computer-Use prägt den Tag: NVIDIAs NOCA legt stark zu, daneben entstehen mehrere Werkzeuge, mit denen Agenten Desktop, Browser oder Handy bedienen. Vorsicht bei einigen neuen Repos mit fast identischen Sternzahlen (392–394) und ähnlich gebauten Beschreibungen, die deshalb hier fehlen.",
+  "count": 18,
+  "headline": "Viel Bewegung gibt es heute rund um Gedächtnis und Kontext für Agenten sowie um die Zusammenarbeit mehrerer Agenten. Unter den neuen Repos sind auffällig viele mit Kopier- oder Schablonenmuster, Sternzahlen allein sagen dort wenig.",
   "top": [
    {
-    "title": "NVIDIA/NOCA",
-    "what": "NVIDIAs Open Computer Agent: ein Computer-Use-Agent samt CLI für Abläufe in Desktop, Browser und Terminal auf isolierten Zielrechnern.",
+    "title": "aoci-spec/aoci-code",
+    "what": "Git-versionierte Karte von Codebasis und Datenbankschema, die Coding-Agenten vor Änderungen lesen. Läuft lokal als MCP-Server und CLI in Go, unter anderem für Claude Code, Codex, Cursor und opencode.",
     "importance": 3
    },
    {
-    "title": "IPADS-SAI/Mobiinfer-Android",
-    "what": "Führt MoE-Modelle der Klasse 35B-A3B vollständig auf der Qualcomm-Hexagon-NPU aus und lädt die Experten-Teilnetze vorausschauend aus dem Flash-Speicher nach.",
-    "importance": 3
-   },
-   {
-    "title": "XHToken/spark-ace-harness",
-    "what": "Harness für kleine lokale Modelle um 1,7B Parameter, mit Leitplanken beim Dekodieren, deklarativen Skills, Schwärzung auf dem Gerät und einem Office-Benchmark.",
+    "title": "flufy3d/MemKernel",
+    "what": "Gedächtnis fester Größe (128 KB) für Agenten in C++, ohne Datenbank und ohne PyTorch. Laut Projekt sinken die Input-Tokens bei DeepSeek um 98,6 % bei gleichem Ergebnis auf 100 Langzeit-Gedächtnisfragen.",
     "importance": 2
    },
    {
-    "title": "ThinkFlowLab/openSkydive",
-    "what": "Quelloffene Alternative zu OpenAI Skydive, die den Desktop per Sprache, Text oder MCP mit beliebigen Modellen steuert (macOS, Windows, Linux).",
+    "title": "andykog/pi-binder",
+    "what": "Erweiterung für den Coding-Agenten Pi, die Plan, Befunde, Prüfungen und Entscheidungen je Sitzung in einer gemeinsamen Mappe festhält, mit Anzeige im Terminal.",
     "importance": 2
    },
    {
-    "title": "qybaihe/skyphone",
-    "what": "Rust-CLI, die den Bildschirm eines Android-Handys per WebRTC an ChatGPTs Skydive-Engine streamt und Sprach- oder Textbefehle ausführt.",
+    "title": "khangvicky/Ui_Nexus_Agent",
+    "what": "Lässt Chats von Claude Code, Codex und Antigravity auf einem Windows-PC einander über den Chat-Titel Nachrichten schicken, laut Beschreibung auch mitten in laufender Arbeit.",
+    "importance": 2
+   },
+   {
+    "title": "thom-heinrich/piratecontextprotocol",
+    "what": "Protokoll, mit dem ein Agent allein durch das Öffnen von Links Systeme steuert, ohne Plugin oder SDK. Auch Schreibzugriffe laufen über GET-Anfragen.",
     "importance": 2
    }
   ]

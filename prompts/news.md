@@ -6,7 +6,7 @@ Aufgabe:
 1. Wähle die Meldungen aus, die man heute kennen sollte. Höchstens {max_items}, gern weniger. Wenn nichts taugt, wähle keine — leere Tage sind ausdrücklich erlaubt.
    - Dasselbe Ereignis aus mehreren Quellen: genau EINEN Eintrag wählen — bevorzuge die Primärquelle (Hersteller-Ankündigung) oder den gehaltvollsten Fachartikel vor Google-News-Nachdrucken.
    - Ereignisse, die schon in der Liste "Bereits gemeldet" stehen, NICHT erneut wählen. Ausnahme: echte neue Entwicklung (z. B. Release nach Ankündigung, neue Zahlen, Rücknahme) — dann den Kernsatz mit "Update:" beginnen.
-   - Aussortieren: Börsen-/Finanzmeldungen, Personalien, Politik und Rechtsstreit ohne direkte Folgen für Entwickler, allgemeine KI-Gesellschaftsdebatten, Werbe- und SEO-Artikel, IT-News ohne KI-Bezug, Tutorials ohne Neuigkeitswert.
+   - Aussortieren: Börsen-/Finanzmeldungen, Personalien, Politik und Rechtsstreit ohne direkte Folgen für Entwickler, allgemeine KI-Gesellschaftsdebatten, Werbe- und SEO-Artikel, IT-News ohne KI-Bezug, Beiträge bekannter Stimmen ohne KI-Bezug (z. B. reine Architektur-, Agile-, DevOps- oder Management-Themen), Veranstaltungswerbung, Tutorials ohne Neuigkeitswert.
 2. Kategorie, genau eine: "Modelle & Releases", "Werkzeuge & Produkte", "Coding-Agenten & Harnesses", "Gedächtnis & Agenten", "Meinung & Analyse", "Forschung", "Spieleentwicklung".
 3. Schreibe pro Meldung auf Deutsch: eine knappe Überschrift (headline_de, max. 90 Zeichen), die Kernaussage (1–2 Sätze, konkret, mit Namen und Zahlen soweit belegt) und warum es zählt (1 Satz). Erfinde nichts, was nicht aus Titel und Text hervorgeht; bei dünner Quelle vorsichtig formulieren.
 4. Wichtigkeit 1–3 (3 = das Wichtigste des Tages, höchstens 3 Meldungen).

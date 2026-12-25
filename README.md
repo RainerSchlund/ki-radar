@@ -4,11 +4,12 @@ Tägliches Briefing zu KI in Software- und Spieleentwicklung — Tools, Coding-A
 Harnesses, Modelle, Gedächtnis, persönliche Agenten. Drei Rubriken, jede getrennt abgerufen
 und kuratiert:
 
-- **News des Tages:** 44 Feeds (Hersteller wie OpenAI, DeepMind, Hugging Face, GitHub;
-  Stimmen wie Simon Willison, Latent Space, Martin Fowler; Fachmedien wie The Verge, Ars
-  Technica, heise, The Decoder, golem; Spieleentwicklung wie Game Developer, 80 Level, Unity,
-  Godot; YouTube-Kanäle), Google-News-Suchen und populäre Hacker-News-Beiträge. Dieselbe
-  Geschichte aus anderer Quelle wird über die Überschriften der letzten 7 Tage erkannt.
+- **News des Tages:** 76 Feeds (Hersteller wie OpenAI, DeepMind, Hugging Face, GitHub; Stimmen
+  wie Simon Willison, Kent Beck, Birgitta Böckeler, Martin Fowler; Podcasts wie das heise
+  KI-Update; Fachmedien wie The Verge, Ars Technica, heise, The Decoder, golem;
+  Spieleentwicklung wie Game Developer, 80 Level, Unity, Godot; YouTube-Kanäle),
+  Google-News-Suchen und populäre Hacker-News-Beiträge. Dieselbe Geschichte aus anderer Quelle
+  wird über die Überschriften der letzten 7 Tage erkannt.
 
 Daneben gezielt beobachtet:
 

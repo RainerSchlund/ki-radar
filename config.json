@@ -292,6 +292,134 @@
       {
         "label": "YouTube: Anthropic (YouTube)",
         "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"
+      },
+      {
+        "label": "Kent Beck",
+        "url": "https://newsletter.kentbeck.com/feed"
+      },
+      {
+        "label": "Dave Thomas",
+        "url": "https://articles.pragdave.me/feed"
+      },
+      {
+        "label": "Michael Feathers",
+        "url": "https://michaelfeathers.substack.com/feed"
+      },
+      {
+        "label": "Eric Evans (Domain Language)",
+        "url": "https://www.domainlanguage.com/feed/"
+      },
+      {
+        "label": "Gregor Hohpe",
+        "url": "https://architectelevator.com/feed.xml"
+      },
+      {
+        "label": "Gene Kim (IT Revolution)",
+        "url": "https://itrevolution.com/articles/feed/"
+      },
+      {
+        "label": "Charity Majors",
+        "url": "https://charity.wtf/feed/"
+      },
+      {
+        "label": "Team Topologies",
+        "url": "https://teamtopologies.com/news-blogs-newsletters?format=rss"
+      },
+      {
+        "label": "Birgitta Böckeler",
+        "url": "https://birgitta.info/feed.xml"
+      },
+      {
+        "label": "Eberhard Wolff",
+        "url": "https://ewolff.com/feed.xml"
+      },
+      {
+        "label": "Software Architektur im Stream",
+        "url": "https://software-architektur.tv/feed.xml"
+      },
+      {
+        "label": "Andrej Karpathy",
+        "url": "https://karpathy.bearblog.dev/feed/"
+      },
+      {
+        "label": "Peter Steinberger",
+        "url": "https://steipete.me/rss.xml"
+      },
+      {
+        "label": "Mitchell Hashimoto",
+        "url": "https://mitchellh.com/feed.xml"
+      },
+      {
+        "label": "Geoffrey Huntley",
+        "url": "https://ghuntley.com/rss/"
+      },
+      {
+        "label": "Steve Yegge",
+        "url": "https://steve-yegge.medium.com/feed"
+      },
+      {
+        "label": "Boris Cherny",
+        "url": "https://borischerny.com/feed.xml"
+      },
+      {
+        "label": "Zvi Mowshowitz",
+        "url": "https://thezvi.substack.com/feed"
+      },
+      {
+        "label": "Gary Marcus",
+        "url": "https://garymarcus.substack.com/feed"
+      },
+      {
+        "label": "Dwarkesh Patel",
+        "url": "https://www.dwarkesh.com/feed"
+      },
+      {
+        "label": "Podcast: Beyond Vibe Coding",
+        "url": "https://api.riverside.fm/hosting/H3xZ8MD8.rss"
+      },
+      {
+        "label": "Podcast: Cognitive Revolution",
+        "url": "https://feeds.megaphone.fm/RINTP3108857801"
+      },
+      {
+        "label": "Podcast: Lex Fridman",
+        "url": "https://lexfridman.com/feed/podcast/"
+      },
+      {
+        "label": "Podcast: heise KI-Update",
+        "url": "https://kiupdate.podigee.io/feed/mp3"
+      },
+      {
+        "label": "YouTube: Doppelgänger Tech Talk",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZsFRBZ-5wNeFEqLFqnemcw"
+      },
+      {
+        "label": "YouTube: Dave Farley (Modern Software Engineering)",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCfqyGl3nq_V0bo64CjZh8g"
+      },
+      {
+        "label": "YouTube: Mark Richards",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-Z7T0lAq_xECevIz8E5R5w"
+      },
+      {
+        "label": "YouTube: Matt Wolfe",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UChpleBmo18P08aKCIgti38g"
+      },
+      {
+        "label": "YouTube: Wes Roth",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqcbQf6yw5KzRoDDcZ_wBSw"
+      },
+      {
+        "label": "YouTube: AI Explained",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw"
+      },
+      {
+        "label": "YouTube: Two Minute Papers",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbfYPyITQ-7l4upoX8nvctg"
+      },
+      {
+        "label": "YouTube: The Morpheus Tutorials",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLGY6_j7kZfA1dmmjR1J_7w"
       }
     ],
     "google_news_queries": [
@@ -316,6 +444,10 @@
       },
       {
         "q": "KI Spieleentwicklung",
+        "lang": "de"
+      },
+      {
+        "q": "\"Golo Roden\"",
         "lang": "de"
       }
     ],

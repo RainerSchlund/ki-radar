@@ -1,6 +1,7 @@
 """News-Abruf: RSS/Atom-Feeds (Blogs, Hersteller, Fachmedien, YouTube),
 Google-News-Suchen und Hacker News. Reines I/O, Bewertung macht curate.py.
 """
+import gzip
 import html
 import json
 import re
@@ -88,7 +89,10 @@ class NewsFetcher:
     def _get(self, url):
         req = urllib.request.Request(url, headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=30) as resp:
-            return resp.read().decode("utf-8", "replace")
+            raw = resp.read()
+        if raw[:2] == b"\x1f\x8b":  # manche Server schicken gzip, ohne dass wir es anfordern
+            raw = gzip.decompress(raw)
+        return raw.decode("utf-8", "replace")
 
     def _feed(self, label_url):
         label, url = label_url

@@ -1,9 +1,12 @@
+import gzip
+import io
 import json
 import os
 import sys
 import tempfile
 import unittest
 from datetime import date
+from unittest import mock
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "radar"))
 from archive import Archive, norm_url  # noqa: E402
@@ -355,6 +358,19 @@ def day_fixture():
             "github": {"items": [repo("a/b", 2, einsatz="Werkzeuge/MCP", pruefung="ok", urteil="vorschlag",
                                       verwendung="beobachten", urteil_kurz="k"),
                                  repo("c/d", 1, einsatz="Sonstiges")]}}
+
+
+class GzipFeedTest(unittest.TestCase):
+    def _get(self, raw):
+        with mock.patch.object(fetch_news.urllib.request, "urlopen", return_value=io.BytesIO(raw)):
+            return fetch_news.NewsFetcher({})._get("https://x")
+
+    def test_compressed_answer_is_unpacked(self):
+        # deepmind.google schickt mitunter gzip, obwohl nicht angefordert
+        self.assertEqual(self._get(gzip.compress("<ü/>".encode())), "<ü/>")
+
+    def test_plain_answer_is_unchanged(self):
+        self.assertEqual(self._get("<ü/>".encode()), "<ü/>")
 
 
 class QuelleAbgeschaltetTest(unittest.TestCase):

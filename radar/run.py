@@ -36,6 +36,24 @@ SOURCES = {"news": (NewsFetcher, "News"), "github": (GitHubFetcher, "GitHub"),
            "reddit": (RedditFetcher, "Reddit")}
 
 
+def active_sources(cfg):
+    """Quellen, die nicht per "enabled": false in config.json abgeschaltet sind."""
+    return [k for k in SOURCES if cfg[k].get("enabled", True)]
+
+
+def fill_missing(day, cfg):
+    """Nicht abgerufene Quellen leer ergänzen; abgeschaltete tragen "aus" und werden nicht angezeigt."""
+    active = active_sources(cfg)
+    for k in SOURCES:
+        empty = {"headline": "", "items": [], "candidates": 0, "fetched": 0, "failures": []}
+        day.setdefault(k, empty if k in active else {**empty, "aus": True})
+
+
+def result_text(day):
+    names = {"news": "News", "github": "Repos", "reddit": "Reddit-Beiträge"}
+    return ", ".join(f"{len(day[k]['items'])} {names[k]}" for k in SOURCES if not day[k].get("aus"))
+
+
 def log(msg):
     line = f"{datetime.now():%Y-%m-%d %H:%M:%S} {msg}"
     print(line, flush=True)
@@ -81,7 +99,7 @@ def latest_json(cfg, day):
         "github": {"count": len(day["github"]["items"]), "headline": no_mentions(day["github"]["headline"]),
                    "top": top(day["github"]["items"])},
         "reddit": {"count": len(day["reddit"]["items"]), "headline": no_mentions(day["reddit"]["headline"]),
-                   "top": top(day["reddit"]["items"])},
+                   "top": top(day["reddit"]["items"]), "aus": bool(day["reddit"].get("aus"))},
     }
 
 
@@ -136,7 +154,7 @@ def run(args):
         log(f"heute ({today}) schon gelaufen — nichts zu tun")
         return 0
 
-    sources = args.only or list(SOURCES)
+    sources = args.only or active_sources(cfg)
     fetchers = {k: SOURCES[k][0](cfg[k], log=log) for k in sources}
     with ThreadPoolExecutor(len(fetchers)) as ex:
         jobs = {k: ex.submit(f.fetch) for k, f in fetchers.items()}
@@ -169,9 +187,7 @@ def run(args):
         arc.record(new[k], {i["key"] for i in items}, today)
         if k == "news":
             arc.remember_titles([i["headline_de"] for i in items if i.get("headline_de")], today)
-    for k in SOURCES:
-        day.setdefault(k, {"headline": "", "items": [], "candidates": 0, "fetched": 0,
-                           "failures": []})
+    fill_missing(day, cfg)
     notes = enrich(day, cfg, today, review="github" in sources)
     day["generated"] = datetime.now().strftime("%Y-%m-%d %H:%M")
     counts = {k: len(day[k]["items"]) for k in SOURCES}
@@ -182,9 +198,7 @@ def run(args):
 
     status = {"last_date": today.isoformat(),
               "last_check": datetime.now().strftime("%Y-%m-%d %H:%M"),
-              "last_result": (f"{counts['news']} News, {counts['github']} Repos, "
-                              f"{counts['reddit']} Reddit-Beiträge"
-                              if has_news else "keine Neuigkeiten")}
+              "last_result": result_text(day) if has_news else "keine Neuigkeiten"}
     with open(STATUS, "w") as f:
         json.dump(status, f, indent=1, ensure_ascii=False)
     if has_news:

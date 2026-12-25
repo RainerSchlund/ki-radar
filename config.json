@@ -43,6 +43,8 @@
     ]
   },
   "reddit": {
+    "enabled": false,
+    "_hinweis": "Reddit hat seine öffentlichen RSS-Feeds am 13.11.2026 abgeschaltet (alle Abrufe 404). Mit enabled=true wieder einschalten, sobald es einen anderen Zugang gibt.",
     "request_pause_seconds": 65,
     "window_hours": 48,
     "domains": [

@@ -17,6 +17,7 @@ import pruefung  # noqa: E402
 import pruefschema  # noqa: E402
 import render  # noqa: E402
 import reviews as reviews_mod  # noqa: E402
+import run as run_mod  # noqa: E402
 import skill_liste  # noqa: E402
 
 TRENDING = """<article class="Box-row"><h2 class="h3 lh-condensed">
@@ -354,6 +355,33 @@ def day_fixture():
             "github": {"items": [repo("a/b", 2, einsatz="Werkzeuge/MCP", pruefung="ok", urteil="vorschlag",
                                       verwendung="beobachten", urteil_kurz="k"),
                                  repo("c/d", 1, einsatz="Sonstiges")]}}
+
+
+class QuelleAbgeschaltetTest(unittest.TestCase):
+    CFG = {"news": {}, "github": {}, "reddit": {"enabled": False}, "site_url": "https://x"}
+
+    def _day(self, cfg):
+        part = {"headline": "h", "items": [], "candidates": 0, "fetched": 0, "failures": []}
+        day = {"date": "2026-12-26", "generated": "x", "news": dict(part), "github": dict(part)}
+        run_mod.fill_missing(day, cfg)
+        return day
+
+    def test_disabled_source_is_not_fetched(self):
+        self.assertEqual(run_mod.active_sources(self.CFG), ["news", "github"])
+        self.assertEqual(run_mod.active_sources({**self.CFG, "reddit": {}}), ["news", "github", "reddit"])
+
+    def test_disabled_source_is_hidden_everywhere(self):
+        day = self._day(self.CFG)
+        self.assertNotIn("Reddit", render.day_page(day, None, None, {}))
+        self.assertEqual(run_mod.result_text(day), "0 News, 0 Repos")
+        self.assertTrue(run_mod.latest_json(self.CFG, day)["reddit"]["aus"])
+
+    def test_enabled_source_is_still_shown(self):
+        cfg = {**self.CFG, "reddit": {}}
+        day = self._day(cfg)
+        self.assertIn("Reddit heute", render.day_page(day, None, None, {}))
+        self.assertIn("0 Reddit-Beiträge", run_mod.result_text(day))
+        self.assertFalse(run_mod.latest_json(cfg, day)["reddit"]["aus"])
 
 
 class LeitstandTest(unittest.TestCase):

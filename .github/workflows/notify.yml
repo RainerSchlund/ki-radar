@@ -27,6 +27,8 @@ jobs:
               mark = {3: "🔴", 2: "🟠", 1: "⚪"}
               return "\n".join(f"- {mark.get(t['importance'], '⚪')} **{t['title']}** — {t['what']}" for t in sec["top"])
           news = d.get("news") or {"count": 0, "headline": "", "top": []}
+          rd = d["reddit"]
+          reddit = "" if rd.get("aus") else f"**Reddit ({rd['count']} Beiträge):** {rd['headline']}\n\n{lines(rd)}\n"
           body = f"""## [➜ Dashboard vom {d['date']} öffnen]({d['url']})
 
           ### News des Tages ({news['count']})
@@ -39,14 +41,11 @@ jobs:
 
           {lines(d['github'])}
 
-          **Reddit ({d['reddit']['count']} Beiträge):** {d['reddit']['headline']}
-
-          {lines(d['reddit'])}
-
+          {reddit}
           [Archiv aller Ausgaben]({d['archive_url']}) · @{d['notify']}
           """
           body = "\n".join(l.strip() if l.startswith("          ") else l for l in body.splitlines())
-          title = f"KI-Radar {d['date']}: {news['count']} News, {d['github']['count']} Repos, {d['reddit']['count']} Reddit-Beiträge"
+          title = f"KI-Radar {d['date']}: {news['count']} News, {d['github']['count']} Repos" + ("" if rd.get("aus") else f", {rd['count']} Reddit-Beiträge")
           subprocess.run(["gh", "label", "create", "ausgabe", "--color", "3b5bdb", "-R", os.environ["REPO"]], check=False)
           old = subprocess.run(["gh", "issue", "list", "-R", os.environ["REPO"], "--label", "ausgabe",
                                 "--state", "open", "--json", "number", "-q", ".[].number"],

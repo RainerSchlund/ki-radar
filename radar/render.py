@@ -190,26 +190,36 @@ def day_page(d, prev_d, next_d, reviews=None):
         news_html = f"""<div class="lead"><h3>Tagesüberblick</h3>{esc(nw['headline'])}</div>
 <section class="rubrik"><h2 class="big"><span class="dot" style="background:var(--accent)"></span>News des Tages</h2>
 <div class="newsgrid">{''.join(news_card(n) for n in nw['items']) or '<div class="empty">Heute nichts Neues von Belang.</div>'}</div></section>"""
+    gh_cards = ''.join(gh_card(r, review_of(r)) for r in gh['items']) or '<div class="empty">Heute nichts Neues von Belang.</div>'
+    if rd.get("aus"):  # Quelle abgeschaltet: gar nicht zeigen statt als leere Rubrik
+        rd_stat = rd_status = ""
+        watched = f"""<section class="rubrik"><h2 class="big">Gezielt beobachtet: GitHub</h2>
+<div class="box" style="margin:14px 0 18px"><h3>GitHub heute</h3>{esc(gh['headline'])}</div>
+<div class="newsgrid">{gh_cards}</div></section>"""
+    else:
+        rd_stat = f"""
+<div class="stat"><b>{len(rd['items'])}</b><span>Reddit-Beiträge</span></div>"""
+        rd_status = f" · Reddit {rd['fetched']} abgerufen, {len(rd['failures'])} Fehler"
+        watched = f"""<section class="rubrik"><h2 class="big">Gezielt beobachtet: GitHub &amp; Reddit</h2>
+<div class="lage"><div class="box"><h3>GitHub heute</h3>{esc(gh['headline'])}</div>
+<div class="box"><h3>Reddit heute</h3>{esc(rd['headline'])}</div></div>
+<div class="cols"><section><h2><span class="dot" style="background:var(--gh)"></span>GitHub · Repos</h2>
+{gh_cards}</section>
+<section><h2><span class="dot" style="background:var(--rd)"></span>Reddit · Blogs, Meinungen, Berichte</h2>
+{''.join(rd_card(p) for p in rd['items']) or '<div class="empty">Heute nichts Neues von Belang.</div>'}</section></div></section>"""
     body = f"""<header><h1>KI-Radar <small>{long_date(d['date'])}</small></h1><nav>{nav}</nav></header>
 <div class="stats" style="margin-top:14px"><div class="stat"><b>{len(nw['items'])}</b><span>News</span></div>
-<div class="stat"><b>{len(gh['items'])}</b><span>Repos</span></div>
-<div class="stat"><b>{len(rd['items'])}</b><span>Reddit-Beiträge</span></div>
+<div class="stat"><b>{len(gh['items'])}</b><span>Repos</span></div>{rd_stat}
 <div class="stat"><b>{nw['candidates'] + gh['candidates'] + rd['candidates']}</b><span>neue Kandidaten geprüft</span></div></div>
 <details class="filter"><summary>Nach Kategorie filtern</summary><div class="chips">{''.join(f'<button class="chip" data-cat="{esc(c)}">{esc(c)}</button>' for c in cats)}</div></details>
 {''.join(f'<p class="hinweis">⚠ {esc(n)}</p>' for n in d.get('hinweise', []))}
 {news_html}
-<section class="rubrik"><h2 class="big">Gezielt beobachtet: GitHub &amp; Reddit</h2>
-<div class="lage"><div class="box"><h3>GitHub heute</h3>{esc(gh['headline'])}</div>
-<div class="box"><h3>Reddit heute</h3>{esc(rd['headline'])}</div></div>
-<div class="cols"><section><h2><span class="dot" style="background:var(--gh)"></span>GitHub · Repos</h2>
-{''.join(gh_card(r, review_of(r)) for r in gh['items']) or '<div class="empty">Heute nichts Neues von Belang.</div>'}</section>
-<section><h2><span class="dot" style="background:var(--rd)"></span>Reddit · Blogs, Meinungen, Berichte</h2>
-{''.join(rd_card(p) for p in rd['items']) or '<div class="empty">Heute nichts Neues von Belang.</div>'}</section></div></section>
+{watched}
 <footer>Linke Randfarbe = Wichtigkeit (rot: heute ansehen, orange: lohnend, grau: zur Kenntnis).
 Jeder Eintrag erscheint nur einmal; das Archiv merkt sich, was schon gezeigt wurde.
 Urteile über Repos stammen aus einer automatischen Prüfung und gelten als vorläufig, bis sie von Hand bestätigt sind.<br>
 Quellenstatus: News {nw['fetched']} abgerufen, {len(nw['failures'])} Fehler · GitHub {gh['fetched']} abgerufen,
-{len(gh['failures'])} Fehler · Reddit {rd['fetched']} abgerufen, {len(rd['failures'])} Fehler{(' — ' + esc('; '.join((nw['failures'] + gh['failures'] + rd['failures'])[:8]))) if nw['failures'] or gh['failures'] or rd['failures'] else ''}<br>
+{len(gh['failures'])} Fehler{rd_status}{(' — ' + esc('; '.join((nw['failures'] + gh['failures'] + rd['failures'])[:8]))) if nw['failures'] or gh['failures'] or rd['failures'] else ''}<br>
 Erzeugt {esc(d['generated'])}</footer>"""
     return page(f"KI-Radar {d['date']}", body)
 
@@ -222,7 +232,7 @@ def index_page(days, status):
 <td>{esc(d.get('news', {}).get('headline') or (d['github']['headline'] + ' ' + d['reddit']['headline']))}</td></tr>""" for d in reversed(days))
     latest = f'<p>Neueste Ausgabe: <a href="days/{days[-1]["date"]}.html">{long_date(days[-1]["date"])}</a></p>' if days else ""
     body = f"""<header><h1>KI-Radar <small>Archiv</small></h1></header>
-<p style="color:var(--muted)">Tägliches Briefing zu KI in Software- und Spieleentwicklung: News des Tages, dazu gezielt beobachtet GitHub und Reddit.
+<p style="color:var(--muted)">Tägliches Briefing zu KI in Software- und Spieleentwicklung: News des Tages, dazu gezielt beobachtet GitHub (bis November 2026 auch Reddit).
 Zuletzt geprüft: {esc(status.get('last_check', '–'))} ({esc(status.get('last_result', ''))}). Tage ohne Neuigkeiten erscheinen hier nicht.</p>
 {latest}<table><tr><th>Datum</th><th>News</th><th>Repos</th><th>Reddit</th><th>Tageslage</th></tr>{rows}</table>"""
     return page("KI-Radar", body)

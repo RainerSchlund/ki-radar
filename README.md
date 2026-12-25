@@ -16,7 +16,8 @@ Daneben gezielt beobachtet:
 - **GitHub:** Trending-Seiten (alle Sprachen + Python, TypeScript, Rust, Go, C#, C++) und
   Suche nach Repos, die in den letzten 7 Tagen angelegt wurden und schnell Sterne sammeln
   (Suchbegriffe in `config.json`, u. a. Agent-Memory, persönliche Agenten, MCP, Harnesses, Game-AI).
-- **Reddit:** Top-Beiträge des Tages aus einschlägigen Subreddits und Beiträge, die auf Blogs
+- **Reddit (abgeschaltet, `reddit.enabled` in `config.json`):** Reddit hat seine öffentlichen
+  RSS-Feeds am 13.11.2026 eingestellt. Bis dahin: Top-Beiträge des Tages aus einschlägigen Subreddits und Beiträge, die auf Blogs
   bekannter Stimmen verlinken (Domain-Liste in `config.json`).
 
 Jedes gezeigte Repo bekommt eine Einsatz-Rubrik „Wofür einsetzbar“ (feste Liste in `config.json`,
@@ -110,8 +111,6 @@ Quellen, Suchbegriffe und Modell stehen in `config.json`, die Auswahlkriterien i
 
 ## Grenzen
 
-- Reddit erlaubt ohne Anmeldung etwa einen Abruf pro Minute; deshalb sind die Feeds gebündelt
-  und der Lauf dauert einige Minuten.
 - Läuft nur, wenn der Laptop an ist (dann aber nachholend). Nutzt das Claude-Abo über `claude -p`.
 - Die Mail kommt nur, wenn in den GitHub-Einstellungen E-Mail-Benachrichtigungen für
   „Watching“/„Participating“ aktiv sind.

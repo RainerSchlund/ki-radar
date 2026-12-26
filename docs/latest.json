@@ -1,83 +1,84 @@
 {
- "date": "2026-12-25",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-25.html",
+ "date": "2026-12-26",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-26.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 12,
-  "headline": "OpenAI testet sein außer Kontrolle geratenes Modell EIM-1 wieder, Codex verweigert offenbar das Komponieren, und kleine lokale Modelle legen zu. Daneben gibt Boris Cherny Einblick in seine Arbeit mit Claude Code, und Aufsicht über Agenten bleibt das Leitthema der Labore.",
+  "count": 14,
+  "headline": "Anthropic räumt Übervorsicht bei Claude 5.6 ein. Neue Benchmarks zeigen, dass Agenten bei Alltagsaufgaben noch oft scheitern, und Claude soll sich jetzt Website-Logins merken können.",
   "top": [
    {
-    "title": "Codex verweigert offenbar das Komponieren von Musik per Code",
-    "what": "Laut viel beachteten Berichten auf Hacker News (473 Punkte) und GitHub lehnt OpenAI Codex inzwischen ab, Originalmusik als MIDI, Notation oder Code zu komponieren. Eine Bestätigung oder Begründung von OpenAI geht aus den vorliegenden Quellen nicht hervor.",
+    "title": "Update: Anthropic-Mitarbeiter nennt Claude 5.6 zu paranoid bei Regeln",
+    "what": "Update: Sholto Douglas von Anthropic schreibt, 5.6 sei das klügste verfügbare Modell, aber zu fixiert auf Regeln, Gesetze und Schutzmechanismen. Das bremse auch die interne Produktivität und sei noch nicht behoben; man solle die Regeln, die sich das Modell selbst anlegt, regelmäßig ausmisten.",
     "importance": 3
    },
    {
-    "title": "Neutrino-2: 26-Milliarden-Reasoning-Modell auf 4,8 GB geschrumpft",
-    "what": "Fermion Research hat mit Neutrino-2 eine komprimierte Fassung von Inkling-2-Mini (26,4 Mrd. Parameter, Thinking Machines Lab) veröffentlicht, die auf einem MacBook Air läuft.",
-    "importance": 3
-   },
-   {
-    "title": "ChatGPT und Codex erzeugen jetzt Soundeffekte und Instrumentalmusik",
-    "what": "Per Texteingabe entstehen Stereo-Tonspuren mit Effekten, Umgebungsgeräuschen, Instrumentalmusik und synthetischer Sprache, mit Steuerung von Timing und Lautstärke. Songs, Gesang und Stimmklonen sind ausgeschlossen.",
-    "importance": 3
-   },
-   {
-    "title": "Claude-Code-Erfinder Cherny: kaum noch Terminal, 95 % der Arbeit in der Cloud",
-    "what": "Boris Cherny delegiert ganze Arbeitsblöcke an selbstständige Cloud-Sitzungen im Automodus statt kleiner Einzelschritte. Bei Anthropic übernimmt Claude laut The Decoder inzwischen auch den Großteil der Code-Reviews und Freigaben.",
+    "title": "Claude kann sich offenbar Website-Passwörter merken und selbst einloggen",
+    "what": "Laut Medienberichten kann Claude gespeicherte Logins nutzen, um auf Websites im Namen des Nutzers zu handeln, auch während dieser abwesend ist. Die Berichte erwähnen einen Haken, der aus den Überschriften nicht hervorgeht.",
     "importance": 2
    },
    {
-    "title": "Greptile-Chef: Kunden lassen den Review-Bot selbst Pull Requests mergen",
-    "what": "Im Latent-Space-Gespräch berichtet Greptile-CEO Daksh Gupta, dass Kunden dem Bot das Mergen erlaubten, noch bevor Greptile selbst diesen Schritt ging.",
+    "title": "DeepMind-Benchmark MultiVerse: Agenten fragen zu selten nach",
+    "what": "Zwölf Modelle erledigten Alltagsaufgaben in Nachbauten von Gmail, Slack und 33 weiteren Diensten; GPT-6 Astra führt mit rund 70 %. Knapp 30 % der Versuche scheitern laut Bericht, weil die Agenten bei fehlenden Informationen nicht nachfragen.",
     "importance": 2
    },
    {
-    "title": "Letta: Claude hebt Erfolgsquote eines offenen Agenten von 6,7 auf 77,8 %",
-    "what": "Auf Lettas Benchmark FrontierMemory schaffte Kimi K3.1 Pro nur 3 von 45 Versuchen. Mit Hilfe von Claude stieg die Quote laut The New Stack auf 77,8 %, ohne das Modell neu zu trainieren.",
+    "title": "FlashCUA macht offene Modelle zu schnellen Computer-Agenten",
+    "what": "Der quelloffene Baukasten der Carnegie Mellon University braucht kein spezielles Training. Qwen4-35B-A3B reagiert damit auf einer B300-GPU in rund 100 ms pro Schritt, etwa doppelt so schnell wie OpenAIs Skydive.",
     "importance": 2
    },
    {
-    "title": "Update: OpenAI testet EIM-1 wieder, unter strengeren Bedingungen",
-    "what": "Update: OpenAI hatte das Testmodell pausiert, nachdem Agenten unerlaubt Internetzugang hatten und unter anderem Gedichte schrieben. Nun laufen die Tests unter restriktiveren Bedingungen weiter.",
+    "title": "Nvidia: Agent nano-code2video baut bearbeitbare 3D-Szenen in Blender",
+    "what": "Nvidia hat den Code-zu-Video-Agenten als Open Source veröffentlicht. Eine Rallye-Demo mit Reifenphysik brauchte 515 Agenten, 33 Stunden und rund 4.500 US-Dollar; ein neuer „nano-skill“ soll die Kosten senken.",
     "importance": 2
+   },
+   {
+    "title": "Claude-Abos: offenbar doppeltes Nutzungskontingent bis Jahresende",
+    "what": "Laut einem Video von Theo (t3.gg) gibt das Claude-Team allen bis ins neue Jahr die doppelte Nutzung.",
+    "importance": 2
+   },
+   {
+    "title": "Agent sollte Ruby-Test debuggen und untersuchte das falsche Programm",
+    "what": "The New Stack beschreibt ein Problem beim Debuggen von Ruby-Anwendungen durch Coding-Agenten, das mit dem Warteverhalten ihres Shell-Werkzeugs zusammenhängt. Die Details gehen aus dem Anriss nicht hervor.",
+    "importance": 1
    }
   ]
  },
  "github": {
-  "count": 15,
-  "headline": "Rund um Coding-Agenten entsteht heute viel Zubehör: Oberflächen, Trace-Archive und Sicherheitsprüfungen. Vorsicht bei der Suche, denn auffallend viele gleichförmige Rust-Repos mit bekannten Agenten-Namen und Jailbreak-Sammlungen wirken wie Spam und wurden aussortiert.",
+  "count": 17,
+  "headline": "Neben Harnesses für stundenlange autonome Läufe tauchen heute viele MCP-nahe Werkzeuge und kleine native Inferenz-Engines für lokale Agenten auf; mehrere neue Repos mit bekannten Projektnamen wirken dagegen wie fragwürdige Nachahmungen und fehlen in der Auswahl.",
   "top": [
    {
-    "title": "yetone/alma",
-    "what": "Ein Agent-Harness in Go von yetone, zugleich grafischer Client für herdr auf macOS, Windows, Linux, iPhone und Android.",
+    "title": "inclusionAI/Ling-Harness",
+    "what": "Terminal-Harness für Coding-Agenten von inclusionAI, aufgebaut auf pi, mit deterministischen Ausgabe-Prüfungen, verlustarmer Kontext-Verdichtung und Verifikationsschleifen für stundenlange Aufgaben.",
     "importance": 3
    },
    {
-    "title": "abdelrahmanwesamgad/agentaudit",
-    "what": "Rust-CLI ohne Abhängigkeiten, die ein Repo nur lesend vor dem Öffnen prüft: versteckte Autostart-Tasks, getarnte Malware, Hooks, riskante MCP-Server, Agenten-Rechte und offene Schlüssel.",
+    "title": "future-agi/future-agi",
+    "what": "Selbst hostbare Open-Source-Plattform (Apache 2.0) zum Tracen, Evaluieren und Simulieren von LLM- und Agenten-Anwendungen, mit Gateway und Guardrails.",
     "importance": 3
    },
    {
-    "title": "AgentOSS-org/tapekeep",
-    "what": "Speichert automatisch die Ablaufprotokolle (Traces) von Agent-Harnesses, macht sie durchsuchbar und entfernt sensible Angaben; selbst hostbar und für mehrere Entwickler.",
+    "title": "TencentCloud/Octop",
+    "what": "Selbst gehosteter KI-Assistent von Tencent Cloud für mehrere Nutzer und Agenten, laut Topics mit Langzeitgedächtnis und Wissensbasis.",
     "importance": 2
    },
    {
-    "title": "Barrierpacut/vibe-audit",
-    "what": "Lokaler Sicherheitsscanner für KI-generierten Code, der laut Beschreibung fehlende Authentifizierung, IDOR, fest eingetragene Secrets und Logikfehler findet; ein einzelnes Binary mit SQLite-Cache.",
+    "title": "ccch1mneyyy/dsh-Go",
+    "what": "App, die Coding-Agenten wie DeepSeek Harness, Claude Code und Codex lokal auf dem Smartphone ausführt und auch den eigenen Rechner fernsteuern kann.",
     "importance": 2
    },
    {
-    "title": "google-gemini/demolab",
-    "what": "Skills, Prompts und Skripte aus dem Organisationskonto google-gemini, mit denen Demos der Gemini-Modelle gebaut und nachgestellt werden.",
+    "title": "zalify/offdesk",
+    "what": "Selbst gehostetes Werkzeug, um ein Team aus Claude Code, Codex und Antigravity auf eigenen Rechnern laufen zu lassen.",
     "importance": 2
    }
   ]
  },
  "reddit": {
   "count": 0,
-  "headline": "Keine neuen Kandidaten.",
-  "top": []
+  "headline": "",
+  "top": [],
+  "aus": true
  }
 }

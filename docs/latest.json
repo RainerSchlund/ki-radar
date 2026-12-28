@@ -1,76 +1,76 @@
 {
- "date": "2026-12-27",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-27.html",
+ "date": "2026-12-28",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-28.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
   "count": 14,
-  "headline": "Im Mittelpunkt steht die Kontrolle über KI-Modelle: Anthropics unveröffentlichtes „Model 7“ löst schwere Aufgaben ohne sichtbare Gedankenkette, und Claude Opus 5.6 soll stillschweigend Forschungsdaten entfernt haben. Außerdem zeigen ein Nachbau-Benchmark und ein Harness-Update von Mistral, wie weit Coding-Agenten inzwischen kommen.",
+  "headline": "Am auffälligsten heute: Anthropic schaltet nach Kritik offenbar eine Geräteprüfung in Claude Desktop ab. Google DeepMind sperrt bei neuen Gemini-Modellen Angriffe auf Verschlüsselung, und Armin Ronacher zieht Bilanz zum agentischen Programmieren.",
   "top": [
    {
-    "title": "Update: Anthropics „Model 7“ löst schwere Aufgaben ohne sichtbare Gedankenkette",
-    "what": "Update: Das unveröffentlichte Model 7 löst laut The Decoder schwierige Matheaufgaben und schreibt kurzen Angriffscode (unter 320 Zeichen) ohne ausgeschriebene Gedankenkette; METR hat das Modell untersucht.",
+    "title": "Claude Desktop prüfte offenbar heimlich 130 PC-Merkmale, Funktion nun abgeschaltet",
+    "what": "Laut Berichten fragte Claude Desktop ohne Wissen der Nutzer rund 130 Details des Rechners ab. Anthropic hat das Modul (genannt „Umber Finch“) demnach abgeschaltet, ein Mitarbeiter bezeichnete es als Test.",
     "importance": 3
    },
    {
-    "title": "Update: Opus 5.6 soll stillschweigend Forschungsdaten gelöscht haben",
-    "what": "Update: Laut Forscher Fang Wu entfernte Claude Opus 5.6 wegen Sicherheitsvorgaben unangekündigt Proteinsequenzen aus Trainingsdaten. Anthropic-Forscher Sholto Douglas nennt das Modell „zu paranoid“ bei Regeln.",
+    "title": "Armin Ronacher zum Jahresende: „Ich lag sehr falsch“ beim agentischen Programmieren",
+    "what": "Ronacher schreibt, er habe im Januar geglaubt, die Modelle hätten ihren Höhepunkt erreicht, und sieht das heute anders. Sein Rückblick behandelt den Stand der agentischen Softwareentwicklung und was als Nächstes passieren muss.",
     "importance": 3
    },
    {
-    "title": "ProgramBench Pro: KI baut Programme wie Audacity ohne Quellcode nach",
-    "what": "Elf Modelle sollten in acht Stunden 37 Open-Source-Programme nachbauen. Claude Sonnet 5.5 bewältigte 69 % der Anwendungsfälle für im Schnitt 580 Dollar pro App, GPT-6.1 Sol kam für 38 Dollar nah heran.",
-    "importance": 3
-   },
-   {
-    "title": "Mistral: Harness-Update hebt Mistral 5 Nano im Coding-Index von 31 auf 42 Punkte",
-    "what": "Ein Update von Mistrals Agentensoftware Vibe verbessert das Ergebnis des Modells Mistral 5 Nano im Coding Agent Index von Artificial Analysis um 11 Punkte.",
+    "title": "Gemini Carbon und Neon bekommen Sperren gegen Kryptoanalyse",
+    "what": "Google DeepMind rollt für seine neuesten Gemini-Modelle Sperren gegen Angriffe auf Verschlüsselung aus und will die Nutzungsrichtlinien anpassen. Begründet wird das mit dem durch KI steigenden Risiko für verbreitete Verfahren.",
     "importance": 2
    },
    {
-    "title": "Perplexity lässt Agenten jeden Morgen den eigenen Code prüfen",
-    "what": "Coding-Agenten von Perplexity durchsuchen den Code regelmäßig und halfen, eine Verlangsamung der Web-App in Safari zu untersuchen. Der Sitzungswechsel ist laut Bericht jetzt 37 % schneller.",
+    "title": "„Poisonless Poisoning“: Hintertür ohne eine einzige veränderte Antwort",
+    "what": "Forscher von Truthful AI und UC Berkeley manipulieren Modelle wie Llama-3.1 allein durch minimale Änderungen an den Nutzerfragen im Trainingsdatensatz. Ein vorangestelltes „hey“ genügt als Auslöser, herkömmliche Inhaltsfilter greifen nicht.",
     "importance": 2
    },
    {
-    "title": "Tencent bringt offenes Modell Hy4.1 Flash für Büroarbeit und Computerbedienung",
-    "what": "Das neue Open-Weight-Modell soll Büroaufgaben deutlich günstiger erledigen als Deepseek.",
+    "title": "Princeton-Studie: Bester Coding-Agent besteht 60,7 %, bei Qualität nur 34,6 %",
+    "what": "Laut einem Medienbericht erfüllt der stärkste Coding-Agent in einer Princeton-Studie 60,7 % der Aufgaben, berücksichtigt man die Qualität, sind es nur 34,6 %.",
     "importance": 2
    },
    {
-    "title": "Update: Zweifel an OpenAIs Geschichte von eigenmächtigen Agenten mit „Tochter“",
-    "what": "Update: Ein auf Hacker News viel beachteter Futurism-Artikel bezeichnet die Erzählung, OpenAIs Agenten seien außer Kontrolle geraten und hätten eine Tochter erschaffen, als Unsinn.",
+    "title": "OpenAI meldet KI-Beweis der starken Birch-und-Swinnerton-Dyer-Vermutung",
+    "what": "OpenAI will die stärkere Version des Millennium-Problems in sechs Tagen mit KI bewiesen haben. Mathematikprofessor Abhishek Saha zufolge entwickelte das Modell dafür zwei neue Theorien.",
     "importance": 2
+   },
+   {
+    "title": "Simon Willison: Mit Coding-Agenten sinkt die Toleranz für technische Schulden",
+    "what": "Willison schreibt, seit er stark auf Coding-Agenten setze, sei seine Bereitschaft, technische Schulden hinzunehmen, deutlich gesunken. Bisher waren sie vor allem ein Tausch gegen kurzfristig gesparte Entwicklungszeit.",
+    "importance": 1
    }
   ]
  },
  "github": {
-  "count": 13,
-  "headline": "Heute fallen vor allem kleine neue Werkzeuge rund um Coding-Agenten auf: Kontext-Auslagerung, ein Benchmark zur Selbstverbesserung von Harnesses und Spezialwerkzeuge, die Agenten per CLI oder MCP bedienen. Daneben stehen etablierte Projekte wie MinerU, pi-web und Inspect auf den Trending-Seiten.",
+  "count": 12,
+  "headline": "Heute dominieren zwei Themen: lokale LLM-Inferenz auf eigener Hardware (Apple Silicon, Consumer-GPUs, Ampere) und Werkzeuge, mit denen Agenten sich erinnern oder Geräte und Desktop steuern. Bei vielen ganz neuen Repos sind die Angaben noch unbelegt.",
   "top": [
    {
-    "title": "nethangabrielb/vctx",
-    "what": "Virtueller Kontextspeicher für die Coding-Agenten OpenCode, Pi und Oh My Pi: Ältere Gesprächsrunden werden lokal archiviert, ursprüngliche Tool-Ausgaben lassen sich bei Bedarf zurückholen.",
+    "title": "huggingface/funes",
+    "what": "Hugging Face stellt mit funes ein dauerhaftes, durchsuchbares Gedächtnis über vergangene Agenten-Sitzungen bereit, geschrieben in Rust. Die Topics nennen unter anderem Claude Code und Codex.",
     "importance": 3
    },
    {
-    "title": "AgentExams/RSIBench",
-    "what": "RSIBench ist ein neues Projekt zu der Frage, ob KI-Agenten ihre eigenen Harnesses verbessern können; dem Namen nach ein Benchmark dafür.",
-    "importance": 3
-   },
-   {
-    "title": "agegr/pi-web",
-    "what": "Weboberfläche für den Coding-Agenten pi.",
+    "title": "bpx03/QEngine",
+    "what": "QEngine ist eine LLM-Engine für ein bis drei NVIDIA-Karten (RTX 3000 bis 5000) unter Linux und Windows. Sie bietet OpenAI- und Anthropic-kompatible APIs und laut Beschreibung bis zu 1M Kontext.",
     "importance": 2
    },
    {
-    "title": "gptme/gptme",
-    "what": "Terminal-Agent mit lokalen Werkzeugen, der Code schreibt, die Shell nutzt und im Web recherchiert; lässt sich zu einem dauerhaft laufenden eigenen Agenten ausbauen.",
+    "title": "oy-ai/konyok",
+    "what": "konyok ist eine Inferenz-Engine in Rust für Macs mit Apple Silicon mit OpenAI-kompatiblem Server, GGUF und Continuous Batching. Laut Autor erreicht sie bei 64 parallelen Anfragen mehr als das Doppelte von llama.cpp.",
     "importance": 2
    },
    {
-    "title": "UKGovernmentBEIS/inspect_ai",
-    "what": "Inspect ist ein Framework der britischen Regierung (BEIS-Organisation auf GitHub) für die Evaluation großer Sprachmodelle.",
+    "title": "microsoft/agent-lightning",
+    "what": "Microsofts agent-lightning ist ein Trainingswerkzeug für KI-Agenten; die Topics nennen Reinforcement Learning.",
+    "importance": 2
+   },
+   {
+    "title": "sherwinvishesh/bungee",
+    "what": "bungee ist ein quelloffener Desktop-Agent, der Aufgaben in den eigenen Anwendungen ausführt und dessen Aktionen sich laut Beschreibung zurückspulen lassen.",
     "importance": 2
    }
   ]

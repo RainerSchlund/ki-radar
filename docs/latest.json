@@ -1,76 +1,76 @@
 {
- "date": "2026-12-28",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-28.html",
+ "date": "2026-12-29",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-29.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
   "count": 14,
-  "headline": "Am auffälligsten heute: Anthropic schaltet nach Kritik offenbar eine Geräteprüfung in Claude Desktop ab. Google DeepMind sperrt bei neuen Gemini-Modellen Angriffe auf Verschlüsselung, und Armin Ronacher zieht Bilanz zum agentischen Programmieren.",
+  "headline": "Claude Desktop und die Folgen von „Umber Finch“, AWS bringt OpenAIs Codex-Agentenschleife als Managed Service (Preview), und bei Mistral gab es einen Einbruch mit Aufruf zum Rotieren von Zugangsdaten. Dazu kommen Befunde zum Programmieren mit Agenten: Präzise Vorgaben zählen weiterhin, und die menschliche Code-Review gerät unter Druck.",
   "top": [
    {
-    "title": "Claude Desktop prüfte offenbar heimlich 130 PC-Merkmale, Funktion nun abgeschaltet",
-    "what": "Laut Berichten fragte Claude Desktop ohne Wissen der Nutzer rund 130 Details des Rechners ab. Anthropic hat das Modul (genannt „Umber Finch“) demnach abgeschaltet, ein Mitarbeiter bezeichnete es als Test.",
+    "title": "Mistral meldet Sicherheitsvorfall: Zugangsdaten rotieren",
+    "what": "Mistral AI hat einen Einbruch offengelegt und fordert Nutzer auf, Zugangsdaten zu erneuern. Laut Golem waren Kunden-Sandboxes betroffen, und das Unternehmen kann nicht genau feststellen, welche Daten kopiert wurden.",
     "importance": 3
    },
    {
-    "title": "Armin Ronacher zum Jahresende: „Ich lag sehr falsch“ beim agentischen Programmieren",
-    "what": "Ronacher schreibt, er habe im Januar geglaubt, die Modelle hätten ihren Höhepunkt erreicht, und sieht das heute anders. Sein Rückblick behandelt den Stand der agentischen Softwareentwicklung und was als Nächstes passieren muss.",
+    "title": "Update: Prüfwerkzeug zeigt, ob Claudes versteckter Gerätecheck lief",
+    "what": "Ein auf GitHub veröffentlichtes Werkzeug soll prüfen, ob der inzwischen abgeschaltete Gerätecheck von Claude Desktop auf dem eigenen Rechner ausgeführt wurde. Laut The Decoder hieß das Modul „Umber Finch“, führte in Tests 153 Systemabfragen aus und erfasste Tastatur- und Mausaktivitäten; Anthropic nennt als Zweck das Aufspüren von Account-Farmen.",
     "importance": 3
    },
    {
-    "title": "Gemini Carbon und Neon bekommen Sperren gegen Kryptoanalyse",
-    "what": "Google DeepMind rollt für seine neuesten Gemini-Modelle Sperren gegen Angriffe auf Verschlüsselung aus und will die Nutzungsrichtlinien anpassen. Begründet wird das mit dem durch KI steigenden Risiko für verbreitete Verfahren.",
+    "title": "Cherny: Claude baut über Nacht CI-Checks gegen frühere Bugs",
+    "what": "Claude-Code-Erfinder Boris Cherny ließ Claude die gesamte Bug-Historie eines Projekts auswerten und CI-Prüfungen schreiben, mit dem Ziel, 90 % der früheren Fehler zu verhindern. Laut Überschrift waren über Nacht 40 % erreicht.",
+    "importance": 3
+   },
+   {
+    "title": "AWS: Codex-Agentenschleife als Managed Service in Bedrock (Preview)",
+    "what": "Amazon Bedrock Managed Agents for OpenAI betreibt die Codex-Agentenschleife für zustandsbehaftete, lang laufende Agenten. Inferenz und Sitzungszustand bleiben auf Bedrock, die Werkzeugausführung läuft auf selbst kontrollierter Infrastruktur.",
     "importance": 2
    },
    {
-    "title": "„Poisonless Poisoning“: Hintertür ohne eine einzige veränderte Antwort",
-    "what": "Forscher von Truthful AI und UC Berkeley manipulieren Modelle wie Llama-3.1 allein durch minimale Änderungen an den Nutzerfragen im Trainingsdatensatz. Ein vorangestelltes „hey“ genügt als Auslöser, herkömmliche Inhaltsfilter greifen nicht.",
+    "title": "Senior SWE-bench: Knappe Aufgaben bremsen Coding-Modelle deutlich",
+    "what": "Der Benchmark prüft 18 Spitzenmodelle mit knappen Aufgaben; selbst Claude Fable 5 erreicht bei Korrektheit und Codequalität zusammen nur 34,6 %. Präzisere Vorgaben heben den Anteil korrekter Lösungen im Schnitt um 24,6 Prozentpunkte.",
     "importance": 2
    },
    {
-    "title": "Princeton-Studie: Bester Coding-Agent besteht 60,7 %, bei Qualität nur 34,6 %",
-    "what": "Laut einem Medienbericht erfüllt der stärkste Coding-Agent in einer Princeton-Studie 60,7 % der Aufgaben, berücksichtigt man die Qualität, sind es nur 34,6 %.",
+    "title": "Überlebt die menschliche Code-Review das Jahr 2027?",
+    "what": "The New Stack berichtet, dass Agenten schneller Code schreiben, als Menschen lesen können. Engineering-Verantwortliche erwarten, dass automatische Prüfungen übernehmen und Menschen vor allem entscheiden, was gebaut wird.",
     "importance": 2
    },
    {
-    "title": "OpenAI meldet KI-Beweis der starken Birch-und-Swinnerton-Dyer-Vermutung",
-    "what": "OpenAI will die stärkere Version des Millennium-Problems in sechs Tagen mit KI bewiesen haben. Mathematikprofessor Abhishek Saha zufolge entwickelte das Modell dafür zwei neue Theorien.",
+    "title": "OpenSSH: mit KI-Hilfe mehr als ein Jahr Änderungen in 10 Wochen",
+    "what": "Die OpenSSH-Maintainer berichten, seit Version 10.6 mit Unterstützung von KI ungewöhnlich viele Änderungen eingebracht zu haben, laut Überschrift mehr als ein Jahrespensum in 10 Wochen.",
     "importance": 2
-   },
-   {
-    "title": "Simon Willison: Mit Coding-Agenten sinkt die Toleranz für technische Schulden",
-    "what": "Willison schreibt, seit er stark auf Coding-Agenten setze, sei seine Bereitschaft, technische Schulden hinzunehmen, deutlich gesunken. Bisher waren sie vor allem ein Tausch gegen kurzfristig gesparte Entwicklungszeit.",
-    "importance": 1
    }
   ]
  },
  "github": {
-  "count": 12,
-  "headline": "Heute dominieren zwei Themen: lokale LLM-Inferenz auf eigener Hardware (Apple Silicon, Consumer-GPUs, Ampere) und Werkzeuge, mit denen Agenten sich erinnern oder Geräte und Desktop steuern. Bei vielen ganz neuen Repos sind die Angaben noch unbelegt.",
+  "count": 13,
+  "headline": "Heute geht es viel um das Drumherum der Coding-Agenten: parallele Agenten koordinieren, ihre Last auf dem eigenen Rechner bremsen und ihnen per Skill neue Fertigkeiten geben, etwa für Spiele und Animation. Dazu kommen Werkzeuge für Gedächtnis und Gerätesteuerung.",
   "top": [
    {
-    "title": "huggingface/funes",
-    "what": "Hugging Face stellt mit funes ein dauerhaftes, durchsuchbares Gedächtnis über vergangene Agenten-Sitzungen bereit, geschrieben in Rust. Die Topics nennen unter anderem Claude Code und Codex.",
+    "title": "rahilp/second-brain-cloudflare",
+    "what": "Selbst gehostete Gedächtnisschicht auf dem Gratis-Tarif von Cloudflare: Einmal gespeicherte Inhalte lassen sich aus Claude, ChatGPT, Cursor oder jedem MCP-Client abrufen.",
     "importance": 3
    },
    {
-    "title": "bpx03/QEngine",
-    "what": "QEngine ist eine LLM-Engine für ein bis drei NVIDIA-Karten (RTX 3000 bis 5000) unter Linux und Windows. Sie bietet OpenAI- und Anthropic-kompatible APIs und laut Beschreibung bis zu 1M Kontext.",
+    "title": "farilyaz/ahenobarbus",
+    "what": "Lastverteiler, der schwere Builds und Tests von Claude Code, Codex und anderen Agenten nacheinander laufen lässt. Auf dem Mac bremst oder pausiert er Jobs bei Hitze oder Speichermangel; die Windows-Version ist ein frühes Experiment.",
+    "importance": 3
+   },
+   {
+    "title": "georgwinter89-cloud/wave-factory",
+    "what": "Claude-Code-Plugin, das Rust-Projekte in Wellen paralleler, sich gegenseitig prüfender Agenten baut, mit Live-Ansicht im Browser. Über das Mergen entscheidet der Mensch.",
     "importance": 2
    },
    {
-    "title": "oy-ai/konyok",
-    "what": "konyok ist eine Inferenz-Engine in Rust für Macs mit Apple Silicon mit OpenAI-kompatiblem Server, GGUF und Continuous Batching. Laut Autor erreicht sie bei 64 parallelen Anfragen mehr als das Doppelte von llama.cpp.",
+    "title": "Hacker-Valley-Media/Interceptor",
+    "what": "CLI und MCP-Server, mit dem Agenten den angemeldeten Browser, native macOS-Apps und echte iPhones bedienen.",
     "importance": 2
    },
    {
-    "title": "microsoft/agent-lightning",
-    "what": "Microsofts agent-lightning ist ein Trainingswerkzeug für KI-Agenten; die Topics nennen Reinforcement Learning.",
-    "importance": 2
-   },
-   {
-    "title": "sherwinvishesh/bungee",
-    "what": "bungee ist ein quelloffener Desktop-Agent, der Aufgaben in den eigenen Anwendungen ausführt und dessen Aktionen sich laut Beschreibung zurückspulen lassen.",
+    "title": "Companion-Inc/feynman",
+    "what": "Quelloffener KI-Rechercheagent für die Kommandozeile, laut Topics unter anderem für arXiv und Literaturübersichten.",
     "importance": 2
    }
   ]

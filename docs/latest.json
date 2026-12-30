@@ -1,76 +1,76 @@
 {
- "date": "2026-12-29",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-29.html",
+ "date": "2026-12-30",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-30.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 14,
-  "headline": "Claude Desktop und die Folgen von „Umber Finch“, AWS bringt OpenAIs Codex-Agentenschleife als Managed Service (Preview), und bei Mistral gab es einen Einbruch mit Aufruf zum Rotieren von Zugangsdaten. Dazu kommen Befunde zum Programmieren mit Agenten: Präzise Vorgaben zählen weiterhin, und die menschliche Code-Review gerät unter Druck.",
+  "count": 19,
+  "headline": "Heute lohnen vor allem Drew Breunigs Fund zu Claudes Kontext-Komprimierung, ein neues Berechtigungskonzept in OpenCode 2.7 und ein Praxisvergleich von Opus 5.6 mit Fable 5.2. Dazu kommen Microsoft-Tests, in denen sich selbst organisierende Agententeams besser und günstiger programmierten als feste.",
   "top": [
    {
-    "title": "Mistral meldet Sicherheitsvorfall: Zugangsdaten rotieren",
-    "what": "Mistral AI hat einen Einbruch offengelegt und fordert Nutzer auf, Zugangsdaten zu erneuern. Laut Golem waren Kunden-Sandboxes betroffen, und das Unternehmen kann nicht genau feststellen, welche Daten kopiert wurden.",
+    "title": "Drew Breunig findet große Änderung bei Claudes Kontext-Komprimierung",
+    "what": "Drew Breunig ist einer Vermutung zur Compaction (dem Zusammenfassen des Kontexts) bei Claude nachgegangen und hat nach eigenen Angaben eine wesentliche Änderung gefunden. Er fragt, nach wie vielen Modellversionen erworbenes Fachwissen zum Aberglauben wird.",
     "importance": 3
    },
    {
-    "title": "Update: Prüfwerkzeug zeigt, ob Claudes versteckter Gerätecheck lief",
-    "what": "Ein auf GitHub veröffentlichtes Werkzeug soll prüfen, ob der inzwischen abgeschaltete Gerätecheck von Claude Desktop auf dem eigenen Rechner ausgeführt wurde. Laut The Decoder hieß das Modul „Umber Finch“, führte in Tests 153 Systemabfragen aus und erfasste Tastatur- und Mausaktivitäten; Anthropic nennt als Zweck das Aufspüren von Account-Farmen.",
+    "title": "Microsoft: Agententeams ohne Chef programmieren besser und günstiger",
+    "what": "Beim Verfahren SMAT holt jeder Agent selbst Helfer, sobald er eine Lücke entdeckt. Mit GPT-6.2 Sol bestanden flexible Teams im Schnitt 73 statt 64 Prozent der Tests und kosteten gut 40 Prozent weniger.",
     "importance": 3
    },
    {
-    "title": "Cherny: Claude baut über Nacht CI-Checks gegen frühere Bugs",
-    "what": "Claude-Code-Erfinder Boris Cherny ließ Claude die gesamte Bug-Historie eines Projekts auswerten und CI-Prüfungen schreiben, mit dem Ziel, 90 % der früheren Fehler zu verhindern. Laut Überschrift waren über Nacht 40 % erreicht.",
-    "importance": 3
-   },
-   {
-    "title": "AWS: Codex-Agentenschleife als Managed Service in Bedrock (Preview)",
-    "what": "Amazon Bedrock Managed Agents for OpenAI betreibt die Codex-Agentenschleife für zustandsbehaftete, lang laufende Agenten. Inferenz und Sitzungszustand bleiben auf Bedrock, die Werkzeugausführung läuft auf selbst kontrollierter Infrastruktur.",
+    "title": "OpenCode 2.7 führt neue Berechtigung ein, auch für Fälle mit gesperrter Shell",
+    "what": "Anomaly hat für den quelloffenen Coding-Agenten OpenCode eine neue Berechtigung vorgestellt. Sie ändert laut The New Stack, was Agenten auch bei blockiertem Shell-Zugriff tun können.",
     "importance": 2
    },
    {
-    "title": "Senior SWE-bench: Knappe Aufgaben bremsen Coding-Modelle deutlich",
-    "what": "Der Benchmark prüft 18 Spitzenmodelle mit knappen Aufgaben; selbst Claude Fable 5 erreicht bei Korrektheit und Codequalität zusammen nur 34,6 %. Präzisere Vorgaben heben den Anteil korrekter Lösungen im Schnitt um 24,6 Prozentpunkte.",
+    "title": "Praxistest: Ist Opus 5.6 der bessere Coder als Fable 5.2?",
+    "what": "The New Stack testet Anthropics Aussage, Claude Opus 5.6 programmiere inzwischen besser als Fable 5.2. Im Vormonat hatten Fable 5.2 und Opus 5.5 im Test der Autorin fast gleich abgeschnitten.",
     "importance": 2
    },
    {
-    "title": "Überlebt die menschliche Code-Review das Jahr 2027?",
-    "what": "The New Stack berichtet, dass Agenten schneller Code schreiben, als Menschen lesen können. Engineering-Verantwortliche erwarten, dass automatische Prüfungen übernehmen und Menschen vor allem entscheiden, was gebaut wird.",
+    "title": "Marlin-4B: 2,6-GB-Modell soll größere Modelle schlagen",
+    "what": "Das offene Marlin-4B ist 2,6 GB groß und soll laut Projektangabe Mistral 24B und Gemma 12B bei 115 Token pro Sekunde übertreffen. Auf Hacker News erhielt es 491 Punkte.",
     "importance": 2
    },
    {
-    "title": "OpenSSH: mit KI-Hilfe mehr als ein Jahr Änderungen in 10 Wochen",
-    "what": "Die OpenSSH-Maintainer berichten, seit Version 10.6 mit Unterstützung von KI ungewöhnlich viele Änderungen eingebracht zu haben, laut Überschrift mehr als ein Jahrespensum in 10 Wochen.",
+    "title": "Von Confluence zu Markdown: Pipeline für RAG und Agenten",
+    "what": "Ein InfoQ-Artikel beschreibt, wie man Confluence-Inhalte in verlinktes Markdown überführt, inkrementell synchronisiert und mit SQLite-Chunking, hybrider Suche und MCP-Anbindung nutzbar macht.",
+    "importance": 2
+   },
+   {
+    "title": "Theo: Wo die Agenten aufgaben und er selbst Code lesen musste",
+    "what": "Theo wollte T3 Code um 80 Prozent beschleunigen, seine Agenten erreichten laut Beschreibung nur 30 Prozent. Deshalb übernahm er selbst und las auch den Code.",
     "importance": 2
    }
   ]
  },
  "github": {
-  "count": 13,
-  "headline": "Heute geht es viel um das Drumherum der Coding-Agenten: parallele Agenten koordinieren, ihre Last auf dem eigenen Rechner bremsen und ihnen per Skill neue Fertigkeiten geben, etwa für Spiele und Animation. Dazu kommen Werkzeuge für Gedächtnis und Gerätesteuerung.",
+  "count": 15,
+  "headline": "Heute geht es viel ums Drumherum der Coding-Agenten: Kontextverbrauch messen, Sitzungen auswerten, Ausgaben und Geheimnisse filtern. Daneben tauchen auffällig viele neue Werkzeuge rund um die Sprache Blood auf.",
   "top": [
    {
-    "title": "rahilp/second-brain-cloudflare",
-    "what": "Selbst gehostete Gedächtnisschicht auf dem Gratis-Tarif von Cloudflare: Einmal gespeicherte Inhalte lassen sich aus Claude, ChatGPT, Cursor oder jedem MCP-Client abrufen.",
+    "title": "bytedance/deer-flow",
+    "what": "Offenes Harness von ByteDance für lang laufende Aufgaben (Recherche, Code, Erstellen) mit Sandboxes, Gedächtnis, Tools, Skills, Subagenten und Nachrichten-Gateway. Heute 401 neue Sterne bei rund 87.500 insgesamt.",
     "importance": 3
    },
    {
-    "title": "farilyaz/ahenobarbus",
-    "what": "Lastverteiler, der schwere Builds und Tests von Claude Code, Codex und anderen Agenten nacheinander laufen lässt. Auf dem Mac bremst oder pausiert er Jobs bei Hitze oder Speichermangel; die Windows-Version ist ein frühes Experiment.",
+    "title": "chinnac52/Rebill-Graph",
+    "what": "Lokaler Profiler in Python, der bei Coding-Agenten sichtbar macht, welcher Kontext erneut berechnet wird, wo sich Tool-Ausgaben wiederholen und was das Verdichten des Kontexts kostet. Laut Projekt ohne Telemetrie.",
     "importance": 3
    },
    {
-    "title": "georgwinter89-cloud/wave-factory",
-    "what": "Claude-Code-Plugin, das Rust-Projekte in Wellen paralleler, sich gegenseitig prüfender Agenten baut, mit Live-Ansicht im Browser. Über das Mergen entscheidet der Mensch.",
+    "title": "simeronAI/marlin",
+    "what": "Code zu einem arXiv-Paper über ein parameterfreies, rekurrentes Gedächtnis im KV-Cache (Zwischenspeicher für bereits verarbeiteten Kontext) für sogenannte Looped-Sprachmodelle.",
     "importance": 2
    },
    {
-    "title": "Hacker-Valley-Media/Interceptor",
-    "what": "CLI und MCP-Server, mit dem Agenten den angemeldeten Browser, native macOS-Apps und echte iPhones bedienen.",
+    "title": "shinyobjectz/raea",
+    "what": "Engine, mit der eine KI auf Zuruf Videos, Motion Graphics, 3D und Spiele in TypeScript mit Solid und Three.js baut, gerendert auf der eigenen GPU. Heute 295 neue Sterne bei rund 8.200 insgesamt.",
     "importance": 2
    },
    {
-    "title": "Companion-Inc/feynman",
-    "what": "Quelloffener KI-Rechercheagent für die Kommandozeile, laut Topics unter anderem für arXiv und Literaturübersichten.",
+    "title": "foxn2000/stratum",
+    "what": "Desktop-Programm (Rust und Tauri), mit dem sich die Verläufe von Coding-Agenten ansehen und analysieren lassen, mit Schwerpunkt auf den Denkschritten.",
     "importance": 2
    }
   ]

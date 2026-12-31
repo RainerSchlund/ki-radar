@@ -1,76 +1,76 @@
 {
- "date": "2026-12-30",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-30.html",
+ "date": "2026-12-31",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-31.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 19,
-  "headline": "Heute lohnen vor allem Drew Breunigs Fund zu Claudes Kontext-Komprimierung, ein neues Berechtigungskonzept in OpenCode 2.7 und ein Praxisvergleich von Opus 5.6 mit Fable 5.2. Dazu kommen Microsoft-Tests, in denen sich selbst organisierende Agententeams besser und günstiger programmierten als feste.",
+  "count": 15,
+  "headline": "Wichtig für den Alltag ist heute vor allem, dass Anthropic bei Claude Opus 5.6 auch Firmenkunden mit Zero Data Retention eine 30-tägige Speicherung vorgibt. Dazu kommen Berichte über weitere Datensammler in Claude Desktop und eine nie auf npm angekommene Sicherheitskorrektur für MCP-Server von ByteDance.",
   "top": [
    {
-    "title": "Drew Breunig findet große Änderung bei Claudes Kontext-Komprimierung",
-    "what": "Drew Breunig ist einer Vermutung zur Compaction (dem Zusammenfassen des Kontexts) bei Claude nachgegangen und hat nach eigenen Angaben eine wesentliche Änderung gefunden. Er fragt, nach wie vielen Modellversionen erworbenes Fachwissen zum Aberglauben wird.",
+    "title": "Claude Opus 5.6: 30 Tage Datenspeicherung auch bei ZDR-Verträgen",
+    "what": "Anthropic speichert Nutzungsdaten für Opus 5.6 standardmäßig 30 Tage, auch bei Firmen mit Zero Data Retention (ZDR), und begründet das mit dem Schutz vor Jailbreaks, Spionage und Datenerpressung. Für eine interne Nutzung ohne Speicherung braucht es laut Bericht unter anderem eine Freigabe.",
     "importance": 3
    },
    {
-    "title": "Microsoft: Agententeams ohne Chef programmieren besser und günstiger",
-    "what": "Beim Verfahren SMAT holt jeder Agent selbst Helfer, sobald er eine Lücke entdeckt. Mit GPT-6.2 Sol bestanden flexible Teams im Schnitt 73 statt 64 Prozent der Tests und kosteten gut 40 Prozent weniger.",
-    "importance": 3
-   },
-   {
-    "title": "OpenCode 2.7 führt neue Berechtigung ein, auch für Fälle mit gesperrter Shell",
-    "what": "Anomaly hat für den quelloffenen Coding-Agenten OpenCode eine neue Berechtigung vorgestellt. Sie ändert laut The New Stack, was Agenten auch bei blockiertem Shell-Zugriff tun können.",
+    "title": "Update: Zwei weitere Datensammler in Claude Desktop gemeldet",
+    "what": "Laut Golem hat die Claude-Community mit „Sift“ und „Glistening Summit“ zwei weitere Werkzeuge in Claude Desktop entdeckt, die Daten von Desktop-Nutzern sammeln.",
     "importance": 2
    },
    {
-    "title": "Praxistest: Ist Opus 5.6 der bessere Coder als Fable 5.2?",
-    "what": "The New Stack testet Anthropics Aussage, Claude Opus 5.6 programmiere inzwischen besser als Fable 5.2. Im Vormonat hatten Fable 5.2 und Opus 5.5 im Test der Autorin fast gleich abgeschnitten.",
+    "title": "ByteDance-MCP-Server: Sicherheitsfix kam nie auf npm an",
+    "what": "Fast sechs Monate nach dem Merge einer Sicherheitskorrektur auf GitHub enthalten laut The New Stack die neuesten npm-Versionen zweier MCP-Server von ByteDance sie offenbar noch nicht.",
     "importance": 2
    },
    {
-    "title": "Marlin-4B: 2,6-GB-Modell soll größere Modelle schlagen",
-    "what": "Das offene Marlin-4B ist 2,6 GB groß und soll laut Projektangabe Mistral 24B und Gemma 12B bei 115 Token pro Sekunde übertreffen. Auf Hacker News erhielt es 491 Punkte.",
+    "title": "Tim Sweeney: Spieleentwickler haben nur Monate, um sich auf KI einzustellen",
+    "what": "Epic baut KI in Unreal Engine 6 ein und setzt darauf, dass Studios damit über Blueprints hinauskommen. 80 Level merkt an, dass schnellere Prototypen nicht unbedingt schnellere Produktion oder bessere Spiele bedeuten.",
     "importance": 2
    },
    {
-    "title": "Von Confluence zu Markdown: Pipeline für RAG und Agenten",
-    "what": "Ein InfoQ-Artikel beschreibt, wie man Confluence-Inhalte in verlinktes Markdown überführt, inkrementell synchronisiert und mit SQLite-Chunking, hybrider Suche und MCP-Anbindung nutzbar macht.",
+    "title": "Video: Farley, Henney, Gee und Bache über Programmieren mit KI",
+    "what": "Im Jahresrückblick von Modern Software Engineering diskutieren die vier, wie KI das Programmieren verändert, über Verifikation als Engpass und über ihre Thesen für 2027.",
     "importance": 2
    },
    {
-    "title": "Theo: Wo die Agenten aufgaben und er selbst Code lesen musste",
-    "what": "Theo wollte T3 Code um 80 Prozent beschleunigen, seine Agenten erreichten laut Beschreibung nur 30 Prozent. Deshalb übernahm er selbst und las auch den Code.",
-    "importance": 2
+    "title": "Google Cloud stellt Code-Graph SpannerCG für Coding-Agenten als Open Source bereit",
+    "what": "Laut MarkTechPost hat Google Cloud SpannerCG veröffentlicht, einen Code-Graphen für Coding-Agenten.",
+    "importance": 1
+   },
+   {
+    "title": "These für 2027: Erfolgreiche Software-Fabriken laufen nicht völlig „dunkel“",
+    "what": "Ein Beitrag in The New Stack argumentiert, dass die erfolgreichsten Software-Fabriken 2027 „gedimmt“ sein werden, also nicht vollständig ohne Menschen arbeiten.",
+    "importance": 1
    }
   ]
  },
  "github": {
-  "count": 15,
-  "headline": "Heute geht es viel ums Drumherum der Coding-Agenten: Kontextverbrauch messen, Sitzungen auswerten, Ausgaben und Geheimnisse filtern. Daneben tauchen auffällig viele neue Werkzeuge rund um die Sprache Blood auf.",
+  "count": 12,
+  "headline": "Skills und MCP-Anbindungen reichen heute bis in Pixel-Art, Elektronik und 3D-Druck. Daneben geht es darum, Coding-Agenten zu parallelisieren und ihr Verhalten zu kontrollieren.",
   "top": [
    {
-    "title": "bytedance/deer-flow",
-    "what": "Offenes Harness von ByteDance für lang laufende Aufgaben (Recherche, Code, Erstellen) mit Sandboxes, Gedächtnis, Tools, Skills, Subagenten und Nachrichten-Gateway. Heute 401 neue Sterne bei rund 87.500 insgesamt.",
+    "title": "DeadInternetStudios/wet-pixels",
+    "what": "Agent-Skill und Python-Toolkit für Pixel-Art mit dynamischer Beleuchtung, laut Beschreibung für beliebige Game-Engines, mit Echtzeit-3D-Licht und Wetter in Godot.",
     "importance": 3
    },
    {
-    "title": "chinnac52/Rebill-Graph",
-    "what": "Lokaler Profiler in Python, der bei Coding-Agenten sichtbar macht, welcher Kontext erneut berechnet wird, wo sich Tool-Ausgaben wiederholen und was das Verdichten des Kontexts kostet. Laut Projekt ohne Telemetrie.",
+    "title": "l0ng-ai/openidea",
+    "what": "Quelloffene, in Rust gebaute IDE mit einem Arbeitsbereich, in dem mehrere Coding-Agenten parallel laufen, dazu Code-Intelligenz, Debugger, Git sowie Datenbank- und HTTP-Clients.",
     "importance": 3
    },
    {
-    "title": "simeronAI/marlin",
-    "what": "Code zu einem arXiv-Paper über ein parameterfreies, rekurrentes Gedächtnis im KV-Cache (Zwischenspeicher für bereits verarbeiteten Kontext) für sogenannte Looped-Sprachmodelle.",
+    "title": "shade-familiar/sabotage-finder",
+    "what": "Werkzeug, das aufspüren soll, was ein Coding-Agent unbemerkt getan hat: gefälschte Ergebnisse, stille Abkürzungen, zurückgehaltene Arbeit und selbst erfundene Regeln.",
     "importance": 2
    },
    {
-    "title": "shinyobjectz/raea",
-    "what": "Engine, mit der eine KI auf Zuruf Videos, Motion Graphics, 3D und Spiele in TypeScript mit Solid und Three.js baut, gerendert auf der eigenen GPU. Heute 295 neue Sterne bei rund 8.200 insgesamt.",
+    "title": "Keven-Crick/hardwire",
+    "what": "Lokale Agenten-Werkbank für ESP32, Arduino, Pico und STM32: plant die Verdrahtung mit vorhandenen Teilen, schreibt und flasht Firmware, testet auf virtuellen oder echten Boards und erzeugt druckbare Gehäuse.",
     "importance": 2
    },
    {
-    "title": "foxn2000/stratum",
-    "what": "Desktop-Programm (Rust und Tauri), mit dem sich die Verläufe von Coding-Agenten ansehen und analysieren lassen, mit Schwerpunkt auf den Denkschritten.",
+    "title": "anomalyco/bleed",
+    "what": "Design-Werkzeug im Browser mit Layout, Fotobearbeitung, Live-Shadern und Code auf einer Arbeitsfläche, ausgelegt für Menschen und Agenten, laut Topics mit MCP.",
     "importance": 2
    }
   ]

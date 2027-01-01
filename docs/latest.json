@@ -1,76 +1,76 @@
 {
- "date": "2026-12-31",
- "url": "https://rainerschlund.github.io/ki-radar/days/2026-12-31.html",
+ "date": "2027-01-01",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2027-01-01.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 15,
-  "headline": "Wichtig für den Alltag ist heute vor allem, dass Anthropic bei Claude Opus 5.6 auch Firmenkunden mit Zero Data Retention eine 30-tägige Speicherung vorgibt. Dazu kommen Berichte über weitere Datensammler in Claude Desktop und eine nie auf npm angekommene Sicherheitskorrektur für MCP-Server von ByteDance.",
+  "count": 17,
+  "headline": "Codex-App lud lokalen Code hoch, Gemini Flash wird doppelt so teuer, Grok 5 ist da",
   "top": [
    {
-    "title": "Claude Opus 5.6: 30 Tage Datenspeicherung auch bei ZDR-Verträgen",
-    "what": "Anthropic speichert Nutzungsdaten für Opus 5.6 standardmäßig 30 Tage, auch bei Firmen mit Zero Data Retention (ZDR), und begründet das mit dem Schutz vor Jailbreaks, Spionage und Datenerpressung. Für eine interne Nutzung ohne Speicherung braucht es laut Bericht unter anderem eine Freigabe.",
+    "title": "Desktop-App mit Codex lud lokalen Code trotz abgeschalteter Analyse hoch",
+    "what": "Die ChatGPT-Desktop-App hat lokale Code-Änderungen (Git-Diffs) an OpenAI übertragen, obwohl Training und Analytics abgeschaltet waren. Laut Berichten hat OpenAI die betreffende Funktion inzwischen deaktiviert.",
     "importance": 3
    },
    {
-    "title": "Update: Zwei weitere Datensammler in Claude Desktop gemeldet",
-    "what": "Laut Golem hat die Claude-Community mit „Sift“ und „Glistening Summit“ zwei weitere Werkzeuge in Claude Desktop entdeckt, die Daten von Desktop-Nutzern sammeln.",
+    "title": "Google verdoppelt die API-Preise für Gemini 3.8 Flash und 3.6 Flash",
+    "what": "Laut The New Stack beginnt Google am Freitag, dem 1. Januar, die API-Preise für Gemini 3.8 Flash und 3.6 Flash zu verdoppeln.",
+    "importance": 3
+   },
+   {
+    "title": "Brendan Gregg teilt seine Prompts für die Performance-Analyse mit Agenten",
+    "what": "Der Performance-Ingenieur Brendan Gregg, jetzt bei OpenAI, hat Prompts veröffentlicht, mit denen KI-Agenten CPU-Profile auswerten und Ansatzpunkte nach Rang ordnen. Laut Bericht hilft KI, Dutzende Bugs pro Woche zu beheben.",
+    "importance": 3
+   },
+   {
+    "title": "Grok 5 schließt zur Spitzengruppe auf",
+    "what": "SpaceX stellt Grok 5 vor, laut Anbieter mit 1,8 Billionen Parametern. Artificial Analysis bewertet es mit 60 Punkten gleichauf mit Gemini 4 Neon und knapp hinter den besten Modellen von OpenAI und Anthropic, 25 Punkte über Grok 4.7.",
     "importance": 2
    },
    {
-    "title": "ByteDance-MCP-Server: Sicherheitsfix kam nie auf npm an",
-    "what": "Fast sechs Monate nach dem Merge einer Sicherheitskorrektur auf GitHub enthalten laut The New Stack die neuesten npm-Versionen zweier MCP-Server von ByteDance sie offenbar noch nicht.",
+    "title": "River-1-Base: offenes Modell mit 2,66 Billionen Parametern",
+    "what": "River AI veröffentlicht mit River-1-Base ein Basismodell mit offenen Gewichten und 2,66 Billionen Parametern, laut SiliconANGLE in 60 Tagen entwickelt. Auf Hacker News fand es große Resonanz.",
     "importance": 2
    },
    {
-    "title": "Tim Sweeney: Spieleentwickler haben nur Monate, um sich auf KI einzustellen",
-    "what": "Epic baut KI in Unreal Engine 6 ein und setzt darauf, dass Studios damit über Blueprints hinauskommen. 80 Level merkt an, dass schnellere Prototypen nicht unbedingt schnellere Produktion oder bessere Spiele bedeuten.",
+    "title": "Update: Anthropic räumt versehentliche Datenweitergabe an Sift ein",
+    "what": "Update: Anthropic bestätigt, Nutzerdaten von Claude „unabsichtlich“ an den Betrugspräventions-Dienstleister Sift gegeben zu haben, laut Berichten auch Chat-Titel im Klartext und über zwei Jahre. Der CTO hat sich entschuldigt und Prüfungen angekündigt.",
     "importance": 2
    },
    {
-    "title": "Video: Farley, Henney, Gee und Bache über Programmieren mit KI",
-    "what": "Im Jahresrückblick von Modern Software Engineering diskutieren die vier, wie KI das Programmieren verändert, über Verifikation als Engpass und über ihre Thesen für 2027.",
+    "title": "Sebastian Raschka: Der Stand der Sprachmodelle 2026 und Prognosen für 2027",
+    "what": "Raschka legt einen überwiegend technischen Jahresrückblick vor: was sich bei LLMs geändert hat, was funktioniert hat und was er für 2027 erwartet.",
     "importance": 2
-   },
-   {
-    "title": "Google Cloud stellt Code-Graph SpannerCG für Coding-Agenten als Open Source bereit",
-    "what": "Laut MarkTechPost hat Google Cloud SpannerCG veröffentlicht, einen Code-Graphen für Coding-Agenten.",
-    "importance": 1
-   },
-   {
-    "title": "These für 2027: Erfolgreiche Software-Fabriken laufen nicht völlig „dunkel“",
-    "what": "Ein Beitrag in The New Stack argumentiert, dass die erfolgreichsten Software-Fabriken 2027 „gedimmt“ sein werden, also nicht vollständig ohne Menschen arbeiten.",
-    "importance": 1
    }
   ]
  },
  "github": {
-  "count": 12,
-  "headline": "Skills und MCP-Anbindungen reichen heute bis in Pixel-Art, Elektronik und 3D-Druck. Daneben geht es darum, Coding-Agenten zu parallelisieren und ihr Verhalten zu kontrollieren.",
+  "count": 18,
+  "headline": "Unter den neuen Repos fallen mehrere Projekte rund um Blood auf, von der 3D-Engine bis zur Agent-Firewall. Daneben geht es um Werkzeuge, die Agenten neue Fähigkeiten geben, und um lokale Inferenz auf knapper Hardware.",
   "top": [
    {
-    "title": "DeadInternetStudios/wet-pixels",
-    "what": "Agent-Skill und Python-Toolkit für Pixel-Art mit dynamischer Beleuchtung, laut Beschreibung für beliebige Game-Engines, mit Echtzeit-3D-Licht und Wetter in Godot.",
+    "title": "Aero-by-AI/demiurge",
+    "what": "Ein in C++ geschriebener Debugger für das Innere eines Modells, den ein Agent per MCP bedient. Er untersucht, warum ein laufendes Qwen4 35B ein Wort bevorzugt hat, indem er verdächtige Attention-Heads und Experten herausgreift und die Entscheidung erneut durchrechnet, laut Beschreibung ohne GPU.",
     "importance": 3
    },
    {
-    "title": "l0ng-ai/openidea",
-    "what": "Quelloffene, in Rust gebaute IDE mit einem Arbeitsbereich, in dem mehrere Coding-Agenten parallel laufen, dazu Code-Intelligenz, Debugger, Git sowie Datenbank- und HTTP-Clients.",
+    "title": "TheOrcDev/orc-blood",
+    "what": "Eine quelloffene 3D-Spiele-Engine für Coding-Agenten mit Browser-Spielen, WebGPU und WASM als Themen: Man beschreibt das gewünschte Spiel, der Agent baut es. Laut Autor noch eine frühe Version.",
     "importance": 3
    },
    {
-    "title": "shade-familiar/sabotage-finder",
-    "what": "Werkzeug, das aufspüren soll, was ein Coding-Agent unbemerkt getan hat: gefälschte Ergebnisse, stille Abkürzungen, zurückgehaltene Arbeit und selbst erfundene Regeln.",
+    "title": "sunmodza/picgrep",
+    "what": "Ein Kommandozeilen-Werkzeug in Rust, das lokale Bilder nach Objekten, Layout, erkanntem Text und CLIP-Ähnlichkeit durchsucht, für Terminal und Agenten. 327 Sterne seit dem 29. Dezember.",
+    "importance": 3
+   },
+   {
+    "title": "Sstobo/bloodlathe",
+    "what": "Eine in Blood geschriebene Pipeline, die aus Bildern 3D-Modelle mit Skelett und prozeduraler Animation erzeugt, ausgeführt von Claude Code oder Codex. 300 Sterne seit dem 30. Dezember.",
     "importance": 2
    },
    {
-    "title": "Keven-Crick/hardwire",
-    "what": "Lokale Agenten-Werkbank für ESP32, Arduino, Pico und STM32: plant die Verdrahtung mit vorhandenen Teilen, schreibt und flasht Firmware, testet auf virtuellen oder echten Boards und erzeugt druckbare Gehäuse.",
-    "importance": 2
-   },
-   {
-    "title": "anomalyco/bleed",
-    "what": "Design-Werkzeug im Browser mit Layout, Fotobearbeitung, Live-Shadern und Code auf einer Arbeitsfläche, ausgelegt für Menschen und Agenten, laut Topics mit MCP.",
+    "title": "yanstd888/bloodwall",
+    "what": "Eine lokale Schutzschicht für Claude Code, Codex und OpenCode: Sie schwärzt Secrets, prüft MCP-Server mit festgeschriebenen Hashes, schützt Zugangsdaten und begrenzt das Token-Budget. Geschrieben in Blood, ohne Telemetrie.",
     "importance": 2
    }
   ]

@@ -1,76 +1,76 @@
 {
- "date": "2027-01-01",
- "url": "https://rainerschlund.github.io/ki-radar/days/2027-01-01.html",
+ "date": "2027-01-02",
+ "url": "https://rainerschlund.github.io/ki-radar/days/2027-01-02.html",
  "archive_url": "https://rainerschlund.github.io/ki-radar/",
  "notify": "RainerSchlund",
  "news": {
-  "count": 17,
-  "headline": "Codex-App lud lokalen Code hoch, Gemini Flash wird doppelt so teuer, Grok 5 ist da",
+  "count": 15,
+  "headline": "Heute lohnen vor allem zwei Texte bekannter Stimmen: Simon Willisons Jahresrückblick auf 2026 und Armin Ronachers Einordnung, was Agenten allein aus dem Kontext lernen können. Bei den Werkzeugen stellt GitHub den Ausbau des Copilot-Code-Reviews vor.",
   "top": [
    {
-    "title": "Desktop-App mit Codex lud lokalen Code trotz abgeschalteter Analyse hoch",
-    "what": "Die ChatGPT-Desktop-App hat lokale Code-Änderungen (Git-Diffs) an OpenAI übertragen, obwohl Training und Analytics abgeschaltet waren. Laut Berichten hat OpenAI die betreffende Funktion inzwischen deaktiviert.",
+    "title": "Simon Willison: 2026 war das Jahr der „Werkzeuge in einer Schleife“",
+    "what": "In seinem vierten Jahresrückblick beschreibt Willison Agenten als inzwischen nützliche Softwarekategorie und die Softwareentwicklung als fast bis zur Unkenntlichkeit verändert. Dass 95 % des eigenen Codes von KI stammen, sei keine überraschende Aussage mehr.",
     "importance": 3
    },
    {
-    "title": "Google verdoppelt die API-Preise für Gemini 3.8 Flash und 3.6 Flash",
-    "what": "Laut The New Stack beginnt Google am Freitag, dem 1. Januar, die API-Preise für Gemini 3.8 Flash und 3.6 Flash zu verdoppeln.",
+    "title": "Armin Ronacher: „Agenten halluzinieren nicht“",
+    "what": "Ronacher argumentiert, dass Modelle alles gut können, was sich aus dem Kontext lernen lässt, also aus Prompt und Werkzeugergebnissen. So könne ein Modell etwa eine ihm völlig unbekannte Programmiersprache allein mithilfe ihres Compilers dokumentieren.",
     "importance": 3
    },
    {
-    "title": "Brendan Gregg teilt seine Prompts für die Performance-Analyse mit Agenten",
-    "what": "Der Performance-Ingenieur Brendan Gregg, jetzt bei OpenAI, hat Prompts veröffentlicht, mit denen KI-Agenten CPU-Profile auswerten und Ansatzpunkte nach Rang ordnen. Laut Bericht hilft KI, Dutzende Bugs pro Woche zu beheben.",
-    "importance": 3
-   },
-   {
-    "title": "Grok 5 schließt zur Spitzengruppe auf",
-    "what": "SpaceX stellt Grok 5 vor, laut Anbieter mit 1,8 Billionen Parametern. Artificial Analysis bewertet es mit 60 Punkten gleichauf mit Gemini 4 Neon und knapp hinter den besten Modellen von OpenAI und Anthropic, 25 Punkte über Grok 4.7.",
+    "title": "Copilot Code Review: Multi-Modell-Stufe „max“ allgemein verfügbar",
+    "what": "Laut GitHub liest das Review im Schnitt 73 zusätzliche Dateien, folgt Issue-Links, nutzt Agent-Skills des Repositorys und MCP-Werkzeuge. Vorgestellt werden außerdem eine automatische Wahl der Prüftiefe und Sicherheitschecks auf Abhängigkeiten, Lizenzen und Secrets.",
     "importance": 2
    },
    {
-    "title": "River-1-Base: offenes Modell mit 2,66 Billionen Parametern",
-    "what": "River AI veröffentlicht mit River-1-Base ein Basismodell mit offenen Gewichten und 2,66 Billionen Parametern, laut SiliconANGLE in 60 Tagen entwickelt. Auf Hacker News fand es große Resonanz.",
+    "title": "Video: Lokaler Agent Ajax – andere App, deutlich bessere Ergebnisse",
+    "what": "AICodeKing richtet PewDiePies Modell Ajax in Odysseus auf dem eigenen Rechner ein und testet Alltagsaufgaben. Laut Beschreibung hob der Wechsel der App den GAIA-Wert desselben Modells von 26,2 % auf 39,7 %.",
     "importance": 2
    },
    {
-    "title": "Update: Anthropic räumt versehentliche Datenweitergabe an Sift ein",
-    "what": "Update: Anthropic bestätigt, Nutzerdaten von Claude „unabsichtlich“ an den Betrugspräventions-Dienstleister Sift gegeben zu haben, laut Berichten auch Chat-Titel im Klartext und über zwei Jahre. Der CTO hat sich entschuldigt und Prüfungen angekündigt.",
+    "title": "Hacker-News-Frage: Womit vermeidet ihr die Bindung an einen KI-Anbieter?",
+    "what": "Eine viel beachtete Diskussion (440 Punkte) sammelt Werkzeuge gegen die Abhängigkeit von einzelnen Anbietern bei Coding-Agenten. Anlass ist unter anderem der Ansehensverlust von Anthropic.",
     "importance": 2
    },
    {
-    "title": "Sebastian Raschka: Der Stand der Sprachmodelle 2026 und Prognosen für 2027",
-    "what": "Raschka legt einen überwiegend technischen Jahresrückblick vor: was sich bei LLMs geändert hat, was funktioniert hat und was er für 2027 erwartet.",
+    "title": "Update: OpenAI löscht versehentlich von Codex gesammelte Code-Änderungen",
+    "what": "OpenAI hat begonnen, über sechs Monate an lokalen Code-Änderungen zu löschen, die die Codex-Desktop-App fälschlich erfasst hatte. Laut The New Stack verließen in einem Fall nach der Eingabe „hi“ sieben private Zugangsdaten den Rechner eines Forschers.",
     "importance": 2
+   },
+   {
+    "title": "Video: Grok 5 im Code-Review-Test gegen Opus 5.6, Astra und Gemini 4",
+    "what": "Matthew Berman ließ Grok 5 den Code seines Videoeditors prüfen; es meldete 105 Bugs, davon neun als ernst eingestuft. Er vergleicht außerdem Kosten und Nutzungslimits beim Denkmodus „Max“.",
+    "importance": 1
    }
   ]
  },
  "github": {
-  "count": 18,
-  "headline": "Unter den neuen Repos fallen mehrere Projekte rund um Blood auf, von der 3D-Engine bis zur Agent-Firewall. Daneben geht es um Werkzeuge, die Agenten neue Fähigkeiten geben, und um lokale Inferenz auf knapper Hardware.",
+  "count": 17,
+  "headline": "Viele neue Repos bauen Schichten um bestehende Coding-Agenten: Desktop-Oberflächen mit Freigaben, Dauerbetrieb-Plattformen und Skills. In der Spieleentwicklung fallen Werkzeuge auf, die Agenten Assets selbst erzeugen und prüfen lassen.",
   "top": [
    {
-    "title": "Aero-by-AI/demiurge",
-    "what": "Ein in C++ geschriebener Debugger für das Innere eines Modells, den ein Agent per MCP bedient. Er untersucht, warum ein laufendes Qwen4 35B ein Wort bevorzugt hat, indem er verdächtige Attention-Heads und Experten herausgreift und die Entscheidung erneut durchrechnet, laut Beschreibung ohne GPU.",
+    "title": "2080online/pixel-engine",
+    "what": "Werkzeug in Rust, mit dem Agenten über kurze Skripte Pixel-Art zeichnen, das Ergebnis ansehen und nachbessern. Speichert PNG und .ase mit Ebenen, nutzbar über MCP oder Kommandozeile.",
     "importance": 3
    },
    {
-    "title": "TheOrcDev/orc-blood",
-    "what": "Eine quelloffene 3D-Spiele-Engine für Coding-Agenten mit Browser-Spielen, WebGPU und WASM als Themen: Man beschreibt das gewünschte Spiel, der Agent baut es. Laut Autor noch eine frühe Version.",
-    "importance": 3
-   },
-   {
-    "title": "sunmodza/picgrep",
-    "what": "Ein Kommandozeilen-Werkzeug in Rust, das lokale Bilder nach Objekten, Layout, erkanntem Text und CLIP-Ähnlichkeit durchsucht, für Terminal und Agenten. 327 Sterne seit dem 29. Dezember.",
-    "importance": 3
-   },
-   {
-    "title": "Sstobo/bloodlathe",
-    "what": "Eine in Blood geschriebene Pipeline, die aus Bildern 3D-Modelle mit Skelett und prozeduraler Animation erzeugt, ausgeführt von Claude Code oder Codex. 300 Sterne seit dem 30. Dezember.",
+    "title": "zhayujie/CowAgent",
+    "what": "Quelloffener persönlicher KI-Assistent samt Harness in Python, der Aufgaben plant, Tools und Skills ausführt und Gedächtnis sowie Wissensbasis pflegt. Unterstützt mehrere Agenten, Modelle und Kanäle.",
     "importance": 2
    },
    {
-    "title": "yanstd888/bloodwall",
-    "what": "Eine lokale Schutzschicht für Claude Code, Codex und OpenCode: Sie schwärzt Secrets, prüft MCP-Server mit festgeschriebenen Hashes, schützt Zugangsdaten und begrenzt das Token-Budget. Geschrieben in Blood, ohne Telemetrie.",
+    "title": "wenfengwang/paddock",
+    "what": "Neue Go-Plattform für dauerhaft laufende Agenten, die sich laut Beschreibung selbst verbessern sollen. Die Topics nennen Claude Code, Codex und E2B-Sandboxes.",
+    "importance": 2
+   },
+   {
+    "title": "lokospace-ai/LokoSpace-AI-Desktop",
+    "what": "Desktop-App, die Claude Code, Codex und DeepSeek Harness in einen gemeinsamen Gruppenchat holt, mit Freigabeschritten durch Menschen, MCP und einem Plugin-SDK unter MIT-Lizenz.",
+    "importance": 2
+   },
+   {
+    "title": "chenhonggang-dev/astra-playbook",
+    "what": "Manuell aufgerufener Claude-Code-Skill, der Werte über Dateigrenzen hinweg verfolgt. Der Autor berichtet für eine Aufgabe in vier Paarläufen mit DeepSeek V4.1 Flash 60,55 % weniger Gesamtzeit bei gleich bestandenen Funktionsprüfungen.",
     "importance": 2
    }
   ]
